@@ -423,7 +423,7 @@ try {
     assert.equal(other.status, 200);
     const otherCookie = other.headers.get("set-cookie").split(";")[0];
     assert.equal((await change("wrong-current-password", temporary)).status, 400);
-    assert.equal((await change(password, "short")).status, 400);
+    assert.equal((await change(password, "")).status, 400);
     assert.equal((await req("/api/admin/password", { method: "POST", headers: { ...origin, "content-type": "application/json" }, body: "{}" })).status, 401);
     const changed = await change(password, temporary);
     assert.equal(changed.status, 200, await changed.clone().text());

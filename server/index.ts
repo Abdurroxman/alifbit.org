@@ -458,12 +458,9 @@ async function handleApi(request: Request, env: Env, ctx: ExecutionContext) {
       const data = (await readJson(request)) as { current?: unknown; next?: unknown };
       if (typeof data.current !== "string" || typeof data.next !== "string" || data.current.length > 256)
         throw new HttpError(400, "Joriy va yangi parolni kiriting.");
-      if (data.next.length < 16 || data.next.length > 256)
-        throw new HttpError(400, "Yangi parol 16–256 belgidan iborat bo‘lsin.");
+      if (!data.next || data.next.length > 256) throw new HttpError(400, "Yangi parolni kiriting.");
       if (!(await verifyPassword(data.current, await adminPasswordHash(env))))
         throw new HttpError(400, "Joriy parol noto‘g‘ri.");
-      if (data.next === data.current)
-        throw new HttpError(400, "Yangi parol joriy paroldan farq qilsin.");
       await env.DB.prepare(
         "INSERT INTO settings(key,data) VALUES(?1,?2) ON CONFLICT(key) DO UPDATE SET data=excluded.data",
       )

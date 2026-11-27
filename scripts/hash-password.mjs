@@ -16,8 +16,8 @@ process.stdin.on("keypress", (str, key) => {
   }
   if (key?.name === "return") {
     process.stdin.setRawMode(false);
-    if (password.length < 16) {
-      console.error("\nUse at least 16 characters.");
+    if (!password) {
+      console.error("\nPassword is empty.");
       process.exit(1);
     }
     const salt = randomBytes(24).toString("hex"),

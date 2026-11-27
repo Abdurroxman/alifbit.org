@@ -45,9 +45,9 @@ function ask(label) {
   });
 }
 
-const password = await ask("Yangi admin paroli (kamida 16 belgi, ekranda ko‘rinmaydi): ");
-if (password.length < 16 || password.length > 256) {
-  console.error("Parol 16–256 belgidan iborat bo‘lsin.");
+const password = await ask("Yangi admin paroli (ekranda ko‘rinmaydi): ");
+if (!password || password.length > 256) {
+  console.error("Parol kiritilmadi.");
   process.exit(1);
 }
 if ((await ask("Parolni yana bir marta kiriting: ")) !== password) {

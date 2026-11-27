@@ -1028,7 +1028,7 @@ export default function Admin() {
             <form className="ad-panel ad-form ad-settings" onSubmit={changePassword}>
               <h2>Kirish paroli</h2>
               <p className="ad-help">
-                Yangi parol kamida 16 belgidan iborat bo‘lsin. Almashtirilgach, boshqa qurilma va brauzerlardagi kirishlar yopiladi, shu oyna
+                Almashtirilgach, boshqa qurilma va brauzerlardagi kirishlar yopiladi, shu oyna
                 ochiq qoladi.
               </p>
               <input type="text" name="username" autoComplete="username" value="admin" readOnly hidden />
@@ -1038,11 +1038,11 @@ export default function Admin() {
               </label>
               <label className="field">
                 <span>Yangi parol</span>
-                <input className="input" name="next" type="password" autoComplete="new-password" required minLength={16} maxLength={256} />
+                <input className="input" name="next" type="password" autoComplete="new-password" required maxLength={256} />
               </label>
               <label className="field">
                 <span>Yangi parol — yana bir marta</span>
-                <input className="input" name="repeat" type="password" autoComplete="new-password" required minLength={16} maxLength={256} />
+                <input className="input" name="repeat" type="password" autoComplete="new-password" required maxLength={256} />
               </label>
               <button className="button" disabled={busy}>
                 Parolni almashtirish
