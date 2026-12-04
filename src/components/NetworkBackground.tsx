@@ -130,10 +130,11 @@ export default function NetworkBackground() {
     const measure = document.createElement("canvas").getContext("2d");
     if (!canvas || !ctx || !measure) return;
     const fine = matchMedia("(hover: hover) and (pointer: fine)").matches;
-    // Sensorli qurilmada (telefon, Telegram ichidagi brauzer) to'r bir marta chiziladi: har kadrdagi
-    // to'liq ekran chizish va joylashuv o'lchovi kuchsiz protsessorda aylantirishni qotiradi.
-    const still = matchMedia("(prefers-reduced-motion: reduce)").matches || !fine;
-    const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    // Sensorli qurilmada (telefon, Telegram ichidagi brauzer) yengil rejim: canvas piksel
+    // zichligi 1, ~30 kadr/s, yozuv joyi faqat aylantirilganda o'lchanadi — kuchsiz protsessorda aylantirish qotmaydi.
+    const lite = !fine;
+    const dpr = Math.min(window.devicePixelRatio || 1, lite ? 1 : 1.5);
     let w = 0;
     let h = 0;
     let dots: Dot[] = [];
@@ -228,9 +229,23 @@ export default function NetworkBackground() {
       return near;
     }
 
+    // Yozuv joyi: katta ekranda har kadrda, sensorli qurilmada aylantirilganda yoki yarim soniyada bir o'lchanadi.
+    let slotCache: Slot | null = null;
+    let slotAt = -Infinity;
+    let slotDirty = true;
+    function currentSlot() {
+      if (!lite) return findSlot();
+      if (slotDirty || clock - slotAt > 500) {
+        slotCache = findSlot();
+        slotAt = clock;
+        slotDirty = false;
+      }
+      return slotCache;
+    }
+
     function step(dt: number) {
       const k = dt / 16;
-      const slot = homeRef.current ? findSlot() : null;
+      const slot = homeRef.current ? currentSlot() : null;
       if (slot) fitWord(slot);
       // Oraliq ekran o'rtasiga qanchalik yaqin bo'lsa, yozuv shunchalik to'liq yig'iladi.
       const target = slot && wordSize ? clamp01((0.6 - Math.abs((slot.y - h / 2) / h)) / 0.35) : 0;
@@ -270,9 +285,11 @@ export default function NetworkBackground() {
 
     /** Yaqin juftlar fazoviy katak orqali topiladi; chiziqlar shaffoflik bo'yicha guruhlab chiziladi. */
     function drawLinks(p: Palette, link: number, alpha: number) {
-      const grid = new Map<string, number[]>();
+      // Katak kaliti raqam: har kadrda yuzlab satr yaratilmaydi (telefonda sezilarli).
+      const cellKey = (gx: number, gy: number) => gx * 65536 + gy;
+      const grid = new Map<number, number[]>();
       dots.forEach((d, i) => {
-        const key = `${Math.floor(d.x / link)},${Math.floor(d.y / link)}`;
+        const key = cellKey(Math.floor(d.x / link), Math.floor(d.y / link));
         const cell = grid.get(key);
         if (cell) cell.push(i);
         else grid.set(key, [i]);
@@ -285,7 +302,7 @@ export default function NetworkBackground() {
         const cy = Math.floor(a.y / link);
         for (let gx = cx - 1; gx <= cx + 1; gx++)
           for (let gy = cy - 1; gy <= cy + 1; gy++) {
-            const cell = grid.get(`${gx},${gy}`);
+            const cell = grid.get(cellKey(gx, gy));
             if (!cell) continue;
             for (const j of cell) {
               if (j <= i) continue;
@@ -342,6 +359,10 @@ export default function NetworkBackground() {
     }
 
     const loop = (now: number) => {
+      if (lite && last && now - last < 30) {
+        raf = requestAnimationFrame(loop);
+        return;
+      }
       const dt = last ? Math.min(now - last, 50) : 16;
       last = now;
       clock += dt;
@@ -374,6 +395,9 @@ export default function NetworkBackground() {
     const onLeave = () => {
       mouse.on = false;
     };
+    const onScroll = () => {
+      slotDirty = true;
+    };
     const onVisibility = () => (document.visibilityState === "visible" ? start() : stop());
     const offAccent = onNetworkAccent(() => {
       paletteRef.current = readPalette();
@@ -392,6 +416,7 @@ export default function NetworkBackground() {
       })
       .catch(() => {});
     window.addEventListener("resize", onResize);
+    window.addEventListener("scroll", onScroll, { passive: true });
     document.addEventListener("visibilitychange", onVisibility);
     if (fine && !still) {
       window.addEventListener("pointermove", onMove, { passive: true });
@@ -402,6 +427,7 @@ export default function NetworkBackground() {
       stop();
       offAccent();
       window.removeEventListener("resize", onResize);
+      window.removeEventListener("scroll", onScroll);
       document.removeEventListener("visibilitychange", onVisibility);
       window.removeEventListener("pointermove", onMove);
       document.documentElement.removeEventListener("pointerleave", onLeave);
