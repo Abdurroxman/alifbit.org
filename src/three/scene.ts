@@ -237,16 +237,22 @@ function roundedShadow(): CanvasTexture {
 let shared: StageHandle | null = null;
 
 /**
+ * startOpen: sahna rasm (poster) o'rnini egallaydi — qopqoq ochiq holatda boshlanadi, suzish harakati
+ * noldan sekin kuchayadi, shunda birinchi kadr rasm bilan bir xil bo'ladi.
+ */
+type SceneOptions = { docked: boolean; reducedMotion: boolean; startOpen?: boolean };
+
+/**
  * Sahna sahifa davomida bitta: bosh sahifaga qaytilganda yangi WebGL konteksti ochilmaydi,
  * mavjud canvas yangi joyga ulanadi. Kontekst yaratish qimmat va ba'zi qurilmalarda sekin.
  */
-export function getScene(opts: { docked: boolean; reducedMotion: boolean }): StageHandle {
+export function getScene(opts: SceneOptions): StageHandle {
   shared ||= createScene(opts);
   shared.setDocked(opts.docked);
   return shared;
 }
 
-function createScene(opts: { docked: boolean; reducedMotion: boolean }): StageHandle {
+function createScene(opts: SceneOptions): StageHandle {
   const canvas = document.createElement("canvas");
   let docked = opts.docked;
   let still = opts.reducedMotion;
@@ -389,12 +395,23 @@ function createScene(opts: { docked: boolean; reducedMotion: boolean }): StageHa
   const hitParts: Record<DeviceName, Object3D[]> = { laptop: [base, keys, pad, hinge], phone: [shell, pbezel, pscreen] };
   let lidPivot: Object3D = hinge;
   let lidAxis: "x" | "z" = "x";
+  // Ikkala model ham yuklanib, ular bilan kadr chizilgach sahna «tayyor» bo'ladi.
+  let modelsLeft = 2;
+  let readyDrawn = false;
+  let readyAt = 0;
+  const readyWaiters: (() => void)[] = [];
+  const loadWaiters: (() => void)[] = [];
+  function modelDone() {
+    modelsLeft = Math.max(0, modelsLeft - 1);
+    if (!modelsLeft) loadWaiters.splice(0).forEach((fn) => fn());
+    requestRender();
+  }
   const gltf = new GLTFLoader().register(bitmapTextures);
   gltf.load(
     LAPTOP_URL,
     ({ scene: model }) => {
       const lidNode = model.getObjectByName(LAPTOP_LID);
-      if (!lidNode) return;
+      if (!lidNode) return modelDone();
       model.updateMatrixWorld(true);
       // Ekran tekisligi qopqoq tuguniga bog'lanadi: qopqoq bilan birga ochilib-yopiladi.
       const sc = LAPTOP_SCREEN;
@@ -413,16 +430,16 @@ function createScene(opts: { docked: boolean; reducedMotion: boolean }): StageHa
       hitParts.laptop = [wrap];
       lidPivot = lidNode;
       lidAxis = "z";
-      requestRender();
+      modelDone();
     },
     undefined,
-    () => {},
+    modelDone,
   );
   gltf.load(
     PHONE_URL,
     ({ scene: model }) => {
       const screenNode = model.getObjectByName(PHONE_SCREEN);
-      if (!screenNode) return;
+      if (!screenNode) return modelDone();
       let u0 = Infinity;
       let u1 = -Infinity;
       screenNode.traverse((o) => {
@@ -443,16 +460,16 @@ function createScene(opts: { docked: boolean; reducedMotion: boolean }): StageHa
       [shell, pbezel, pscreen].forEach((o) => (o.visible = false));
       phone.add(wrap);
       hitParts.phone = [wrap];
-      requestRender();
+      modelDone();
     },
     undefined,
-    () => {},
+    modelDone,
   );
 
   // Holat
   let state: StageState = { section: "hero", focus: "idle", step: 1, work: null };
-  let lidAngle = still ? LID_OPEN : LID_CLOSED;
-  let lidTarget = LID_CLOSED;
+  let lidAngle = still || opts.startOpen ? LID_OPEN : LID_CLOSED;
+  let lidTarget = opts.startOpen ? LID_OPEN : LID_CLOSED;
   const openAt = performance.now() + 350;
   const pointer = { x: 0, y: 0, tx: 0, ty: 0 };
   const cur = { laptop: [...FOCUS_POSES.idle.laptop] as Place, phone: [...FOCUS_POSES.idle.phone] as Place };
@@ -551,12 +568,14 @@ function createScene(opts: { docked: boolean; reducedMotion: boolean }): StageHa
     }
 
     const t = now / 1000;
-    const float = still ? 0 : Math.sin(t * 0.9) * 0.05;
+    // Rasm o'rnini egallagan sahnada suzish tayyor bo'lgunicha yo'q, keyin 2,5 s davomida noldan kuchayadi: almashish sezilmaydi.
+    const sway = opts.startOpen ? (readyAt ? MathUtils.smoothstep(now - readyAt, 0, 2500) : 0) : 1;
+    const float = still ? 0 : Math.sin(t * 0.9) * 0.05 * sway;
     laptop.position.set(cur.laptop[0], cur.laptop[1] + float, cur.laptop[2]);
     laptop.rotation.set(spin.laptop.pitch, cur.laptop[3] + spin.laptop.yaw, 0);
     laptop.scale.setScalar(cur.laptop[4]);
-    phone.position.set(cur.phone[0], cur.phone[1] + (still ? 0 : Math.sin(t * 1.1 + 1.3) * 0.07), cur.phone[2]);
-    phone.rotation.set(-0.12 + spin.phone.pitch, cur.phone[3] + spin.phone.yaw, still ? 0 : Math.sin(t * 0.7) * 0.02);
+    phone.position.set(cur.phone[0], cur.phone[1] + (still ? 0 : Math.sin(t * 1.1 + 1.3) * 0.07 * sway), cur.phone[2]);
+    phone.rotation.set(-0.12 + spin.phone.pitch, cur.phone[3] + spin.phone.yaw, still ? 0 : Math.sin(t * 0.7) * 0.02 * sway);
     phone.scale.setScalar(cur.phone[4]);
 
     pointer.x = MathUtils.lerp(pointer.x, pointer.tx, 1 - Math.exp(-dt * 3));
@@ -585,6 +604,12 @@ function createScene(opts: { docked: boolean; reducedMotion: boolean }): StageHa
     }
 
     renderer.render(scene, camera);
+    if (!modelsLeft && !readyDrawn) {
+      readyDrawn = true;
+      // Birinchi to'liq kadr shaderlarni tayyorlashni kutib uzoq chizilishi mumkin: hisob chizish tugagan paytdan.
+      readyAt = performance.now();
+      readyWaiters.splice(0).forEach((fn) => fn());
+    }
     if (!still && dt > 0) {
       sampled++;
       if (dt > 1 / 24) slowFrames++;
@@ -733,6 +758,12 @@ function createScene(opts: { docked: boolean; reducedMotion: boolean }): StageHa
     set(next) {
       state = next;
       requestRender();
+    },
+    whenLoaded() {
+      return modelsLeft ? new Promise<void>((resolve) => loadWaiters.push(resolve)) : Promise.resolve();
+    },
+    whenReady() {
+      return readyDrawn ? Promise.resolve() : new Promise<void>((resolve) => readyWaiters.push(resolve));
     },
     setDocked(value) {
       if (docked === value) return;

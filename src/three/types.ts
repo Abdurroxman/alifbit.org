@@ -41,6 +41,10 @@ export type StageHandle = {
   detach: () => void;
   set: (state: StageState) => void;
   setDocked: (docked: boolean) => void;
+  /** Ikkala model yuklanganda (yoki yuklanmay qolganda) bajariladi. */
+  whenLoaded: () => Promise<void>;
+  /** Ikkala model yuklanib, ular bilan birinchi kadr chizilganda bajariladi. */
+  whenReady: () => Promise<void>;
 };
 
 /** Xizmat belgisi → sahna yo'nalishi. */
