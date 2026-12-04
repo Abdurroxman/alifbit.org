@@ -208,6 +208,25 @@ function useStageSection(root: RefObject<HTMLDivElement | null>) {
   return section;
 }
 
+/**
+ * Pastki bo'limlar birinchi chizishdan keyin, protsessor bo'shagan paytlarda bittadan qo'shiladi:
+ * telefonda sayt tezroq ko'rinadi va ochilishda bitta uzun qotish bo'lmaydi.
+ */
+function useStagger(total: number) {
+  const [shown, setShown] = useState(0);
+  useEffect(() => {
+    if (shown >= total) return;
+    const next = () => setShown((n) => n + 1);
+    if (typeof window.requestIdleCallback === "function") {
+      const id = window.requestIdleCallback(next, { timeout: 600 });
+      return () => window.cancelIdleCallback(id);
+    }
+    const id = window.setTimeout(next, 50);
+    return () => clearTimeout(id);
+  }, [shown, total]);
+  return shown;
+}
+
 export default function Home() {
   const root = useRef<HTMLDivElement>(null);
   const [flow, setFlow] = useState<FlowState>({ focus: "idle", step: 1 });
@@ -227,6 +246,17 @@ export default function Home() {
     examples.map(pick).filter((u): u is string => !!u && u.startsWith("/media/"));
   const shots = { laptop: shotsOf((e) => e.image), phone: shotsOf((e) => e.imageMobile) };
   const slot = useRef<HTMLDivElement>(null);
+  const later = [
+    <ServiceMarquee key="marquee" />,
+    <OfficeInvite key="office" />,
+    <AlifCallInvite key="call" />,
+    <ServiceMap key="map" />,
+    <WorkingProcess key="process" />,
+    <Course key="course" />,
+    <FAQ key="faq" priceMode="ask" />,
+    <ContactBand key="contact" />,
+  ];
+  const shown = useStagger(later.length);
   return (
     <div className="home" ref={root}>
       {/* Qurilmalar hero va «Ishlar» davomida ortda turadi, keyin sahifa bilan birga chiqib ketadi. */}
@@ -243,14 +273,7 @@ export default function Home() {
         <Hero onFlow={onFlow} slot={slot} />
         <Works onWork={onWork} />
       </div>
-      <ServiceMarquee />
-      <OfficeInvite />
-      <AlifCallInvite />
-      <ServiceMap />
-      <WorkingProcess />
-      <Course />
-      <FAQ priceMode="ask" />
-      <ContactBand />
+      {later.slice(0, shown)}
     </div>
   );
 }

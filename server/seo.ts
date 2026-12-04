@@ -405,10 +405,15 @@ const HEAD_TAGS = [
   /<link\s+rel="canonical"[^>]*>\s*/g,
   /<script\s+type="application\/ld\+json">[\s\S]*?<\/script>\s*/g,
 ];
-/** Matn nusxasi React yuklanguncha bir lahza ko'rinadi: shrift va ranglar saytnikiga yaqin, oddiy o'qiladigan sahifa. */
+/**
+ * Matn nusxasi qidiruv tizimlari va JS'siz brauzer uchun: shrift va ranglar saytnikiga yaqin, oddiy o'qiladigan sahifa.
+ * JS ishlaydigan brauzerda (theme-init.js `js-boot` qo'yadi) React chizguncha ko'rinmaydi — telefonda dizaynsiz matn
+ * lip etib chiqmaydi. Sayt kodi yuklanmay qolsa, nusxa 5 soniyadan keyin baribir ko'rinadi.
+ */
 const SNAPSHOT_STYLE =
   "<style>.seo-snapshot{max-width:760px;margin:0 auto;padding:96px 20px 64px;line-height:1.6;font-family:Manrope,system-ui,sans-serif}" +
-  ".seo-snapshot a{color:inherit}.seo-snapshot nav a,.seo-snapshot footer a{margin-right:14px}.seo-snapshot h1{font-size:2rem;line-height:1.2}</style>";
+  ".seo-snapshot a{color:inherit}.seo-snapshot nav a,.seo-snapshot footer a{margin-right:14px}.seo-snapshot h1{font-size:2rem;line-height:1.2}" +
+  "html.js-boot .seo-snapshot{visibility:hidden;animation:seo-reveal 0s 5s forwards}@keyframes seo-reveal{to{visibility:visible}}</style>";
 
 /** index.html dagi standart teglarni olib tashlab, sahifaga xos teglar, matn va schema.org ni qo'yadi. */
 export function renderHtml(

@@ -12,6 +12,8 @@
     } catch (e) {}
   }
   document.documentElement.setAttribute("data-theme", t);
+  // JS ishlayapti: qidiruv tizimlari uchun matn nusxasi sayt chizilguncha yashiriladi (server/seo.ts).
+  document.documentElement.classList.add("js-boot");
   var meta = document.querySelector('meta[name="theme-color"]');
   if (meta) meta.setAttribute("content", t === "dark" ? "#0B0D0C" : "#F9F8F5");
 })();
