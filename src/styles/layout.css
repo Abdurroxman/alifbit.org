@@ -104,6 +104,14 @@
   backdrop-filter: saturate(1.4) blur(16px);
   box-shadow: 0 1px 0 var(--header-shadow);
 }
+/* Sensorli qurilmada orqa fonni xiralashtirish o'rniga zich fon: aylantirishda GPU yengil bo'ladi. */
+@media not all and (hover: hover) and (pointer: fine) {
+  .header.is-scrolled {
+    background: var(--ivory);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
 .header.is-hidden {
   transform: translateY(-100%);
 }

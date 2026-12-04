@@ -125,6 +125,13 @@
   }
 }
 
+/* Sensorli qurilmada katta xiralashtirilgan dog'lar harakatlanmaydi: har kadrda qayta xiralashtirish GPU'ni band qiladi. */
+@media not all and (hover: hover) and (pointer: fine) {
+  .hero-glow i {
+    animation: none;
+  }
+}
+
 /* 3D sahna. Telefonda — hero ichidagi blok; katta ekranda — bo'limlar ortida yopishib turadigan qatlam. */
 .stage {
   position: relative;

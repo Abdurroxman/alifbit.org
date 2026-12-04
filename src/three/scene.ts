@@ -254,7 +254,10 @@ function createScene(opts: { docked: boolean; reducedMotion: boolean }): StageHa
   let quality = 1;
   let slowFrames = 0;
   let sampled = 0;
-  const renderer = new WebGLRenderer({ canvas, antialias: true, alpha: true });
+  // Sensorli qurilma (telefon, Telegram ichidagi brauzer): silliqlash o'chiq, piksel zichligi pastroq,
+  // materiallar soddaroq — sahna ishga tushishi va har kadr kuchsiz GPU'da yengil bo'ladi.
+  const lite = !matchMedia("(hover: hover) and (pointer: fine)").matches;
+  const renderer = new WebGLRenderer({ canvas, antialias: !lite, alpha: true, powerPreference: lite ? "low-power" : "default" });
   renderer.setClearColor(0x000000, 0);
   renderer.toneMapping = ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.05;
@@ -276,7 +279,7 @@ function createScene(opts: { docked: boolean; reducedMotion: boolean }): StageHa
 
   const textures = new Map<string, Texture>();
   const loader = new TextureLoader();
-  const maxAniso = Math.min(8, renderer.capabilities.getMaxAnisotropy());
+  const maxAniso = Math.min(lite ? 2 : 8, renderer.capabilities.getMaxAnisotropy());
   // Telefon ekrani modelning o'z UV'sida (glTF: v yuqoridan pastga), noutbuk ekrani — oddiy tekislik.
   const flip: Record<Device, boolean> = { laptop: true, phone: true };
   /** Skrinshot ekran nisbatiga «cover» qilib, yuqori chetidan kesiladi: rasm cho'zilmaydi. */
@@ -362,7 +365,9 @@ function createScene(opts: { docked: boolean; reducedMotion: boolean }): StageHa
   const phone = new Group();
   const shell = new Mesh(
     new RoundedBoxGeometry(0.95, 1.95, 0.1, 6, 0.12),
-    new MeshPhysicalMaterial({ color: 0x244534, metalness: 0.55, roughness: 0.28, clearcoat: 0.7, clearcoatRoughness: 0.2 }),
+    lite
+      ? new MeshStandardMaterial({ color: 0x244534, metalness: 0.55, roughness: 0.28 })
+      : new MeshPhysicalMaterial({ color: 0x244534, metalness: 0.55, roughness: 0.28, clearcoat: 0.7, clearcoatRoughness: 0.2 }),
   );
   shell.position.y = 0.975;
   phone.add(shell);
@@ -487,7 +492,7 @@ function createScene(opts: { docked: boolean; reducedMotion: boolean }): StageHa
     const h = box.clientHeight;
     if (!w || !h) return;
     // Piksellar soni chegaralanadi: juda katta kadr kuchsiz GPU'ni to'xtatib qo'yadi.
-    const ratio = Math.min(window.devicePixelRatio || 1, docked ? 1.75 : 1.5) * quality;
+    const ratio = Math.min(window.devicePixelRatio || 1, docked ? 1.75 : lite ? 1.25 : 1.5) * quality;
     const pr = Math.min(ratio, Math.sqrt(MAX_PIXELS / (w * h)));
     // canvas.width'ga hatto o'sha qiymat berilsa ham chizish buferi qayta ajratiladi — faqat o'zgarganda.
     const key = `${w}x${h}@${pr}`;

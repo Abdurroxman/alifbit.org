@@ -129,8 +129,10 @@ export default function NetworkBackground() {
     const ctx = canvas?.getContext("2d");
     const measure = document.createElement("canvas").getContext("2d");
     if (!canvas || !ctx || !measure) return;
-    const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const fine = matchMedia("(hover: hover) and (pointer: fine)").matches;
+    // Sensorli qurilmada (telefon, Telegram ichidagi brauzer) to'r bir marta chiziladi: har kadrdagi
+    // to'liq ekran chizish va joylashuv o'lchovi kuchsiz protsessorda aylantirishni qotiradi.
+    const still = matchMedia("(prefers-reduced-motion: reduce)").matches || !fine;
     const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
     let w = 0;
     let h = 0;

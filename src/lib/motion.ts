@@ -35,7 +35,9 @@ export function bootMotion() {
   } catch {
     seen = false;
   }
-  introMode = forced || (path === "/" && !seen) ? "full" : "short";
+  // Sensorli qurilmada (telefon, Telegram ichidagi brauzer) to'liq kirish o'rniga qisqasi: sahifa tezroq ochiladi.
+  const touch = !matchMedia("(hover: hover) and (pointer: fine)").matches;
+  introMode = forced || (path === "/" && !seen && !touch) ? "full" : "short";
   html.classList.add("intro-running", `intro-${introMode}`);
 }
 
