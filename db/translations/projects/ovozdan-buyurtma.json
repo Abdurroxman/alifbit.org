@@ -37,50 +37,76 @@
     "ownerView": ["A ready order card — no listening needed", "The original voice message if needed", "A new row in the spreadsheet or CRM"],
     "fit": ["Water and gas delivery", "Building materials stores", "Wholesale trade", "Repair services", "Pharmacies", "Small manufacturers"]
   },
+  "tr": {
+    "name": "Sesli sipariş botu",
+    "summary": "Müşterinin sesli mesajından ürünü, miktarı ve adresi ayıklar. Müşteri onayladıktan sonra sipariş tabloya veya müşteri yönetim sistemine yazılır.",
+    "description": "Birçok müşteri yazmak yerine konuşmayı tercih eder. Bot sesli mesajı metne çevirir, içinden ürünü, miktarı, adresi ve saati ayıklayıp düzenli bir kartta toplar. Müşteri tek düğmeyle onaylar, sipariş de tabloya veya CRM’e düşer. Özbekçe, Rusça ve karışık konuşmayı anlar.",
+    "purpose": "Sesli mesajları dinleyip elle yeniden yazmaya giden zamanı ortadan kaldırmak.",
+    "features": [
+      "Sesli mesajı metne çevirme — Özbekçe, Rusça ve karışık konuşma",
+      "Ürün, miktar, adres ve saati ayıklama",
+      "Anlaşılmayan yeri müşteriye tekrar sorma",
+      "Müşteriye onaylama ve düzeltme düğmeleri",
+      "Google Sheets, amoCRM veya Bitrix24’e yazma",
+      "Temsilciye metin ve asıl ses kaydı birlikte"
+    ],
+    "platforms": ["Telegram botu", "AI"],
+    "problem": "Müşteri bir dakikalık sesli mesaj gönderir: “Merhaba, şu dün aldığım şeyden…”. Temsilci onu dinler, tekrar dinler, sonra elle yazar. Gün sonunda onlarca sesli mesaj birikir — bazıları dinlenmeden kalır.",
+    "customerView": ["Her zamanki gibi sesli mesaj gönderme", "Anlaşılan siparişin net kartı", "Onaylama veya düzeltme düğmesi"],
+    "ownerView": ["Hazır sipariş kartı — dinlemek gerekmez", "Gerekirse asıl sesli mesaj", "Tabloda veya CRM’de yeni satır"],
+    "fit": ["Su ve gaz dağıtıcıları", "İnşaat malzemeleri mağazaları", "Toptan ticaret", "Tadilat hizmetleri", "Eczaneler", "Küçük üretim"]
+  },
   "steps": [
-    { "ru": { "title": "Голосовое", "text": "Клиент, как обычно, наговаривает сообщение боту." }, "en": { "title": "Voice message", "text": "The customer simply records a message to the bot." } },
-    { "ru": { "title": "Текст", "text": "AI превращает голос в текст." }, "en": { "title": "Text", "text": "AI turns the voice into text." } },
-    { "ru": { "title": "Разбор", "text": "Из текста выделяются товар, количество, адрес и время." }, "en": { "title": "Extraction", "text": "The product, quantity, address and time are pulled from the text." } },
-    { "ru": { "title": "Подтверждение", "text": "Клиент получает готовую карточку и нажимает «Верно» или «Исправить»." }, "en": { "title": "Confirmation", "text": "The customer gets a ready card and taps “Correct” or “Edit”." } },
-    { "ru": { "title": "Запись", "text": "Подтверждённый заказ попадает в таблицу или CRM, менеджеру приходит уведомление." }, "en": { "title": "Recording", "text": "The confirmed order goes into the spreadsheet or CRM, and the manager is notified." } }
+    { "ru": { "title": "Голосовое", "text": "Клиент, как обычно, наговаривает сообщение боту." }, "en": { "title": "Voice message", "text": "The customer simply records a message to the bot." }, "tr": { "title": "Sesli mesaj", "text": "Müşteri bota her zamanki gibi konuşarak mesaj gönderir." } },
+    { "ru": { "title": "Текст", "text": "AI превращает голос в текст." }, "en": { "title": "Text", "text": "AI turns the voice into text." }, "tr": { "title": "Metin", "text": "AI sesi metne çevirir." } },
+    { "ru": { "title": "Разбор", "text": "Из текста выделяются товар, количество, адрес и время." }, "en": { "title": "Extraction", "text": "The product, quantity, address and time are pulled from the text." }, "tr": { "title": "Ayıklama", "text": "Metinden ürün, miktar, adres ve saat ayıklanır." } },
+    { "ru": { "title": "Подтверждение", "text": "Клиент получает готовую карточку и нажимает «Верно» или «Исправить»." }, "en": { "title": "Confirmation", "text": "The customer gets a ready card and taps “Correct” or “Edit”." }, "tr": { "title": "Onay", "text": "Müşteriye hazır kart gider; “Doğru” veya “Düzelt” düğmesine basar." } },
+    { "ru": { "title": "Запись", "text": "Подтверждённый заказ попадает в таблицу или CRM, менеджеру приходит уведомление." }, "en": { "title": "Recording", "text": "The confirmed order goes into the spreadsheet or CRM, and the manager is notified." }, "tr": { "title": "Kayıt", "text": "Onaylanan sipariş tabloya veya CRM’e düşer, temsilciye bildirim gider." } }
   ],
   "beforeAfter": [
-    { "ru": { "before": "Каждое голосовое слушают и записывают вручную", "after": "Заказ приходит готовой карточкой" }, "en": { "before": "Every voice message is played and typed up by hand", "after": "The order arrives as a ready card" } },
-    { "ru": { "before": "Количество или адрес слышат неправильно", "after": "Клиент видит карточку и сам подтверждает" }, "en": { "before": "Quantities or addresses are misheard", "after": "The customer sees the card and confirms it" } },
-    { "ru": { "before": "Голосовые остаются непрослушанными", "after": "Каждое — отдельная строка в таблице" }, "en": { "before": "Voice messages go unheard", "after": "Each one becomes its own row in the sheet" } }
+    { "ru": { "before": "Каждое голосовое слушают и записывают вручную", "after": "Заказ приходит готовой карточкой" }, "en": { "before": "Every voice message is played and typed up by hand", "after": "The order arrives as a ready card" }, "tr": { "before": "Her sesli mesaj dinlenip elle yazılır", "after": "Sipariş hazır bir kart olarak gelir" } },
+    { "ru": { "before": "Количество или адрес слышат неправильно", "after": "Клиент видит карточку и сам подтверждает" }, "en": { "before": "Quantities or addresses are misheard", "after": "The customer sees the card and confirms it" }, "tr": { "before": "Miktar veya adres yanlış duyulur", "after": "Müşteri kartı görüp kendisi onaylar" } },
+    { "ru": { "before": "Голосовые остаются непрослушанными", "after": "Каждое — отдельная строка в таблице" }, "en": { "before": "Voice messages go unheard", "after": "Each one becomes its own row in the sheet" }, "tr": { "before": "Sesli mesajlar dinlenmeden kalır", "after": "Her biri tabloda ayrı bir satır" } }
   ],
   "faq": [
-    { "ru": { "q": "Понимает ли он диалект или смешанную речь?", "a": "Хорошо понимает узбекскую, русскую и смешанную речь. Если что-то неясно, не угадывает, а уточняет у клиента." }, "en": { "q": "Does it understand dialects or mixed speech?", "a": "It handles Uzbek, Russian and mixed speech well. If something is unclear, it doesn’t guess — it asks the customer." } },
-    { "ru": { "q": "Что если клиент не подтвердит карточку?", "a": "Есть кнопка «Исправить»: клиент пишет или говорит, что изменить, и карточка обновляется." }, "en": { "q": "What if the customer doesn’t confirm the card?", "a": "There’s an “Edit” button: the customer types or says what to change, and the card updates." } },
-    { "ru": { "q": "Сколько стоит AI?", "a": "Расход на распознавание голоса и анализ считается отдельно, поминутно; примерные ежемесячные затраты назовём заранее." }, "en": { "q": "How much does the AI cost?", "a": "Speech-to-text and analysis are billed separately, by the minute; we’ll tell you the estimated monthly cost upfront." } }
+    { "ru": { "q": "Понимает ли он диалект или смешанную речь?", "a": "Хорошо понимает узбекскую, русскую и смешанную речь. Если что-то неясно, не угадывает, а уточняет у клиента." }, "en": { "q": "Does it understand dialects or mixed speech?", "a": "It handles Uzbek, Russian and mixed speech well. If something is unclear, it doesn’t guess — it asks the customer." }, "tr": { "q": "Şiveyi veya karışık konuşmayı anlar mı?", "a": "Özbekçe, Rusça ve karışık konuşmayı iyi anlar. Anlaşılmayan bir yer olursa tahmin yürütmez — müşteriye sorarak netleştirir." } },
+    { "ru": { "q": "Что если клиент не подтвердит карточку?", "a": "Есть кнопка «Исправить»: клиент пишет или говорит, что изменить, и карточка обновляется." }, "en": { "q": "What if the customer doesn’t confirm the card?", "a": "There’s an “Edit” button: the customer types or says what to change, and the card updates." }, "tr": { "q": "Müşteri kartı onaylamazsa ne olur?", "a": "“Düzelt” düğmesi var: müşteri değişikliği yazar veya söyler, kart güncellenir." } },
+    { "ru": { "q": "Сколько стоит AI?", "a": "Расход на распознавание голоса и анализ считается отдельно, поминутно; примерные ежемесячные затраты назовём заранее." }, "en": { "q": "How much does the AI cost?", "a": "Speech-to-text and analysis are billed separately, by the minute; we’ll tell you the estimated monthly cost upfront." }, "tr": { "q": "AI için ne kadar ödenir?", "a": "Sesi metne çevirme ve analiz tüketimi dakikaya göre ayrıca hesaplanır; aylık tahmini tüketimi önceden bildiririz." } }
   ],
   "demo": {
     "ru": { "bot": "Вода «Мусаффо»" },
     "en": { "bot": "Musaffo Water" },
+    "tr": { "bot": "Musaffo su" },
     "nodes": [
       {
         "ru": { "messages": ["Вода «Мусаффо». Напишите заказ или отправьте голосовое сообщение."], "buttons": ["Отправить голосовое · 0:18"] },
-        "en": { "messages": ["Musaffo Water. Type your order or send a voice message."], "buttons": ["Send a voice message · 0:18"] }
+        "en": { "messages": ["Musaffo Water. Type your order or send a voice message."], "buttons": ["Send a voice message · 0:18"] },
+        "tr": { "messages": ["Musaffo su. Siparişinizi yazın veya sesli mesaj gönderin."], "buttons": ["Sesli mesaj gönder · 0:18"] }
       },
       {
         "ru": { "messages": ["Ваше голосовое сообщение:\n«Здравствуйте, привезите завтра утром две большие воды, пустые бутыли верну. Адрес тот же — Караташ 15, третий этаж.»", "Я понял ваш заказ так:"], "card": { "title": "Заказ", "lines": ["Вода 19 л — 2 шт.", "Возврат пустой тары — 2 шт.", "Адрес: Караташ 15, 3-й этаж", "Время: завтра, 9:00–12:00", "Итого: 36 000 сум"] }, "buttons": ["Верно", "Исправить"] },
-        "en": { "messages": ["Your voice message:\n“Hi, please bring two big bottles of water tomorrow morning, I’ll return the empties. Same address — Qoratosh 15, third floor.”", "Here’s how I understood your order:"], "card": { "title": "Order", "lines": ["Water 19 L — 2 pcs", "Empty bottles returned — 2 pcs", "Address: Qoratosh 15, 3rd floor", "Time: tomorrow, 9:00–12:00", "Total: 36,000 UZS"] }, "buttons": ["Correct", "Edit"] }
+        "en": { "messages": ["Your voice message:\n“Hi, please bring two big bottles of water tomorrow morning, I’ll return the empties. Same address — Qoratosh 15, third floor.”", "Here’s how I understood your order:"], "card": { "title": "Order", "lines": ["Water 19 L — 2 pcs", "Empty bottles returned — 2 pcs", "Address: Qoratosh 15, 3rd floor", "Time: tomorrow, 9:00–12:00", "Total: 36,000 UZS"] }, "buttons": ["Correct", "Edit"] },
+        "tr": { "messages": ["Sesli mesajınız:\n“Merhaba, yarın sabah iki büyük su getirin, boşlarını geri vereceğim. Adres aynı — Qoratosh 15, üçüncü kat.”", "Siparişinizi şöyle anladım:"], "card": { "title": "Sipariş", "lines": ["Su 19 l — 2 adet", "Boş damacana iade edilecek — 2 adet", "Adres: Qoratosh 15, 3. kat", "Saat: yarın, 9:00–12:00", "Toplam: 36 000 UZS"] }, "buttons": ["Doğru", "Düzelt"] }
       },
       {
         "ru": { "messages": ["Что изменим?"], "buttons": ["Пусть будет 3 шт.", "Привезите вечером"] },
-        "en": { "messages": ["What should we change?"], "buttons": ["Make it 3", "Bring it in the evening"] }
+        "en": { "messages": ["What should we change?"], "buttons": ["Make it 3", "Bring it in the evening"] },
+        "tr": { "messages": ["Neyi değiştirelim?"], "buttons": ["3 adet olsun", "Akşam getirin"] }
       },
       {
         "ru": { "messages": ["Принято! Курьер приедет завтра с 9:00 до 12:00."], "owner": { "title": "Новый заказ (из голосового)", "lines": ["Караташ 15, 3-й этаж · завтра 9–12", "Вода 19 л × 2 · тара возвращается", "Записано в Google Sheets · исходное голосовое приложено"] } },
-        "en": { "messages": ["Got it! The courier will come tomorrow between 9:00 and 12:00."], "owner": { "title": "New order (from voice)", "lines": ["Qoratosh 15, 3rd floor · tomorrow 9–12", "Water 19 L × 2 · empties returned", "Written to Google Sheets · original voice attached"] } }
+        "en": { "messages": ["Got it! The courier will come tomorrow between 9:00 and 12:00."], "owner": { "title": "New order (from voice)", "lines": ["Qoratosh 15, 3rd floor · tomorrow 9–12", "Water 19 L × 2 · empties returned", "Written to Google Sheets · original voice attached"] } },
+        "tr": { "messages": ["Alındı! Kurye yarın 9:00–12:00 arasında gelecek."], "owner": { "title": "Yeni sipariş (sesten)", "lines": ["Qoratosh 15, 3. kat · yarın 9–12", "Su 19 l × 2 · damacana iade", "Google Sheets’e yazıldı · asıl ses eklendi"] } }
       },
       {
         "ru": { "messages": ["Обновлено: 3 шт., итого 54 000 сум. Курьер приедет завтра с 9:00 до 12:00."], "owner": { "title": "Новый заказ (из голосового)", "lines": ["Караташ 15, 3-й этаж · завтра 9–12", "Вода 19 л × 3 · возврат 2 бутылей", "Клиент сам исправил количество"] } },
-        "en": { "messages": ["Updated: 3 pcs, total 54,000 UZS. The courier will come tomorrow between 9:00 and 12:00."], "owner": { "title": "New order (from voice)", "lines": ["Qoratosh 15, 3rd floor · tomorrow 9–12", "Water 19 L × 3 · 2 empties returned", "Customer corrected the quantity"] } }
+        "en": { "messages": ["Updated: 3 pcs, total 54,000 UZS. The courier will come tomorrow between 9:00 and 12:00."], "owner": { "title": "New order (from voice)", "lines": ["Qoratosh 15, 3rd floor · tomorrow 9–12", "Water 19 L × 3 · 2 empties returned", "Customer corrected the quantity"] } },
+        "tr": { "messages": ["Güncellendi: 3 adet, toplam 54 000 UZS. Kurye yarın 9:00–12:00 arasında gelecek."], "owner": { "title": "Yeni sipariş (sesten)", "lines": ["Qoratosh 15, 3. kat · yarın 9–12", "Su 19 l × 3 · 2 damacana iade", "Müşteri miktarı kendisi düzeltti"] } }
       },
       {
         "ru": { "messages": ["Обновлено: завтра 17:00–20:00. Курьер приедет в это время."], "owner": { "title": "Новый заказ (из голосового)", "lines": ["Караташ 15, 3-й этаж · завтра 17–20", "Вода 19 л × 2 · тара возвращается", "Клиент сам исправил время"] } },
-        "en": { "messages": ["Updated: tomorrow 17:00–20:00. The courier will come in that window."], "owner": { "title": "New order (from voice)", "lines": ["Qoratosh 15, 3rd floor · tomorrow 17–20", "Water 19 L × 2 · empties returned", "Customer corrected the time"] } }
+        "en": { "messages": ["Updated: tomorrow 17:00–20:00. The courier will come in that window."], "owner": { "title": "New order (from voice)", "lines": ["Qoratosh 15, 3rd floor · tomorrow 17–20", "Water 19 L × 2 · empties returned", "Customer corrected the time"] } },
+        "tr": { "messages": ["Güncellendi: yarın 17:00–20:00. Kurye bu aralıkta gelecek."], "owner": { "title": "Yeni sipariş (sesten)", "lines": ["Qoratosh 15, 3. kat · yarın 17–20", "Su 19 l × 2 · damacana iade", "Müşteri saati kendisi düzeltti"] } }
       }
     ]
   }

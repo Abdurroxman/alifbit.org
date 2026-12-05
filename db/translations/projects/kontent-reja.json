@@ -39,46 +39,72 @@
     "ownerView": ["A ready weekly plan every Monday", "Approval buttons for every post", "Content calendar in Notion or a spreadsheet", "Ready copy at publishing time"],
     "fit": ["Cafes and restaurants", "Beauty salons", "Training centers", "Online stores", "Personal brands and experts", "Clinics"]
   },
+  "tr": {
+    "name": "Gönderi hazırlama asistanı",
+    "summary": "İşletmeniz için haftalık konuları ve gönderi metinlerini hazırlar. Siz onları kontrol edip onaylar veya değiştirirsiniz.",
+    "description": "Asistan; işletmenize, ürünlerinize ve üslubunuza göre haftalık gönderi planını hazırlar: konu, metin, görsel fikri ve yayın saati. Her pazartesi plan Telegram’a gelir; siz her gönderiyi onaylar, yeniden yazdırır veya çıkarırsınız. Onaylananlar Google Sheets veya Notion’daki içerik takvimine düşer.",
+    "purpose": "“Bugün ne paylaşacağız?” sorusuna her gün zaman harcamamak ve sayfayı düzenli yürütmek.",
+    "features": [
+      "İşletmenize ve üslubunuza uyarlanmış metinler",
+      "Haftalık plan: konu, metin, görsel fikri, saat",
+      "Her gönderiyi onaylama, yeniden yazdırma veya çıkarma",
+      "Bayramları ve sezonluk tarihleri dikkate alma",
+      "Google Sheets veya Notion içerik takvimi",
+      "Telegram kanalında otomatik paylaşım",
+      "Instagram ve Telegram için ayrı format"
+    ],
+    "platforms": ["Telegram botu", "AI", "Notion / Google Sheets"],
+    "problem": "Sayfa haftalarca güncellenmeden kalır: iş çok, gönderi yazmaya zaman yok. SMM uzmanı pahalıdır veya işletmeyi iyi tanımaz. Sonuçta gönderiler gelişigüzel ve birbirine benzer çıkar.",
+    "customerView": ["Düzenli ve derli toplu gönderiler", "Ürünler ve kampanyalar hakkında zamanında duyuru", "Aynı üslup ve tarz"],
+    "ownerView": ["Her pazartesi hazır haftalık plan", "Her gönderi için onay düğmeleri", "İçerik takvimi Notion’da veya tabloda", "Yayın saatinde hazır metin"],
+    "fit": ["Kafe ve restoranlar", "Güzellik salonları", "Eğitim merkezleri", "Çevrimiçi mağazalar", "Kişisel marka ve uzmanlar", "Klinikler"]
+  },
   "steps": [
-    { "ru": { "title": "Знакомство", "text": "Один раз записываем ваш бизнес, продукты, клиентов и тон." }, "en": { "title": "Onboarding", "text": "We record your business, products, customers and tone once." } },
-    { "ru": { "title": "План", "text": "Каждый понедельник AI составляет план на неделю." }, "en": { "title": "Plan", "text": "Every Monday the AI drafts a weekly plan." } },
-    { "ru": { "title": "Утверждение", "text": "Вы утверждаете каждый пост в Telegram или просите переписать." }, "en": { "title": "Approval", "text": "You approve each post in Telegram or ask for a rewrite." } },
-    { "ru": { "title": "Календарь", "text": "Утверждённые посты попадают в контент-календарь." }, "en": { "title": "Calendar", "text": "Approved posts go into the content calendar." } },
-    { "ru": { "title": "Публикация", "text": "В назначенное время пост выходит в канале, а текст для Instagram приходит вам." }, "en": { "title": "Publishing", "text": "At the scheduled time the post goes out to the channel, and the Instagram copy is sent to you." } }
+    { "ru": { "title": "Знакомство", "text": "Один раз записываем ваш бизнес, продукты, клиентов и тон." }, "en": { "title": "Onboarding", "text": "We record your business, products, customers and tone once." }, "tr": { "title": "Tanışma", "text": "İşletmenizi, ürünleri, müşterileri ve üslubunuzu bir kez kaydederiz." } },
+    { "ru": { "title": "План", "text": "Каждый понедельник AI составляет план на неделю." }, "en": { "title": "Plan", "text": "Every Monday the AI drafts a weekly plan." }, "tr": { "title": "Plan", "text": "Her pazartesi AI haftalık planı hazırlar." } },
+    { "ru": { "title": "Утверждение", "text": "Вы утверждаете каждый пост в Telegram или просите переписать." }, "en": { "title": "Approval", "text": "You approve each post in Telegram or ask for a rewrite." }, "tr": { "title": "Onay", "text": "Siz her gönderiyi Telegram’da onaylar veya yeniden yazdırırsınız." } },
+    { "ru": { "title": "Календарь", "text": "Утверждённые посты попадают в контент-календарь." }, "en": { "title": "Calendar", "text": "Approved posts go into the content calendar." }, "tr": { "title": "Takvim", "text": "Onaylanan gönderiler içerik takvimine düşer." } },
+    { "ru": { "title": "Публикация", "text": "В назначенное время пост выходит в канале, а текст для Instagram приходит вам." }, "en": { "title": "Publishing", "text": "At the scheduled time the post goes out to the channel, and the Instagram copy is sent to you." }, "tr": { "title": "Yayın", "text": "Belirlenen saatte gönderi kanalda yayınlanır, Instagram metni size gelir." } }
   ],
   "beforeAfter": [
-    { "ru": { "before": "На посты каждый день уходит время", "after": "Недельный план утверждается за один раз" }, "en": { "before": "Writing posts eats time every day", "after": "The weekly plan is approved in one go" } },
-    { "ru": { "before": "Страница неделями молчит", "after": "Посты выходят регулярно по плану" }, "en": { "before": "The page stays silent for weeks", "after": "Posts go out regularly to plan" } },
-    { "ru": { "before": "Трудно найти идею", "after": "Каждую неделю готовы идеи под сезон и продукт" }, "en": { "before": "Ideas are hard to come by", "after": "Every week brings ideas that fit the season and product" } }
+    { "ru": { "before": "На посты каждый день уходит время", "after": "Недельный план утверждается за один раз" }, "en": { "before": "Writing posts eats time every day", "after": "The weekly plan is approved in one go" }, "tr": { "before": "Gönderi yazmaya her gün zaman gider", "after": "Haftalık plan tek seferde onaylanır" } },
+    { "ru": { "before": "Страница неделями молчит", "after": "Посты выходят регулярно по плану" }, "en": { "before": "The page stays silent for weeks", "after": "Posts go out regularly to plan" }, "tr": { "before": "Sayfa haftalarca sessiz kalır", "after": "Gönderiler plana göre düzenli çıkar" } },
+    { "ru": { "before": "Трудно найти идею", "after": "Каждую неделю готовы идеи под сезон и продукт" }, "en": { "before": "Ideas are hard to come by", "after": "Every week brings ideas that fit the season and product" }, "tr": { "before": "Fikir bulmak zor", "after": "Her hafta sezona ve ürüne uygun fikirler hazır" } }
   ],
   "faq": [
-    { "ru": { "q": "Тексты не будут звучать «как робот»?", "a": "Вначале настраиваем ваш тон и даём в качестве образца ваши лучшие посты. И каждый пост всё равно утверждаете вы." }, "en": { "q": "Won’t the copy sound robotic?", "a": "At the start we tune it to your tone and use your best posts as examples. And you still approve every post." } },
-    { "ru": { "q": "Он сам публикует посты?", "a": "В Telegram-канал может публиковать автоматически. А для Instagram готовый текст и идея картинки приходят вам ко времени публикации." }, "en": { "q": "Does it publish posts itself?", "a": "It can post to your Telegram channel automatically. For Instagram, the ready copy and image idea are sent to you at publishing time." } },
-    { "ru": { "q": "Он готовит и картинки?", "a": "Для каждого поста пишет конкретную идею картинки; при необходимости подключим и создание картинок с помощью AI." }, "en": { "q": "Does it make images too?", "a": "It writes a specific image idea for every post; if needed, we can also connect AI image generation." } }
+    { "ru": { "q": "Тексты не будут звучать «как робот»?", "a": "Вначале настраиваем ваш тон и даём в качестве образца ваши лучшие посты. И каждый пост всё равно утверждаете вы." }, "en": { "q": "Won’t the copy sound robotic?", "a": "At the start we tune it to your tone and use your best posts as examples. And you still approve every post." }, "tr": { "q": "Metinler “robot gibi” olmaz mı?", "a": "Başlangıçta üslubunuzu ayarlarız ve en iyi gönderilerinizi örnek olarak veririz. Her gönderiyi yine de siz onaylarsınız." } },
+    { "ru": { "q": "Он сам публикует посты?", "a": "В Telegram-канал может публиковать автоматически. А для Instagram готовый текст и идея картинки приходят вам ко времени публикации." }, "en": { "q": "Does it publish posts itself?", "a": "It can post to your Telegram channel automatically. For Instagram, the ready copy and image idea are sent to you at publishing time." }, "tr": { "q": "Gönderileri kendisi mi paylaşır?", "a": "Telegram kanalında otomatik olarak paylaşabilir. Instagram için ise hazır metin ve görsel fikri yayın saatinde size gelir." } },
+    { "ru": { "q": "Он готовит и картинки?", "a": "Для каждого поста пишет конкретную идею картинки; при необходимости подключим и создание картинок с помощью AI." }, "en": { "q": "Does it make images too?", "a": "It writes a specific image idea for every post; if needed, we can also connect AI image generation." }, "tr": { "q": "Görsel de hazırlar mı?", "a": "Her gönderi için net bir görsel fikri yazar; gerekirse AI ile görsel oluşturmayı da bağlarız." } }
   ],
   "demo": {
     "ru": { "bot": "Ширин Лахза · план" },
     "en": { "bot": "Shirin Lahza · plan" },
+    "tr": { "bot": "Shirin lahza · plan" },
     "nodes": [
       {
         "ru": { "messages": ["Доброе утро! План на эту неделю для кондитерской «Ширин Лахза» готов: 5 постов."], "card": { "title": "План недели", "lines": ["Пн — Новинка: фисташковый торт", "Ср — Как готовится торт", "Пт — Вопрос: за сколько дней заказывать?", "Сб — Акция выходного дня", "Вс — Знакомство с командой"] }, "buttons": ["Посмотреть пост на понедельник"] },
-        "en": { "messages": ["Good morning! This week’s plan for the Shirin Lahza patisserie is ready: 5 posts."], "card": { "title": "Weekly plan", "lines": ["Mon — New: pistachio cake", "Wed — How a cake is made", "Fri — Q&A: how many days ahead to order?", "Sat — Weekend promotion", "Sun — Meet the team"] }, "buttons": ["See Monday’s post"] }
+        "en": { "messages": ["Good morning! This week’s plan for the Shirin Lahza patisserie is ready: 5 posts."], "card": { "title": "Weekly plan", "lines": ["Mon — New: pistachio cake", "Wed — How a cake is made", "Fri — Q&A: how many days ahead to order?", "Sat — Weekend promotion", "Sun — Meet the team"] }, "buttons": ["See Monday’s post"] },
+        "tr": { "messages": ["Günaydın! Shirin lahza pastanesi için bu haftanın planı hazır: 5 gönderi."], "card": { "title": "Hafta planı", "lines": ["Pzt — Yeni ürün: fıstıklı pasta", "Çar — Pasta nasıl hazırlanır", "Cum — Soru: sipariş kaç gün önceden?", "Cmt — Hafta sonu kampanyası", "Paz — Ekiple tanışma"] }, "buttons": ["Pazartesi gönderisini gör"] }
       },
       {
         "ru": { "messages": ["Понедельник, 10:00 · Instagram и Telegram"], "card": { "title": "Фисташковый торт уже здесь", "lines": ["Лёгкий крем, хрустящая фисташка и щепотка соли — наш новый торт на витрине с этой недели.", "Заказ целого торта принимается за 1 день.", "Идея картинки: отрезанный кусочек, сбоку, при дневном свете"] }, "buttons": ["Утвердить", "Сделай короче"] },
-        "en": { "messages": ["Monday, 10:00 · Instagram and Telegram"], "card": { "title": "Pistachio cake is here", "lines": ["Light cream, crunchy pistachio and a pinch of salt — our new cake is in the display case from this week.", "Whole cakes can be ordered 1 day in advance.", "Image idea: a cut slice, side view, daylight"] }, "buttons": ["Approve", "Make it shorter"] }
+        "en": { "messages": ["Monday, 10:00 · Instagram and Telegram"], "card": { "title": "Pistachio cake is here", "lines": ["Light cream, crunchy pistachio and a pinch of salt — our new cake is in the display case from this week.", "Whole cakes can be ordered 1 day in advance.", "Image idea: a cut slice, side view, daylight"] }, "buttons": ["Approve", "Make it shorter"] },
+        "tr": { "messages": ["Pazartesi, 10:00 · Instagram ve Telegram"], "card": { "title": "Fıstıklı pasta geldi", "lines": ["Hafif krema, çıtır fıstık ve bir tutam tuz — yeni pastamız bu haftadan itibaren vitrinde.", "Bütün pasta siparişi 1 gün önceden alınır.", "Görsel fikri: kesilmiş dilim, yandan, gün ışığı"] }, "buttons": ["Onayla", "Daha kısa yap"] }
       },
       {
         "ru": { "messages": ["Короткий вариант:"], "card": { "title": "Фисташковый торт уже здесь", "lines": ["Фисташка, крем и хрустящий слой. На витрине с этой недели — закажите целый торт за 1 день."] }, "buttons": ["Утвердить"] },
-        "en": { "messages": ["Short version:"], "card": { "title": "Pistachio cake is here", "lines": ["Pistachio, cream and a crunchy layer. In the display case from this week — order a whole cake 1 day ahead."] }, "buttons": ["Approve"] }
+        "en": { "messages": ["Short version:"], "card": { "title": "Pistachio cake is here", "lines": ["Pistachio, cream and a crunchy layer. In the display case from this week — order a whole cake 1 day ahead."] }, "buttons": ["Approve"] },
+        "tr": { "messages": ["Kısa sürüm:"], "card": { "title": "Fıstıklı pasta geldi", "lines": ["Fıstık, krema ve çıtır katman. Bu haftadan itibaren vitrinde — bütün pastayı 1 gün önceden sipariş edin."] }, "buttons": ["Onayla"] }
       },
       {
         "ru": { "messages": ["Утверждено. Пост выйдет в канале в понедельник в 10:00, текст для Instagram придёт вам в это же время."], "buttons": ["Утвердить и остальные"], "owner": { "title": "Контент-календарь", "lines": ["Пн 10:00 — Фисташковый торт · утверждён", "Ещё 4 поста ждут утверждения", "Обновлено в Notion"] } },
-        "en": { "messages": ["Approved. The post goes out to the channel on Monday at 10:00, and the Instagram copy will reach you at the same time."], "buttons": ["Approve the rest too"], "owner": { "title": "Content calendar", "lines": ["Mon 10:00 — Pistachio cake · approved", "4 more posts awaiting approval", "Updated in Notion"] } }
+        "en": { "messages": ["Approved. The post goes out to the channel on Monday at 10:00, and the Instagram copy will reach you at the same time."], "buttons": ["Approve the rest too"], "owner": { "title": "Content calendar", "lines": ["Mon 10:00 — Pistachio cake · approved", "4 more posts awaiting approval", "Updated in Notion"] } },
+        "tr": { "messages": ["Onaylandı. Gönderi pazartesi 10:00’da kanalda yayınlanacak, Instagram metni aynı saatte size gelecek."], "buttons": ["Kalanları da onayla"], "owner": { "title": "İçerik takvimi", "lines": ["Pzt 10:00 — Fıstıklı pasta · onaylandı", "Kalan 4 gönderi onay bekliyor", "Notion’da güncellendi"] } }
       },
       {
         "ru": { "messages": ["Все 5 постов утверждены. Следующий план — в понедельник."], "owner": { "title": "План недели готов", "lines": ["Утверждено 5/5 постов", "Канал: автоматически · Instagram: с напоминанием"] } },
-        "en": { "messages": ["All 5 posts are approved. The next plan comes next Monday."], "owner": { "title": "Weekly plan ready", "lines": ["5/5 posts approved", "Channel: automatic · Instagram: with a reminder"] } }
+        "en": { "messages": ["All 5 posts are approved. The next plan comes next Monday."], "owner": { "title": "Weekly plan ready", "lines": ["5/5 posts approved", "Channel: automatic · Instagram: with a reminder"] } },
+        "tr": { "messages": ["5 gönderinin tümü onaylandı. Sonraki plan — gelecek pazartesi."], "owner": { "title": "Hafta planı hazır", "lines": ["5/5 gönderi onaylandı", "Kanal: otomatik · Instagram: hatırlatmayla"] } }
       }
     ]
   }

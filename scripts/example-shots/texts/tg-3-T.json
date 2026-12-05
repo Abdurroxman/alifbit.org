@@ -197,6 +197,68 @@
     "x": 592,
     "y": 795
    }
+  ],
+  "tr": [
+   {
+    "erase": [
+     155,
+     503,
+     332,
+     534
+    ],
+    "t": "Lavaş",
+    "size": 26,
+    "color": "#1f2937",
+    "bold": true,
+    "align": "center",
+    "x": 243,
+    "y": 518
+   },
+   {
+    "erase": [
+     502,
+     503,
+     681,
+     534
+    ],
+    "t": "Burger",
+    "size": 26,
+    "color": "#1f2937",
+    "bold": true,
+    "align": "center",
+    "x": 591,
+    "y": 518
+   },
+   {
+    "erase": [
+     155,
+     780,
+     332,
+     810
+    ],
+    "t": "İçecek",
+    "size": 26,
+    "color": "#1f2937",
+    "bold": true,
+    "align": "center",
+    "x": 243,
+    "y": 795
+   },
+   {
+    "erase": [
+     503,
+     780,
+     681,
+     810
+    ],
+    "t": "Tatlı",
+    "size": 26,
+    "color": "#1f2937",
+    "bold": true,
+    "align": "center",
+    "x": 592,
+    "y": 795
+   }
   ]
  },
  "ru": [
@@ -222,5 +284,17 @@
   "Add to cart",
   null,
   "Message…"
+ ],
+ "tr": [
+  "Burger Bot",
+  "bot",
+  "Menüden seçin",
+  "Fotoğrafa dokunun",
+  "Lavaş, büyük",
+  "Tavuklu lavaş, büyük",
+  "Peynir ve özel sosla",
+  "Sepete ekle",
+  null,
+  "Mesaj yazın…"
  ]
 }

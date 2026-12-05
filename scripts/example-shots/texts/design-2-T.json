@@ -117,6 +117,38 @@
     "x": 76,
     "y": 299
    }
+  ],
+  "tr": [
+   {
+    "erase": [
+     76,
+     217,
+     396,
+     260
+    ],
+    "t": "Mevduat %22",
+    "size": 38,
+    "color": "#1f2937",
+    "bold": true,
+    "align": "left",
+    "x": 76,
+    "y": 238
+   },
+   {
+    "erase": [
+     76,
+     283,
+     321,
+     315
+    ],
+    "t": "Yıllık, çevrimiçi",
+    "size": 26,
+    "color": "#4b5563",
+    "bold": false,
+    "align": "left",
+    "x": 76,
+    "y": 299
+   }
   ]
  },
  "ru": [
@@ -162,5 +194,27 @@
   "I agree to the terms",
   "I allow my details to be verified",
   "Continue"
+ ],
+ "tr": [
+  "Mevduat aç",
+  null,
+  null,
+  null,
+  "Adım 2/4",
+  "Kişisel bilgiler",
+  "Pasaporttaki gibi doldurun",
+  "Ad soyad",
+  "Aziz Rahimov",
+  "Doğum tarihi",
+  "12.04.1990",
+  "Telefon",
+  "+998 90 123 45 67",
+  "E-posta",
+  "aziz@example.uz",
+  "Adres",
+  "Taşkent, Chilonzor",
+  "Şartları kabul ediyorum",
+  "Bilgilerimin doğrulanmasına izin veriyorum",
+  "Devam et"
  ]
 }

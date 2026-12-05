@@ -92,6 +92,20 @@
     "t": "Catalog",
     "size": 22
    }
+  ],
+  "tr": [
+   {
+    "erase": [
+     380,
+     29,
+     515,
+     50
+    ],
+    "x": 447,
+    "y": 40,
+    "t": "Katalog",
+    "size": 22
+   }
   ]
  },
  "ru": [
@@ -195,5 +209,56 @@
   "Status",
   "In stock",
   "On sale"
+ ],
+ "tr": [
+  null,
+  "TEKNO PAZAR",
+  "Ürün veya model ara",
+  "Akıllı telefonlar",
+  "Televizyonlar",
+  "Çamaşır",
+  "Buzdolapları",
+  "Dizüstüler",
+  "Klima",
+  "Süpürge",
+  "Tümü",
+  "Kategori",
+  "Çamaşır mak. 8 kg",
+  "Televizyon 55\" 4K",
+  "Akıllı telefon 256 GB",
+  "Çamaşır mak. 9 kg",
+  "Çamaşır",
+  "Beyaz · inverter",
+  "Smart TV · Wi-Fi",
+  "Mor · 5G",
+  "Buharlı",
+  "Televizyonlar",
+  "Akıllı telefonlar",
+  "Buzdolapları",
+  "Fiyat, UZS",
+  "Televizyon 50\" 4K",
+  "Akıllı telefon 128 GB",
+  "Çamaşır mak. 7 kg",
+  "TV 65\" QLED",
+  "HDR · Smart TV",
+  "Siyah · 6,7 inç",
+  "Beyaz · 1200 dev/dk",
+  "120 Hz",
+  "Ülke",
+  "Kore",
+  "Çin",
+  "Türkiye",
+  "Akıllı telefon 128 GB",
+  "Çamaşır mak. 10 kg",
+  "TV 43\" Full HD",
+  "Akıllı telefon 256 GB",
+  "Özbekistan",
+  "Mavi · 6,1 inç",
+  "Gri · kurutmalı",
+  "Smart TV",
+  "Yeşil · 5G",
+  "Durum",
+  "Stokta var",
+  "İndirimde"
  ]
 }

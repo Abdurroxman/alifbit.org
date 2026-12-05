@@ -16,18 +16,29 @@
       "contents": ["Setting up an AI assistant", "Turning an idea into a task", "Building a website", "Building a Telegram bot", "Fixing bugs", "Publishing online"],
       "need": "I want to learn to build it myself"
     },
+    "tr": {
+      "title": "AI yardımıyla web sitesi ve bot geliştirme",
+      "tagline": "AI asistanına görev vermeyi, yazdığı kodu kontrol etmeyi ve projeyi yayına almayı uygulamalı olarak öğrenirsiniz.",
+      "description": "Kursta AI asistanına görevi doğru anlatmayı, yazdığı kodu kontrol etmeyi ve hazır projeyi internette yayınlamayı öğrenirsiniz. Her derste gerçek bir proje üzerinde çalışırsınız.",
+      "format": "Çevrimiçi",
+      "contents": ["AI asistanını ayarlama", "Fikri göreve dönüştürme", "Web sitesi yapma", "Telegram botu yapma", "Hataları düzeltme", "İnternette yayınlama"],
+      "need": "Kendim yapmayı öğrenmek istiyorum"
+    },
     "steps": [
       {
         "ru": { "title": "Планирование", "text": "Превращаете идею в чёткую задачу, понятную AI." },
-        "en": { "title": "Planning", "text": "You turn your idea into a clear task the AI can understand." }
+        "en": { "title": "Planning", "text": "You turn your idea into a clear task the AI can understand." },
+        "tr": { "title": "Plan yapma", "text": "Fikri, AI’ın anlayacağı net bir göreve dönüştürürsünüz." }
       },
       {
         "ru": { "title": "Пишем вместе с AI", "text": "AI-ассистент пишет код, а вы проверяете каждый шаг." },
-        "en": { "title": "Writing with AI", "text": "The AI assistant writes the code while you review every step." }
+        "en": { "title": "Writing with AI", "text": "The AI assistant writes the code while you review every step." },
+        "tr": { "title": "AI ile yazma", "text": "AI asistanı kodu yazar, siz her adımı kontrol edersiniz." }
       },
       {
         "ru": { "title": "Запуск", "text": "Публикуете готовый проект в интернете и делитесь им с другими." },
-        "en": { "title": "Launch", "text": "You publish the finished project online and share it with others." }
+        "en": { "title": "Launch", "text": "You publish the finished project online and share it with others." },
+        "tr": { "title": "Yayına alma", "text": "Hazır projeyi internette yayınlar ve başkalarıyla paylaşırsınız." }
       }
     ]
   }

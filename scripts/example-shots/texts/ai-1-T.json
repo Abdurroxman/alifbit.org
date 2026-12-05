@@ -64,5 +64,27 @@
   "Transfers",
   "Contact an operator",
   "Type your question…"
+ ],
+ "tr": [
+  "Banka asistanı",
+  "çevrimiçi",
+  {
+   "t": "Kredi alabilir miyim?",
+   "align": "left"
+  },
+  "Evet, size kredi sunabilirim.",
+  "Ön hesaplamayı yaptım:",
+  "Aylık ödemeyi ve vadeyi aşağıdaki",
+  "hesaplayıcıda değiştirebilirsiniz.",
+  "Alabileceğiniz tutar",
+  "24 ay, ayda 812 000 UZS",
+  "Başka sorunuz var mı?",
+  "Kart, havale veya mevduat hakkında",
+  "rahatça sorabilirsiniz",
+  "Kartlar",
+  "Mevduatlar",
+  "Havaleler",
+  "Operatöre bağlan",
+  "Sorunuzu yazın…"
  ]
 }

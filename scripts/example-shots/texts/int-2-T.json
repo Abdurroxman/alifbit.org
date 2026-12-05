@@ -64,5 +64,27 @@
   "Contactless payment",
   "Total",
   "Pay"
+ ],
+ "tr": [
+  "Sepet",
+  "Çilek",
+  "500 g",
+  "Muz",
+  "1 kg",
+  "Teslimat adresi",
+  "Chilonzor, 9. mahalle",
+  "Bina 12, daire 45",
+  "Ödeme yöntemi",
+  "Banka kartı",
+  "Uzcard veya Humo",
+  "Banka uygulaması",
+  "Payme veya Click",
+  null,
+  "Cüzdan",
+  "Uzum Bank",
+  "Telefon",
+  "Temassız ödeme",
+  "Toplam",
+  "Öde"
  ]
 }

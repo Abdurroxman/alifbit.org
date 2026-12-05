@@ -1,4 +1,4 @@
-// Admin paneldagi «Tarjima qilish» tugmasi: o'zbekcha matnlarni Gemini orqali ruscha yoki inglizchaga o'giradi.
+// Admin paneldagi «Tarjima qilish» tugmasi: o'zbekcha matnlarni Gemini orqali ruscha, inglizcha yoki turkchaga o'giradi.
 // Natija darhol saqlanmaydi — admin maydonlarda ko'rib, keyin o'zi saqlaydi.
 import type { TranslatedLang } from "../shared/i18n.ts";
 
@@ -12,7 +12,13 @@ export interface TranslateEnv {
 
 export const TRANSLATE_LIMITS = { items: 200, chars: 60000 };
 const DEFAULT_MODEL = "gemini-3.8-flash";
-const LANGUAGE: Record<TranslatedLang, string> = { ru: "Russian", en: "English" };
+const LANGUAGE: Record<TranslatedLang, string> = { ru: "Russian", en: "English", tr: "Turkish" };
+const STYLE: Record<TranslatedLang, string> = {
+  ru: "- Write natural, friendly business Russian; address the reader as «вы» (lowercase).",
+  en: "- Write natural, friendly business English in a clear, plain style.",
+  tr: "- Write natural, friendly business Turkish; address the reader as «siz» (lowercase).",
+};
+const CURRENCY: Record<TranslatedLang, string> = { ru: "«сум»", en: "«UZS»", tr: "«UZS»" };
 
 export function translatePrompt(lang: TranslatedLang) {
   const target = LANGUAGE[lang];
@@ -21,11 +27,9 @@ export function translatePrompt(lang: TranslatedLang) {
     "The input is a JSON array of strings. Return a JSON array of the same length and order, each item the translation of the item at the same position.",
     "Rules:",
     "- Keep the meaning exact: do not add, drop or soften information, promises, numbers or conditions.",
-    lang === "ru"
-      ? "- Write natural, friendly business Russian; address the reader as «вы» (lowercase)."
-      : "- Write natural, friendly business English in a clear, plain style.",
+    STYLE[lang],
     "- Keep brand, product and company names as they are (AlifBit, Sado, DALOLAT, Payme, Click, Uzum, Telegram, Instagram, amoCRM, Bitrix24, 1C, Eskiz, etc.).",
-    `- Currency «so‘m» becomes ${lang === "ru" ? "«сум»" : "«UZS»"}; keep digits and their grouping as in the source.`,
+    `- Currency «so‘m» becomes ${CURRENCY[lang]}; keep digits and their grouping as in the source.`,
     "- Keep emoji, line breaks (\\n), punctuation marks like «», ·, —, № and placeholders in curly braces unchanged in place.",
     "- Personal names in examples (Dilshod, Madina, Nilufar…) are transliterated, not translated.",
     "- Output only the JSON array.",

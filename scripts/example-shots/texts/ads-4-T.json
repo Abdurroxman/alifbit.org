@@ -106,6 +106,38 @@
     "x": 164,
     "y": 135
    }
+  ],
+  "tr": [
+   {
+    "erase": [
+     164,
+     77,
+     450,
+     107
+    ],
+    "t": "grand_residence",
+    "size": 30,
+    "color": "#ffffff",
+    "bold": true,
+    "align": "left",
+    "x": 164,
+    "y": 92
+   },
+   {
+    "erase": [
+     164,
+     122,
+     353,
+     148
+    ],
+    "t": "Reklam",
+    "size": 24,
+    "color": "#f3f4f6",
+    "bold": false,
+    "align": "left",
+    "x": 164,
+    "y": 135
+   }
   ]
  },
  "ru": [
@@ -129,5 +161,16 @@
   "Area",
   "30% down payment",
   "Details"
+ ],
+ "tr": [
+  null,
+  null,
+  "Taşkent merkezinde yeni konutlar",
+  "Park ve göl kenarında site",
+  "Oda",
+  "Banyo",
+  "Alan",
+  "%30 peşinat",
+  "Detaylar"
  ]
 }

@@ -46,5 +46,21 @@
   "Split over 12 months",
   "Payment details are protected",
   "Confirm payment"
+ ],
+ "tr": [
+  "Ödeme",
+  "Ödenecek tutar",
+  "Ödeme yöntemi",
+  "Cüzdan",
+  "Bakiye: 2 480 000",
+  "Banka kartı",
+  null,
+  "Uzcard veya Humo",
+  "Banka ile",
+  "Hesaptan",
+  "Taksit",
+  "12 aya bölerek",
+  "Ödeme bilgileri korunuyor",
+  "Ödemeyi onayla"
  ]
 }

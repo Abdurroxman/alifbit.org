@@ -1,5 +1,5 @@
 // Koddagi tarjima kalitlarini yig'adi: tr("…"), trn(n, "…"), mk("…") va translate(lang, "…").
-// Ishlatish: node scripts/i18n-extract.mjs [ru|en]  — shu tilda tarjimasi yo'q kalitlarni JSON qilib chiqaradi.
+// Ishlatish: node scripts/i18n-extract.mjs [ru|en|tr]  — shu tilda tarjimasi yo'q kalitlarni JSON qilib chiqaradi.
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 import { fileURLToPath } from "node:url";

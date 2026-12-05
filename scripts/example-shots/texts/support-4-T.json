@@ -73,5 +73,30 @@
   "Report",
   "Schedule",
   "Settings"
+ ],
+ "tr": [
+  null,
+  "İzleme",
+  null,
+  null,
+  "Çevrimiçi mağaza sitesi",
+  "shop.uz",
+  "Çalışıyor",
+  "Raporu gör",
+  "Çalışma süresi",
+  "1 kesinti",
+  "Son 7 gün",
+  "Pt",
+  "Sa",
+  "Ça",
+  "Pe",
+  "Cu",
+  "Site erişilemez oldu",
+  "Otomatik bildirim gönderildi",
+  "Site yeniden çalışıyor",
+  "7 dakikada düzeldi",
+  "Rapor",
+  "Plan",
+  "Ayarlar"
  ]
 }

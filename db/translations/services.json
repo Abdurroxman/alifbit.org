@@ -34,6 +34,23 @@
         "Testing on different phones and browsers before launch"
       ]
     },
+    "tr": {
+      "name": "Web sitesi geliştirme",
+      "short": "Tek sayfalık site, kurumsal site veya internet mağazası — telefonda ve bilgisayarda aynı rahatlıkta.",
+      "description": "Şirketiniz, hizmetleriniz veya ürünleriniz için web sitesi geliştiriyoruz. Sayfaları, tasarımı ve gerekli özellikleri sizinle kararlaştırıp siteyi yayına alıyoruz.",
+      "features": [
+        "Sayfa yapısı ve metin planı",
+        "Şablonsuz, markanıza uygun tasarım",
+        "Telefona, tablete ve bilgisayara uyumlu görünüm",
+        "Talep formu — bildirim anında Telegram’a gelir",
+        "Telefon, Telegram ve harita düğmeleri",
+        "Sitenin hızlı yüklenmesi için çalışırız",
+        "Temel SEO: başlık ve açıklamalar, sitemap, Google Search Console ve Yandex Webmaster",
+        "Google Analytics ve Yandex Metrica",
+        "Alan adı, hosting ve SSL (https) bağlantısı",
+        "Yayına almadan önce farklı telefon ve tarayıcılarda test"
+      ]
+    },
     "packages": [
       {
         "ru": {
@@ -51,6 +68,14 @@
             "Optimized for visitors coming from ads"
           ],
           "fit": "I want to present one service or product"
+        },
+        "tr": {
+          "name": "Tek sayfalık site",
+          "features": [
+            "Tek sayfa: teklif, avantajlar, soru-cevap ve iletişim",
+            "Reklamdan gelen müşteriler için uyarlanmış"
+          ],
+          "fit": "Tek bir hizmeti veya ürünü tanıtmak istiyorum"
         }
       },
       {
@@ -71,6 +96,15 @@
             "Two languages: Uzbek and Russian"
           ],
           "fit": "I need a few pages about my company"
+        },
+        "tr": {
+          "name": "Kurumsal site",
+          "features": [
+            "5 sayfaya kadar: ana sayfa, hizmetler, hakkımızda, işler, iletişim",
+            "Yönetim paneli: metin, görsel ve fiyatları kendiniz değiştirirsiniz",
+            "İki dil: Özbekçe ve Rusça"
+          ],
+          "fit": "Şirketim hakkında birkaç sayfa lazım"
         }
       },
       {
@@ -97,6 +131,18 @@
             "Two languages: Uzbek and Russian"
           ],
           "fit": "I want to sell online"
+        },
+        "tr": {
+          "name": "İnternet mağazası",
+          "features": [
+            "Ürün kataloğu, filtre ve arama",
+            "Sepet ve sipariş verme",
+            "Payme ve Click ile ödeme",
+            "Ürünleri ve siparişleri yönetim panelinden yönetme",
+            "Yeni sipariş için Telegram’a bildirim",
+            "İki dil: Özbekçe ve Rusça"
+          ],
+          "fit": "İnternette satış yapmak istiyorum"
         }
       }
     ],
@@ -115,6 +161,13 @@
           "text": "Branches, menu, vacancies and an order hotline in one place. The site links to the app and the Telegram channel.",
           "image": "/media/public/4e5a6d3b-9770-471e-ab6b-aace5e86d491.webp",
           "imageMobile": "/media/public/d90ea04a-426c-4e39-af02-933f16554c7e.webp"
+        },
+        "tr": {
+          "name": "EVOS web sitesi",
+          "owner": "EVOS · Özbekistan",
+          "text": "Şubeler, menü, açık pozisyonlar ve sipariş telefonu tek yerde. Siteden uygulamaya ve Telegram kanalına geçilir.",
+          "image": "/media/public/ef4d4d69-ce89-4295-b58f-48b7fb5f3ab2.webp",
+          "imageMobile": "/media/public/096e8537-bc71-400a-9647-437cedceb2d9.webp"
         }
       },
       {
@@ -131,6 +184,13 @@
           "text": "Home appliance catalog, payments via Uzcard, Humo, Payme and Click, 12-month installments and a store locator.",
           "image": "/media/public/d6700b66-4b31-4815-a207-d1c39e63f8bf.webp",
           "imageMobile": "/media/public/504e0e24-a336-4a55-905a-3bfc68dadf0b.webp"
+        },
+        "tr": {
+          "name": "Texnomart internet mağazası",
+          "owner": "Texnomart · Özbekistan",
+          "text": "Ev elektroniği kataloğu, Uzcard, Humo, Payme ve Click ile ödeme, 12 aylık taksit ve mağaza listesi.",
+          "image": "/media/public/c4e805e5-5e2b-465a-a861-33cb82fefd7f.webp",
+          "imageMobile": "/media/public/737ff20c-f4b3-4bd4-9018-b4b0c839d117.webp"
         }
       },
       {
@@ -147,6 +207,13 @@
           "text": "A page about the app’s features, cashback and transfers, with a separate business section and API docs.",
           "image": "/media/public/78bfd3ad-b0f4-4322-947a-e1f7862b1d55.webp",
           "imageMobile": "/media/public/3ceb4ccc-c20f-440a-bada-f0a83297dbbb.webp"
+        },
+        "tr": {
+          "name": "Click ürün sitesi",
+          "owner": "Click · Özbekistan",
+          "text": "Uygulamanın özellikleri, cashback ve transferler hakkında sayfa; işletmeler için ayrı bölüm ve API belgeleri.",
+          "image": "/media/public/37a37e8b-63db-42b6-9610-5782fd3a3a09.webp",
+          "imageMobile": "/media/public/a6c6bc9f-66a2-4861-8ed1-6c73276cdceb.webp"
         }
       },
       {
@@ -161,6 +228,12 @@
           "owner": "Uzum · Uzbekistan",
           "text": "An ecosystem site that brings Market, Tezkor, Bank, Nasiya and other services together on one page.",
           "image": "/media/public/ef5e65eb-cbbd-44cb-b24c-bd6da077b85f.webp"
+        },
+        "tr": {
+          "name": "Uzum kurumsal sitesi",
+          "owner": "Uzum · Özbekistan",
+          "text": "Market, Tezkor, Bank, Nasiya ve diğer hizmetleri tek sayfada toplayan ekosistem sitesi.",
+          "image": "/media/public/76214d53-9321-4944-947b-f97a373be2ee.webp"
         }
       }
     ]
@@ -194,6 +267,20 @@
         "Developer-ready Figma files"
       ]
     },
+    "tr": {
+      "name": "Web sitesi ve uygulama tasarımı",
+      "short": "Yeni bir web sitesi veya uygulama için tasarım ve mevcut sitenin yeniden tasarımı.",
+      "description": "Web sitenizin veya uygulamanızın görünümünü ve kullanım düzenini tasarlıyoruz. Hazır taslağı kodlamadan önce görebilir, düğmelerine basarak deneyebilirsiniz.",
+      "features": [
+        "Kullanıcıların ve rakiplerin incelenmesi",
+        "Sayfa şeması ve kullanıcı akışı",
+        "Şablonsuz görsel tasarım",
+        "Tıklanarak denenebilen taslak",
+        "Telefon, tablet ve bilgisayar görünümleri",
+        "Renk, yazı tipi ve bileşen sistemi",
+        "Yazılımcıya hazır Figma tasarımları"
+      ]
+    },
     "packages": [
       {
         "ru": {
@@ -209,6 +296,13 @@
             "Complete design for a new website or app"
           ],
           "fit": "I need a design for a new project"
+        },
+        "tr": {
+          "name": "Web sitesi ve uygulama tasarımı",
+          "features": [
+            "Yeni bir web sitesi veya uygulama için eksiksiz tasarım"
+          ],
+          "fit": "Yeni proje için tasarım lazım"
         }
       },
       {
@@ -229,6 +323,15 @@
             "A fresh, modern look"
           ],
           "fit": "My website looks outdated"
+        },
+        "tr": {
+          "name": "Mevcut tasarımı yenileme",
+          "features": [
+            "Mevcut web sitesinin veya uygulamanın analizi",
+            "Kullanım kolaylığının iyileştirilmesi",
+            "Yeni, modern görünüm"
+          ],
+          "fit": "Mevcut sitem eskidi"
         }
       }
     ],
@@ -245,6 +348,12 @@
           "owner": "Paynet · Uzbekistan",
           "text": "Redesign of a payments app: a new home screen, transfer and payment flows, and a design system. Design: pinkman agency.",
           "imageMobile": "/media/public/2ced2170-9e26-4283-a94d-53e9e713ad6a.webp"
+        },
+        "tr": {
+          "name": "Paynet uygulaması",
+          "owner": "Paynet · Özbekistan",
+          "text": "Ödeme uygulamasının yeniden tasarımı: yeni ana ekran, transfer ve ödeme akışları ile uygulama için tasarım sistemi. Tasarım: pinkman ajansı.",
+          "imageMobile": "/media/public/dc861d03-5e85-4506-8d9c-cac31dda16b1.webp"
         }
       },
       {
@@ -261,6 +370,13 @@
           "text": "Bank website redesign: online application forms, a loan calculator and a deposit filter. Design: pinkman agency.",
           "image": "/media/public/e97512ea-e1bd-479b-a989-09b5834089c6.webp",
           "imageMobile": "/media/public/ce2306a7-e9ac-449a-9cab-64e30ae55576.webp"
+        },
+        "tr": {
+          "name": "Hamkorbank web sitesi",
+          "owner": "Hamkorbank · Özbekistan",
+          "text": "Banka web sitesinin yeniden tasarımı: çevrimiçi başvuru formları, kredi hesaplayıcı ve mevduat filtresi. Tasarım: pinkman ajansı.",
+          "image": "/media/public/884e4e8d-519c-424f-9958-9a7165aae8e1.webp",
+          "imageMobile": "/media/public/10f6c5ec-22c8-4a82-9e05-24a104d72899.webp"
         }
       },
       {
@@ -275,6 +391,12 @@
           "owner": "Agrobank · Uzbekistan",
           "text": "Mobile banking app design: balance and transfers on the home screen, frequent payments and a spending calendar. Design: Art. Lebedev Studio.",
           "imageMobile": "/media/public/a1f89d9b-5469-48e3-89f1-01bba7f7b818.webp"
+        },
+        "tr": {
+          "name": "Agrobank Mobile",
+          "owner": "Agrobank · Özbekistan",
+          "text": "Mobil bankacılık uygulaması tasarımı: ana ekranda bakiye ve transferler, sık yapılan ödemeler, harcama takvimi. Tasarım: Artemiy Lebedev stüdyosu.",
+          "imageMobile": "/media/public/a4ad2b28-b0e7-434b-abfc-1f93cf3f0374.webp"
         }
       },
       {
@@ -289,6 +411,12 @@
           "owner": "Converse Bank · Armenia",
           "text": "Mobile app redesign and design system: a widget-based home screen, light and dark modes, and a three-language interface. Design: Mish agency.",
           "imageMobile": "/media/public/a13da8b7-5e67-4cf3-971d-cf0c493eb334.webp"
+        },
+        "tr": {
+          "name": "Converse Bank uygulaması",
+          "owner": "Converse Bank · Ermenistan",
+          "text": "Mobil uygulamanın yeniden tasarımı ve tasarım sistemi: widget’lı ana ekran, açık ve koyu tema, üç dilde arayüz. Tasarım: Mish ajansı.",
+          "imageMobile": "/media/public/53718813-6bcd-43f6-ae43-c07116d69e45.webp"
         }
       }
     ]
@@ -322,6 +450,20 @@
         "Server deployment and uptime monitoring"
       ]
     },
+    "tr": {
+      "name": "Telegram botu ve uygulamaları",
+      "short": "Sipariş alan bir bot veya Telegram içinde açılan tam kapsamlı uygulama (Mini App).",
+      "description": "Sipariş almak, müşterilere randevu vermek veya soruları yanıtlamak için bot geliştiriyoruz. Katalog ve sepet gerekiyorsa Telegram içinde açılan bir uygulama hazırlıyoruz.",
+      "features": [
+        "Bot senaryosu: menü, düğmeler ve adımlar",
+        "Özbekçe ve Rusça",
+        "Sipariş, başvuru veya randevu kaydı alma",
+        "Yeni sipariş hakkında size ve çalışanlara bildirim",
+        "Kullanıcılara toplu mesaj gönderme",
+        "Kullanıcı ve sipariş istatistikleri",
+        "Sunucuya kurulum ve kesintisiz çalışmasının izlenmesi"
+      ]
+    },
     "packages": [
       {
         "ru": {
@@ -339,6 +481,14 @@
             "Orders go to an admin chat or Google Sheets"
           ],
           "fit": "A simple bot: menu, orders, notifications"
+        },
+        "tr": {
+          "name": "Telegram botu",
+          "features": [
+            "Düğmeli menü ve katalog",
+            "Siparişler yönetici sohbetine veya Google Sheets’e düşer"
+          ],
+          "fit": "Basit bot: menü, sipariş, bildirim"
         }
       },
       {
@@ -359,6 +509,15 @@
             "Payments via Payme and Click"
           ],
           "fit": "I need a full app inside Telegram"
+        },
+        "tr": {
+          "name": "Telegram içinde uygulama",
+          "features": [
+            "Telegram içinde açılan uygulama penceresi: katalog, sepet, profil",
+            "Ürünleri ve siparişleri yönetmek için yönetim paneli",
+            "Payme ve Click ile ödeme"
+          ],
+          "fit": "Telegram içinde tam kapsamlı bir uygulama lazım"
         }
       }
     ],
@@ -375,6 +534,12 @@
           "owner": "EVOS · Uzbekistan",
           "text": "Pick dishes from the menu inside Telegram, send your address and place the order.",
           "imageMobile": "/media/public/38d38e13-33ff-41f0-b8cc-c5fbe7b6a8cc.webp"
+        },
+        "tr": {
+          "name": "EVOS teslimat botu",
+          "owner": "EVOS · Özbekistan",
+          "text": "Telegram içinde menüden yemek seçilir, adres gönderilir ve sipariş verilir.",
+          "imageMobile": "/media/public/371fd4ad-8ab4-4fb8-a413-146acbd0e593.webp"
         }
       },
       {
@@ -389,6 +554,12 @@
           "owner": "KFC · Uzbekistan",
           "text": "The official delivery bot: menu, cart and checkout without leaving Telegram.",
           "imageMobile": "/media/public/7a296cb8-2188-4d0c-b167-2c8872cec4b9.webp"
+        },
+        "tr": {
+          "name": "KFC Uzbekistan botu",
+          "owner": "KFC · Özbekistan",
+          "text": "Resmî teslimat botu: menü, sepet ve sipariş — Telegram’dan çıkmadan.",
+          "imageMobile": "/media/public/943b77dc-9e34-4cc3-957c-79dbca972600.webp"
         }
       },
       {
@@ -403,6 +574,12 @@
           "owner": "Oqtepa Lavash · Uzbekistan",
           "text": "The brand’s ordering bot: choose dishes and get delivery.",
           "imageMobile": "/media/public/b3fd8125-6a68-4081-886d-29b7ca08c75d.webp"
+        },
+        "tr": {
+          "name": "Oqtepa Lavash botu",
+          "owner": "Oqtepa Lavash · Özbekistan",
+          "text": "Markanın sipariş botu: yemek seçimi ve teslimat.",
+          "imageMobile": "/media/public/96b30570-4113-45bd-8982-12863515b273.webp"
         }
       },
       {
@@ -417,6 +594,12 @@
           "owner": "Oshme · Uzbekistan",
           "text": "A guide bot for restaurants, cafes and bars: find a place and book a table.",
           "imageMobile": "/media/public/bafc3c0b-c7e5-4732-bb6c-a7370202f47f.webp"
+        },
+        "tr": {
+          "name": "Oshme",
+          "owner": "Oshme · Özbekistan",
+          "text": "Restoran, kafe ve barlar için rehber bot: mekân bulma ve masa ayırtma.",
+          "imageMobile": "/media/public/26e20c92-1fc5-4859-9d21-175bb12eb705.webp"
         }
       },
       {
@@ -433,6 +616,13 @@
           "text": "A flower shop inside Telegram: choose a bouquet from over 300 shops in 212 cities and order without signing up.",
           "image": "/media/public/7f443d44-fce1-4411-8a5b-aebf8551d9cb.webp",
           "imageMobile": "/media/public/7565f614-6943-4c2f-82f9-5c6707d8b632.webp"
+        },
+        "tr": {
+          "name": "Цветов.ру Mini App",
+          "owner": "Цветов.ру · Rusya",
+          "text": "Telegram içinde açılan çiçek mağazası: 212 şehirdeki 300’den fazla mağazadan buket seçilir ve kayıt olmadan sipariş verilir.",
+          "image": "/media/public/68c9139f-bad2-4f29-af07-064be6659051.webp",
+          "imageMobile": "/media/public/3c6aa2b5-5f8c-4502-908d-3a433f01fef1.webp"
         }
       },
       {
@@ -447,6 +637,12 @@
           "owner": "Telegram · demo app",
           "text": "The Telegram team’s demo Mini App: choose food, fill a cart and pay inside Telegram.",
           "imageMobile": "/media/public/edaa7a1a-904f-4483-9d4f-2a2933b1c115.webp"
+        },
+        "tr": {
+          "name": "Durger King",
+          "owner": "Telegram · örnek uygulama",
+          "text": "Telegram ekibinin örnek Mini App’i: yemek seçimi, sepet ve ödeme Telegram içinde.",
+          "imageMobile": "/media/public/4fb872be-4718-4fd1-9f37-a396c2b13f87.webp"
         }
       }
     ]
@@ -486,6 +682,23 @@
         "Server deployment"
       ]
     },
+    "tr": {
+      "name": "İşletmeler için yazılım ve uygulamalar",
+      "short": "Tarayıcıda çalışan yazılım, CRM (müşteri ve sipariş yönetim sistemi) veya mobil uygulama.",
+      "description": "Müşterileri, siparişleri, görevleri ve raporları yönetmek için yazılım geliştiriyoruz. İşinize göre tarayıcıda çalışan bir yazılım veya mobil uygulama hazırlıyoruz.",
+      "features": [
+        "İş süreçlerinin incelenmesi ve sistem planı",
+        "Kodlamadan önce taslağı tıklayarak denersiniz",
+        "Kullanıcılar, roller ve yetkiler",
+        "Müşteri, sipariş ve görev veritabanı",
+        "Raporlar ve grafikler",
+        "Telegram üzerinden bildirimler",
+        "Excel’deki verilerin aktarılması",
+        "Her aşamada çalışan sürümün gösterilmesi",
+        "Düzenli yedekleme ve korumalı giriş",
+        "Sunucuya kurulum"
+      ]
+    },
     "packages": [
       {
         "ru": {
@@ -503,6 +716,14 @@
             "Sales stages and manager performance"
           ],
           "fit": "I need a browser-based system"
+        },
+        "tr": {
+          "name": "Müşteri ve sipariş yönetim yazılımı",
+          "features": [
+            "Tarayıcıda çalışır — bilgisayarda ve telefonda",
+            "Satış aşamaları ve temsilci performans göstergeleri"
+          ],
+          "fit": "Tarayıcıda çalışan bir sistem lazım"
         }
       },
       {
@@ -525,6 +746,16 @@
             "Publishing to Google Play and the App Store"
           ],
           "fit": "I need an app people install on their phones"
+        },
+        "tr": {
+          "name": "Mobil uygulama",
+          "features": [
+            "Android ve iOS için",
+            "Push bildirimleri",
+            "Sunucu ve yönetim paneli",
+            "Google Play ve App Store’da yayınlama"
+          ],
+          "fit": "Telefona kurulan bir uygulama lazım"
         }
       }
     ],
@@ -541,6 +772,12 @@
           "owner": "Click · Uzbekistan",
           "text": "Payments, transfers, a wallet and cashback in one mobile app.",
           "imageMobile": "/media/public/0648a0d5-22a3-4734-aea1-3b0a5d938631.webp"
+        },
+        "tr": {
+          "name": "Click SuperApp",
+          "owner": "Click · Özbekistan",
+          "text": "Ödemeler, transferler, cüzdan ve cashback tek bir mobil uygulamada.",
+          "imageMobile": "/media/public/627b82a3-479d-43c3-a4ac-3bb74788e629.webp"
         }
       },
       {
@@ -555,6 +792,12 @@
           "owner": "Uzum · Uzbekistan",
           "text": "A marketplace app: catalog, cart, payment and order tracking.",
           "imageMobile": "/media/public/e4ee4a00-733e-4a13-8c60-7ceefdce185e.webp"
+        },
+        "tr": {
+          "name": "Uzum Market",
+          "owner": "Uzum · Özbekistan",
+          "text": "Pazaryeri uygulaması: katalog, sepet, ödeme ve sipariş takibi.",
+          "imageMobile": "/media/public/ad751b0c-35f8-4f09-98ed-4d693cf56bfa.webp"
         }
       },
       {
@@ -569,6 +812,12 @@
           "owner": "EVOS · Uzbekistan",
           "text": "A food ordering app: menu, address, payment and order status.",
           "imageMobile": "/media/public/2abceb24-00c1-45b4-b685-aeec56157ff5.webp"
+        },
+        "tr": {
+          "name": "EVOS uygulaması",
+          "owner": "EVOS · Özbekistan",
+          "text": "Yemek sipariş uygulaması: menü, adres, ödeme ve sipariş durumu.",
+          "imageMobile": "/media/public/e42fde88-5031-4c58-9bd9-e5a343a0d36c.webp"
         }
       },
       {
@@ -583,6 +832,12 @@
           "owner": "Uzum · Uzbekistan",
           "text": "An installment app: check your limit, shop and pay via Payme, Click and Uzum Bank.",
           "imageMobile": "/media/public/6e7c8299-00dc-4e63-8330-50ddb7de75dc.webp"
+        },
+        "tr": {
+          "name": "Uzum Nasiya",
+          "owner": "Uzum · Özbekistan",
+          "text": "Taksitli ödeme uygulaması: limiti görüntüleme, alışveriş ve Payme, Click, Uzum Bank ile ödeme.",
+          "imageMobile": "/media/public/1d2d09b2-2b19-46a6-8248-d32a3638ddb1.webp"
         }
       },
       {
@@ -599,6 +854,13 @@
           "text": "Software for retail stores: products, customers, sales, checkout and finances in one place. Used by more than 7,000 stores.",
           "image": "/media/public/fe12e3b9-1595-4c2c-9a8d-0111f069c9f3.webp",
           "imageMobile": "/media/public/2f6ccd21-768b-4596-b035-30f4d1730d7a.webp"
+        },
+        "tr": {
+          "name": "BILLZ",
+          "owner": "BILLZ · Özbekistan",
+          "text": "Mağazalar için yazılım: ürün, müşteri, satış, kasa ve finans tek yerde. 7 000’den fazla mağaza kullanıyor.",
+          "image": "/media/public/baa02f33-a327-4dc6-a117-2145de5dab70.webp",
+          "imageMobile": "/media/public/c3ccd7d4-8080-44eb-a4a6-fc8eb04d882f.webp"
         }
       }
     ]
@@ -636,6 +898,22 @@
         "AI service (token) costs are billed separately — we estimate the monthly spend upfront"
       ]
     },
+    "tr": {
+      "name": "AI asistanı geliştirme",
+      "short": "Soruları kendisi yanıtlayan, başvuru toplayan ve gerektiğinde çalışana aktaran asistan.",
+      "description": "Verdiğiniz bilgilere dayanarak müşterilerin sorularını yanıtlayan bir asistan geliştiriyoruz. Talepleri karşılar ve gerekli soruları çalışana iletir.",
+      "features": [
+        "Bilgi bankası: fiyatlarınız, hizmetleriniz, soru-cevaplarınız ve belgeleriniz",
+        "Özbekçe (Latin ve Kiril) ve Rusça yanıt",
+        "Müşterinin talebini ve iletişim bilgilerini kaydetme",
+        "Zor soruyu çalışana aktarma",
+        "Yeni başvuru için Telegram’a bildirim",
+        "Yanıtları yönetim panelinden düzenleme",
+        "Sohbet geçmişi ve istatistikler",
+        "İlk ay boyunca yanıtların ayarlanması",
+        "AI hizmeti (token) ücreti ayrıdır — aylık tüketimi önceden hesaplarız"
+      ]
+    },
     "packages": [
       {
         "ru": {
@@ -653,6 +931,14 @@
             "Lead collection and handoff to staff"
           ],
           "fit": "I need an assistant that answers questions on its own"
+        },
+        "tr": {
+          "name": "Soruları yanıtlayan asistan",
+          "features": [
+            "Tek kanal: Telegram veya web sitesi",
+            "Başvuru toplama ve çalışana aktarma"
+          ],
+          "fit": "Soruları kendisi yanıtlayan bir asistan lazım"
         }
       },
       {
@@ -675,6 +961,16 @@
             "Understands voice messages"
           ],
           "fit": "I need an assistant that handles orders, payments and CRM"
+        },
+        "tr": {
+          "name": "Sipariş ve sistemlerle çalışan asistan",
+          "features": [
+            "Birden fazla kanal: Telegram, web sitesi, Instagram",
+            "Sipariş alma ve ödeme bağlantısı",
+            "CRM veya 1C ile bağlantı",
+            "Sesli mesajları anlama"
+          ],
+          "fit": "Sipariş, ödeme ve CRM ile çalışan bir asistan lazım"
         }
       }
     ],
@@ -691,6 +987,12 @@
           "owner": "TBC Bank · Uzbekistan",
           "text": "An in-app AI assistant in Uzbek and Russian: it answers questions and connects you to an operator when needed.",
           "imageMobile": "/media/public/34420234-873d-4b1f-8021-eb67858c86c0.webp"
+        },
+        "tr": {
+          "name": "Lola — banka asistanı",
+          "owner": "TBC Bank · Özbekistan",
+          "text": "Uygulama içinde Özbekçe ve Rusça çalışan AI asistanı: soruları yanıtlar, gerekirse operatöre bağlar.",
+          "imageMobile": "/media/public/5ea76812-8747-4e50-b602-12ccb4350700.webp"
         }
       },
       {
@@ -705,6 +1007,12 @@
           "owner": "Kaspi.kz · Kazakhstan",
           "text": "According to the company, it handles most customer chats and calls on its own, while Kasper gives advice during purchases.",
           "imageMobile": "/media/public/0775c6f1-15f1-43f7-80c6-5a1fa4f3195a.webp"
+        },
+        "tr": {
+          "name": "Kaspi AI asistanı",
+          "owner": "Kaspi.kz · Kazakistan",
+          "text": "Şirketin verilerine göre müşteri yazışmalarının ve aramalarının büyük bölümünü kendisi yanıtlıyor; Kasper ise alışveriş sırasında tavsiye veriyor.",
+          "imageMobile": "/media/public/b1207631-47d3-44c2-ade4-e40dee08dff8.webp"
         }
       },
       {
@@ -721,6 +1029,13 @@
           "text": "A support bot that works in more than 35 languages: according to the company, it resolves most requests without an operator.",
           "image": "/media/public/0da611c6-a72b-4703-b21b-91aa981ffa8b.webp",
           "imageMobile": "/media/public/3af3674d-0f65-4a45-afad-e10053f13ee3.webp"
+        },
+        "tr": {
+          "name": "Klarna AI asistanı",
+          "owner": "Klarna · İsveç",
+          "text": "35’ten fazla dilde çalışan destek botu: şirketin verilerine göre taleplerin büyük bölümünü operatör yardımı olmadan çözüyor.",
+          "image": "/media/public/b2dcbad6-8030-40e5-bddb-f02d49a43198.webp",
+          "imageMobile": "/media/public/75b1bf75-9eb0-4371-9ad5-e3f2af4b58b5.webp"
         }
       },
       {
@@ -735,6 +1050,12 @@
           "owner": "Uzum · Uzbekistan",
           "text": "A bot answers most first-line requests on Telegram and routes the rest to an operator.",
           "imageMobile": "/media/public/ebcd3528-b49c-4d62-9d5a-a573cfa276fa.webp"
+        },
+        "tr": {
+          "name": "Uzum Avto sohbet botları",
+          "owner": "Uzum · Özbekistan",
+          "text": "Telegram’daki ilk taleplerin çoğunu bot yanıtlıyor, kalanını operatöre yönlendiriyor.",
+          "imageMobile": "/media/public/db83f593-ae39-4e92-a94d-7a051b0ec7e1.webp"
         }
       }
     ]
@@ -770,6 +1091,21 @@
         "Payment and order statuses update automatically"
       ]
     },
+    "tr": {
+      "name": "Ödeme ve diğer sistem entegrasyonları",
+      "short": "Web sitenizi, botunuzu veya uygulamanızı Payme, Click, CRM (müşteri ve sipariş yönetim sistemi), 1C ve SMS hizmetlerine bağlıyoruz.",
+      "description": "Web sitenize, botunuza veya uygulamanıza ödeme, SMS ve diğer hizmetleri bağlıyoruz. Sipariş ve ürün verilerini mevcut muhasebe sisteminizle eşleştiriyoruz.",
+      "features": [
+        "Ödeme: Payme, Click, Uzum, Uzcard ve Humo kartları",
+        "CRM: amoCRM, Bitrix24",
+        "Muhasebe ve depo: 1C, МойСклад, Billz",
+        "SMS: Eskiz, Playmobile",
+        "Telegram bildirimleri ve Google Sheets",
+        "Ödeme sisteminde merchant hesabı açmaya yardım",
+        "Önce test modunda kontrol, sonra canlı bağlantı",
+        "Ödeme ve sipariş durumu otomatik güncellenir"
+      ]
+    },
     "packages": [
       {
         "ru": {
@@ -789,6 +1125,15 @@
             "Payment status is written to the order automatically"
           ],
           "fit": "I want to accept payments on my website or bot"
+        },
+        "tr": {
+          "name": "Ödeme sistemleri entegrasyonu",
+          "features": [
+            "Payme, Click, Uzum",
+            "Uzcard ve Humo kartları",
+            "Ödeme durumu siparişe otomatik işlenir"
+          ],
+          "fit": "Sitemde veya botumda ödeme almak istiyorum"
         }
       },
       {
@@ -807,6 +1152,14 @@
             "Leads from your website, bot and forms"
           ],
           "fit": "I want leads to land in my CRM automatically"
+        },
+        "tr": {
+          "name": "Talepleri CRM’e bağlama",
+          "features": [
+            "amoCRM veya Bitrix24",
+            "Web sitesi, bot ve formlardan gelen başvurular"
+          ],
+          "fit": "Başvurular CRM’e kendiliğinden düşsün"
         }
       },
       {
@@ -827,6 +1180,15 @@
             "Telegram notifications"
           ],
           "fit": "I want to send SMS to customers"
+        },
+        "tr": {
+          "name": "SMS ve bildirimler",
+          "features": [
+            "Eskiz veya Playmobile",
+            "Doğrulama kodu ve sipariş durumu için SMS",
+            "Telegram bildirimleri"
+          ],
+          "fit": "Müşterilere SMS göndermek istiyorum"
         }
       },
       {
@@ -845,6 +1207,14 @@
             "Sync of products, stock and prices"
           ],
           "fit": "I need to connect 1C or my inventory"
+        },
+        "tr": {
+          "name": "Muhasebe ve depo sistemleri entegrasyonu",
+          "features": [
+            "1C, МойСклад veya Billz",
+            "Ürün, stok ve fiyat alışverişi"
+          ],
+          "fit": "1C veya depomla bağlantı kurmam lazım"
         }
       }
     ],
@@ -861,6 +1231,12 @@
           "owner": "Uzum Avto · Uzbekistan",
           "text": "Telegram chats are connected to a CRM (customer management system): requests are routed to the right staff member automatically.",
           "image": "/media/public/f10e4677-6cbc-400c-af20-960fc054f316.webp"
+        },
+        "tr": {
+          "name": "Telegram + Bitrix24",
+          "owner": "Uzum Avto · Özbekistan",
+          "text": "Telegram’daki sohbetler CRM’e (müşteri ilişkileri sistemi) bağlı: talepler otomatik olarak ilgili çalışana düşüyor.",
+          "image": "/media/public/7ac06ee7-ac28-463d-8138-f1dff8169a50.webp"
         }
       },
       {
@@ -877,6 +1253,13 @@
           "text": "The site accepts Uzcard, Humo, Payme and Click, plus installment payments.",
           "image": "/media/public/6cac9d86-a620-487c-8e99-222743f1c707.webp",
           "imageMobile": "/media/public/10e7c602-ae9e-4b8d-b4f0-f193102ddd9d.webp"
+        },
+        "tr": {
+          "name": "Mağazada ödeme sistemleri",
+          "owner": "Texnomart · Özbekistan",
+          "text": "Sitede Uzcard, Humo, Payme ve Click ile ödeme ve taksitli ödeme bağlı.",
+          "image": "/media/public/850ec694-3232-4ddf-8009-d8540656124a.webp",
+          "imageMobile": "/media/public/8a371322-aea6-4781-b0a9-005efa6873e8.webp"
         }
       },
       {
@@ -891,6 +1274,12 @@
           "owner": "Uzum Nasiya · Uzbekistan",
           "text": "The app accepts payments via Payme, Click, Uzum Bank and Paynet.",
           "imageMobile": "/media/public/934c5551-daee-4bd7-9918-df307f41d0a7.webp"
+        },
+        "tr": {
+          "name": "Uygulamada ödeme sistemleri",
+          "owner": "Uzum Nasiya · Özbekistan",
+          "text": "Uygulamada Payme, Click, Uzum Bank ve Paynet ile ödeme yapılabiliyor.",
+          "imageMobile": "/media/public/1626bf79-ba6b-4e5a-8a58-07d5e4f34ba3.webp"
         }
       },
       {
@@ -907,6 +1296,13 @@
           "text": "An SMS service that sends verification codes and notifications from a website, bot or CRM via API.",
           "image": "/media/public/38a2d937-2452-42ec-a9fe-b2849822770f.webp",
           "imageMobile": "/media/public/e59a1051-0947-403e-9d7b-bbfc0d9ae82d.webp"
+        },
+        "tr": {
+          "name": "Eskiz SMS",
+          "owner": "Eskiz · Özbekistan",
+          "text": "SMS hizmeti: web sitesi, bot veya CRM API’si üzerinden doğrulama kodları ve bildirimler gönderir.",
+          "image": "/media/public/8a7e7ea6-b61c-44b5-bd7f-3ccf245c186d.webp",
+          "imageMobile": "/media/public/b8adc58f-ae68-4404-8162-64c3b4b682c8.webp"
         }
       },
       {
@@ -921,6 +1317,12 @@
           "owner": "SellerMind · MoySklad app",
           "text": "Pushes stock levels from MoySklad to Uzum Market and pulls FBS and DBS orders into MoySklad every 5 minutes.",
           "image": "/media/public/32b4b1f1-adc1-4546-b4be-99c4c2a49221.webp"
+        },
+        "tr": {
+          "name": "UzumSync — МойСклад ve Uzum Market",
+          "owner": "SellerMind · МойСклад uygulaması",
+          "text": "Stokları МойСклад’dan Uzum Market’e kendisi gönderir, FBS ve DBS siparişlerini her 5 dakikada bir МойСклад’a çeker.",
+          "image": "/media/public/969b8e29-97fe-46dd-aad0-8905f1aadd2d.webp"
         }
       }
     ]
@@ -954,6 +1356,20 @@
         "Report: what was done and what it achieved"
       ]
     },
+    "tr": {
+      "name": "Google ve Yandex için site optimizasyonu",
+      "short": "Sitenizin Google ve Yandex’te üst sıralarda çıkması için denetim, optimizasyon ve aylık çalışma.",
+      "description": "Sitenizi arama motorları için denetler, teknik hatalarını düzeltir ve sayfa metinlerini uyarlarız. Yapılan işler ve aramadan gelen ziyaretler hakkında rapor veririz.",
+      "features": [
+        "Özbekçe ve Rusça anahtar kelimeler ve rakip analizi",
+        "Teknik denetim: hız, indeksleme, sitemap, robots.txt, mobil görünüm",
+        "Başlık, açıklama ve metinlerin optimizasyonu",
+        "Soru-cevap blokları ve yapılandırılmış veri (schema)",
+        "Google Search Console ve Yandex Webmaster",
+        "Google İşletme Profili, Yandex Business ve 2GIS",
+        "Rapor: neler yapıldı ve sonuç ne oldu"
+      ]
+    },
     "packages": [
       {
         "ru": {
@@ -973,6 +1389,15 @@
             "Written report and next steps"
           ],
           "fit": "I want to know why my website doesn’t show up in search"
+        },
+        "tr": {
+          "name": "Site denetimi ve arama optimizasyonu",
+          "features": [
+            "Tek seferlik iş",
+            "Bulunan hataların düzeltilmesi",
+            "Yazılı rapor ve sonraki adımlar"
+          ],
+          "fit": "Sitemin neden çıkmadığını öğrenmek istiyorum"
         }
       },
       {
@@ -993,6 +1418,15 @@
             "Monthly report and next month’s plan"
           ],
           "fit": "I want my website to rank high on Google"
+        },
+        "tr": {
+          "name": "Aylık arama optimizasyonu hizmeti",
+          "features": [
+            "Her ay metin ve teknik çalışmalar",
+            "Blog yazıları",
+            "Aylık rapor ve gelecek ayın planı"
+          ],
+          "fit": "Sitem Google’da üst sıralarda çıksın"
         }
       }
     ],
@@ -1009,6 +1443,12 @@
           "owner": "a5apteka.uz · Uzbekistan",
           "text": "According to the agency, the site now loads faster on mobile and gets more visits from search.",
           "image": "/media/public/4b0aaf6b-5963-4d16-9c15-9cd1c24478cc.webp"
+        },
+        "tr": {
+          "name": "Çevrimiçi eczane",
+          "owner": "a5apteka.uz · Özbekistan",
+          "text": "Ajansın verilerine göre sitenin telefonda açılma hızı iyileşti ve aramadan gelen ziyaretler arttı.",
+          "image": "/media/public/19ec287c-2c43-4e5d-a881-c6c4a4cb1fdb.webp"
         }
       },
       {
@@ -1023,6 +1463,12 @@
           "owner": "Ipak Yo‘li Bank · Uzbekistan",
           "text": "According to the agency, the bank’s website became more visible in search and gets more visits from it.",
           "image": "/media/public/8180b506-ab3e-411f-be69-33d23e112a74.webp"
+        },
+        "tr": {
+          "name": "Banka web sitesi",
+          "owner": "Ipak Yo‘li Bank · Özbekistan",
+          "text": "Ajansın verilerine göre banka sitesi aramada daha görünür hale geldi ve aramadan gelen ziyaretler arttı.",
+          "image": "/media/public/20465675-894d-4a9b-85bb-d25f4b50d8e8.webp"
         }
       },
       {
@@ -1039,6 +1485,13 @@
           "text": "According to the agency, new pages and clear page URLs were added, and visits from search increased.",
           "image": "/media/public/5d362f47-c302-463c-9c1c-47633b1a9cde.webp",
           "imageMobile": "/media/public/5098fd43-c438-4156-932c-5431a4d8c7a3.webp"
+        },
+        "tr": {
+          "name": "Emlak sitesi",
+          "owner": "uysot.uz · Özbekistan",
+          "text": "Ajansın verilerine göre yeni sayfalar ve anlaşılır sayfa adresleri eklendi, aramadan gelen ziyaretler arttı.",
+          "image": "/media/public/9815f4a2-7bfe-4ae7-b2dc-defa7db79a03.webp",
+          "imageMobile": "/media/public/565ff5b7-dc88-4507-97ea-07885453be5d.webp"
         }
       },
       {
@@ -1053,6 +1506,12 @@
           "owner": "Manufacturer · Uzbekistan",
           "text": "According to the agency, search traffic grew and the site reached top positions for its main queries.",
           "image": "/media/public/dc1982ff-100f-4d09-b0ea-66f0bdbb659c.webp"
+        },
+        "tr": {
+          "name": "İş kıyafeti üreticisi",
+          "owner": "Üretici · Özbekistan",
+          "text": "Ajansın verilerine göre aramadan gelen ziyaretler arttı ve site temel sorgularda üst sıralara çıktı.",
+          "image": "/media/public/97e344c4-5fe5-4233-9871-ccd3d6c254e8.webp"
         }
       }
     ]
@@ -1088,6 +1547,21 @@
         "We also take over websites and bots built by others"
       ]
     },
+    "tr": {
+      "name": "Web sitesi ve botlar için teknik bakım",
+      "short": "Sitenizin veya botunuzun her zaman çalışması, güvenli ve güncel olması için aylık hizmet.",
+      "description": "Sitenizin veya botunuzun çalışmasını izler, yedek alır ve arızaları gideririz. Kararlaştırılan hizmet kapsamında metin, görsel ve fiyatları da güncelleriz.",
+      "features": [
+        "Sitenin veya botun çalışmasının izlenmesi",
+        "Düzenli yedekleme",
+        "Güvenlik güncellemeleri ve koruma",
+        "Hataların düzeltilmesi",
+        "Metin, görsel ve fiyatların güncellenmesi",
+        "Alan adı, hosting ve SSL sürelerinin takibi",
+        "Hız kontrolü",
+        "Başkalarının yaptığı site ve botları da devralırız"
+      ]
+    },
     "packages": [
       {
         "ru": {
@@ -1105,6 +1579,14 @@
             "Small changes"
           ],
           "fit": "I want my website to never go down"
+        },
+        "tr": {
+          "name": "Temel teknik bakım",
+          "features": [
+            "Çalışmanın izlenmesi, yedek alınması ve güvenliğin güncel tutulması",
+            "Küçük değişiklikler"
+          ],
+          "fit": "Sitem durmasın"
         }
       },
       {
@@ -1127,6 +1609,16 @@
             "Monthly report"
           ],
           "fit": "I want my website kept constantly up to date"
+        },
+        "tr": {
+          "name": "Genişletilmiş teknik bakım",
+          "features": [
+            "Çalışmanın izlenmesi, yedek alınması ve güvenliğin güncel tutulması",
+            "Yeni bölüm ve sayfa ekleme",
+            "Acil taleplere hızlı yanıt",
+            "Aylık rapor"
+          ],
+          "fit": "Sitem sürekli güncel kalsın"
         }
       }
     ],
@@ -1143,6 +1635,12 @@
           "owner": "Uzum Nasiya · Uzbekistan",
           "text": "Migrated to the cloud within a month; 99.98% uptime guarantee, round-the-clock support, backups and DDoS protection.",
           "image": "/media/public/2be01768-0dca-49ce-b2a1-0c45a8c02b8a.webp"
+        },
+        "tr": {
+          "name": "Buluta taşıma ve 7/24 destek",
+          "owner": "Uzum Nasiya · Özbekistan",
+          "text": "Bir ay içinde buluta taşındı; %99,98 çalışma garantisi, 7/24 destek, yedekleme ve DDoS koruması.",
+          "image": "/media/public/90b07e49-71b4-4d42-9fae-0ee13f1c0256.webp"
         }
       },
       {
@@ -1157,6 +1655,12 @@
           "owner": "Turon Telecom · Uzbekistan",
           "text": "Hosting, VPS and .UZ domains with round-the-clock technical support.",
           "image": "/media/public/686c5f10-0fe9-4d0d-a198-ed5eb46c6ab4.webp"
+        },
+        "tr": {
+          "name": "TCloud hosting",
+          "owner": "Turon Telecom · Özbekistan",
+          "text": "Hosting, VPS ve .UZ alan adları; 7/24 teknik destekle.",
+          "image": "/media/public/6b32a2ab-73c7-4962-8087-8a43b310bda6.webp"
         }
       },
       {
@@ -1171,6 +1675,12 @@
           "owner": "Uztelecom · Uzbekistan",
           "text": "Server hosting (colocation) in a Tier III data center.",
           "image": "/media/public/5ab41ebd-a4c5-45a6-a704-c78b05c8d97b.webp"
+        },
+        "tr": {
+          "name": "Uztelecom veri merkezleri",
+          "owner": "Uztelecom · Özbekistan",
+          "text": "Tier III veri merkezinde sunucu barındırma hizmeti (colocation).",
+          "image": "/media/public/d87240b7-951b-40e7-9ceb-4fce19a21665.webp"
         }
       },
       {
@@ -1187,6 +1697,13 @@
           "text": "Moving monitoring to Better Stack: instant outage alerts and costs cut several times over.",
           "image": "/media/public/c3d64fbf-6d32-461c-b083-bffb52cea9d9.webp",
           "imageMobile": "/media/public/6ffdf2c4-9da0-4d08-87ad-3eb0f8a6fd58.webp"
+        },
+        "tr": {
+          "name": "Site çalışmasının izlenmesi (monitoring)",
+          "owner": "Listen Notes · ABD",
+          "text": "İzlemeyi Better Stack’e taşıyarak arızadan anında haberdar olmak ve maliyeti birkaç kat azaltmak.",
+          "image": "/media/public/ce377d99-3fd6-4211-99ce-84a77d30ea41.webp",
+          "imageMobile": "/media/public/7c61ea29-b094-44e9-b2e0-00f142351c79.webp"
         }
       }
     ]
@@ -1222,6 +1739,21 @@
         "Cost and timeline of the fixes"
       ]
     },
+    "tr": {
+      "name": "Web sitesi, bot ve uygulama denetimi",
+      "short": "Web sitenizi, botunuzu veya uygulamanızı denetler, hatalarını söyler ve düzeltme için teknik açıklama yazarız.",
+      "description": "Web sitenizi, Telegram botunuzu veya uygulamanızı müşteri gözüyle ve teknik açıdan denetleriz. Bulunan hataları anlaşılır bir dille anlatır, düzeltilmeleri için teknik açıklama yazar ve düzeltme fiyatını hesaplarız. Düzeltmeyi isterseniz bize, isterseniz başka bir yazılımcıya verirsiniz. Bize verirseniz denetim ücreti düzeltme fiyatından düşülür.",
+      "features": [
+        "Telefonda ve bilgisayarda denetim: ne çalışmıyor, ne kullanışsız",
+        "Formların, düğmelerin, sipariş ve ödeme sürecinin denenmesi",
+        "Hız ve yüklenme süresi",
+        "Güvenlik: SSL, eskimiş sürümler, açıkta kalan veriler",
+        "Metin, görsel ve bağlantılardaki hatalar",
+        "Her hata ekran görüntüsüyle, önem sırasına göre",
+        "Her yazılımcının anlayacağı teknik açıklama",
+        "Düzeltme fiyatı ve süresi"
+      ]
+    },
     "packages": [
       {
         "ru": {
@@ -1239,6 +1771,14 @@
             "Basic Google and Yandex settings: titles, descriptions, sitemap"
           ],
           "fit": "I want my website checked"
+        },
+        "tr": {
+          "name": "Web sitesi",
+          "features": [
+            "Farklı telefon ve tarayıcılarda görünüm",
+            "Google ve Yandex için temel ayarlar: başlık, açıklama, sitemap"
+          ],
+          "fit": "Sitemi denetletmek istiyorum"
         }
       },
       {
@@ -1259,6 +1799,15 @@
             "Orders and notifications are delivered correctly"
           ],
           "fit": "I want my bot checked"
+        },
+        "tr": {
+          "name": "Telegram botu",
+          "features": [
+            "Tüm menülerin, düğmelerin ve adımların denenmesi",
+            "Botun yanıt vermediği durumlar",
+            "Siparişlerin ve bildirimlerin doğru ulaşması"
+          ],
+          "fit": "Botumu denetletmek istiyorum"
         }
       },
       {
@@ -1279,6 +1828,15 @@
             "Data backups and secure sign-in"
           ],
           "fit": "I want my app or software checked"
+        },
+        "tr": {
+          "name": "Uygulama",
+          "features": [
+            "Tarayıcı veya mobil uygulamanın temel iş süreçleri",
+            "Kullanıcılar, roller ve yetkiler",
+            "Veri yedeği ve korumalı giriş"
+          ],
+          "fit": "Uygulamamı veya yazılımımı denetletmek istiyorum"
         }
       }
     ],
@@ -1297,6 +1855,13 @@
           "text": "The site was reviewed using Yandex Metrica data and 3 user scenarios, aiming to find price, diameter and certificate in 2–3 clicks. After the audit, the site was rebuilt.",
           "image": "/media/public/bc9ff6e7-0cd0-4899-950f-c6da7964368f.webp",
           "imageMobile": "/media/public/37942fa8-a065-47e1-ab1c-6f5db801db84.webp"
+        },
+        "tr": {
+          "name": "Boru fabrikası sitesinin UX denetimi",
+          "owner": "Дальневосточный трубный завод · Rusya",
+          "text": "Site, Yandex Metrica verileri ve 3 kullanıcı senaryosu üzerinden denetlendi: amaç — fiyatı, çapı ve sertifikayı 2–3 tıklamada bulmak. Denetimden sonra site yeniden geliştirildi.",
+          "image": "/media/public/507701e9-4f60-486d-af8a-e12017aedc09.webp",
+          "imageMobile": "/media/public/60ab7bca-adad-4b02-9aba-f1b5c56ab2dd.webp"
         }
       },
       {
@@ -1311,6 +1876,12 @@
           "owner": "Digital solutions studio · Russia",
           "text": "The site was reviewed across 7 areas, producing a 96-page report and a work plan for 1, 6 and 12 months.",
           "image": "/media/public/8282abfe-76d8-4a6b-8bcf-daa49e56ad7a.webp"
+        },
+        "tr": {
+          "name": "Kapsamlı denetim: 96 sayfa",
+          "owner": "Студия цифровых решений · Rusya",
+          "text": "Site 7 başlıkta denetlendi; 96 sayfalık rapor ile 1, 6 ve 12 aylık çalışma planı hazırlandı.",
+          "image": "/media/public/a47b8cd8-71a8-46f7-bc65-d69d710c085f.webp"
         }
       },
       {
@@ -1327,6 +1898,13 @@
           "text": "Measures how fast a page loads on phone and desktop and shows what needs fixing.",
           "image": "/media/public/406abe1b-a3c9-4a6a-b336-872373bfdf64.webp",
           "imageMobile": "/media/public/6a22f08b-d177-4f30-8a37-6f9080897883.webp"
+        },
+        "tr": {
+          "name": "Google PageSpeed Insights",
+          "owner": "Google · ABD",
+          "text": "Sayfanın telefonda ve bilgisayarda ne kadar hızlı açıldığını ölçer ve neyin düzeltilmesi gerektiğini gösterir.",
+          "image": "/media/public/13f68474-2963-4de2-9662-e4dc3c1d4671.webp",
+          "imageMobile": "/media/public/049aa83b-1564-4589-bbd6-38621c63d5d1.webp"
         }
       },
       {
@@ -1341,6 +1919,12 @@
           "owner": "Mozilla · USA",
           "text": "Checks a website’s security settings. It has run 47 million scans of 6.9 million websites.",
           "image": "/media/public/8d8c977d-8be3-4f64-9863-0efa6c88d59c.webp"
+        },
+        "tr": {
+          "name": "MDN HTTP Observatory",
+          "owner": "Mozilla · ABD",
+          "text": "Sitenin güvenlik ayarlarını denetler. 6,9 milyon sitede 47 milyon denetim yapıldı.",
+          "image": "/media/public/4d767c79-1048-43e6-9c5c-bcedd5a9364e.webp"
         }
       }
     ]
@@ -1376,6 +1960,21 @@
         "The ad budget isn’t included in the service price: the client pays the platform directly, or it’s agreed separately"
       ]
     },
+    "tr": {
+      "name": "Telegram ve Instagram’da reklam",
+      "short": "Telegram Ads ve Instagram’da reklamı ayarlar, yayına alır ve sonucunu izleriz.",
+      "description": "Web sitenize, botunuza veya kanalınıza doğru kişileri getirmek için Telegram Ads ve Instagram’da reklam kuruyoruz. Hedef kitleyi belirler, reklam hesabını açar, yayına alır ve sonucu izleriz. Sonuç kötüyse ayarları değiştirir ve neler yapıldığını raporda gösteririz.",
+      "features": [
+        "Hedefin ve kitlenin belirlenmesi: kim, nerede, hangi dilde",
+        "Reklam hesabının açılması ve ayarlanması",
+        "Web sitesinin, botun veya kanalın reklama hazırlanması",
+        "Reklamın yayına alınması",
+        "Sonucun izlenmesi: gösterimler, tıklamalar ve başvurular",
+        "Sonuç kötüyse ayarların değiştirilmesi",
+        "Rapor: neler yapıldı ve sonuç ne oldu",
+        "Reklam bütçesi hizmet fiyatına dahil değildir: platforma müşteri kendisi öder veya ayrıca kararlaştırılır"
+      ]
+    },
     "packages": [
       {
         "ru": {
@@ -1393,6 +1992,14 @@
             "Audience: channels, topics and languages"
           ],
           "fit": "I want to advertise on Telegram"
+        },
+        "tr": {
+          "name": "Telegram Ads",
+          "features": [
+            "Telegram Ads reklam hesabı",
+            "Hedef kitle: kanallar, konular ve diller"
+          ],
+          "fit": "Telegram’da reklam vermek istiyorum"
         }
       },
       {
@@ -1413,6 +2020,15 @@
             "Lead tracking via forms or the Pixel"
           ],
           "fit": "I want to advertise on Instagram"
+        },
+        "tr": {
+          "name": "Instagram (hedefli reklam)",
+          "features": [
+            "Meta reklam hesabı (Instagram ve Facebook)",
+            "Hedef kitle: şehir, yaş ve ilgi alanları",
+            "Başvuruların form veya Pixel ile izlenmesi"
+          ],
+          "fit": "Instagram’da reklam vermek istiyorum"
         }
       }
     ],
@@ -1431,6 +2047,13 @@
           "text": "Telegram’s official ad platform: ads appear in public channels. More than 1 billion people use Telegram every month.",
           "image": "/media/public/3aae0947-5b17-4499-ab9c-0e2a820be03b.webp",
           "imageMobile": "/media/public/d4c0e019-1024-4b7c-ae81-213ad53a71b7.webp"
+        },
+        "tr": {
+          "name": "Telegram Ads",
+          "owner": "Telegram",
+          "text": "Telegram’ın resmî reklam platformu: ilanlar herkese açık kanallarda yayınlanır. Telegram’ı ayda 1 milyardan fazla kişi kullanıyor.",
+          "image": "/media/public/a0080700-151b-4996-9467-9047c863b1e4.webp",
+          "imageMobile": "/media/public/ef212e22-a8e7-4ba5-bf41-d6f230c6a0fe.webp"
         }
       },
       {
@@ -1445,6 +2068,12 @@
           "owner": "Telegrad · Uzbekistan",
           "text": "Each with a budget of about 900,000 UZS: depending on the niche, one subscriber cost from 5,800 to 35,500 UZS.",
           "image": "/media/public/9cb7522d-5f75-42e5-92cb-ef8013904a33.webp"
+        },
+        "tr": {
+          "name": "Telegram Ads vakaları, Taşkent",
+          "owner": "Telegrad · Özbekistan",
+          "text": "Her birinde ~900 bin UZS’lik bütçe: sektöre göre bir abonenin maliyeti 5 800 UZS ile 35 500 UZS arasında oldu.",
+          "image": "/media/public/51702b58-8e96-453b-abe4-fb4e5ece78c3.webp"
         }
       },
       {
@@ -1461,6 +2090,13 @@
           "text": "A 40-day campaign on Instagram, Facebook and Telegram for a travel company: according to the author, over 2,500 inquiries.",
           "image": "/media/public/1d6de125-3ef7-447c-a02c-f3a995df8e96.webp",
           "imageMobile": "/media/public/b4cc057a-6af3-45eb-aa64-e099127a620f.webp"
+        },
+        "tr": {
+          "name": "local Tours — Instagram reklamı",
+          "owner": "Local Tours · Özbekistan",
+          "text": "Seyahat şirketi için Instagram, Facebook ve Telegram’da 40 günlük reklam: yazarın verilerine göre 2 500’den fazla talep.",
+          "image": "/media/public/1d34b817-edad-401a-8dab-f86187aa6f01.webp",
+          "imageMobile": "/media/public/462f2a0d-f9cd-4152-9ec5-b9dc8f21ece8.webp"
         }
       },
       {
@@ -1477,6 +2113,13 @@
           "text": "Advertising for a residential complex in central Tashkent: according to the author, 517 inquiries and 7 apartments sold.",
           "image": "/media/public/9fc707e2-2dbc-47f2-9e68-030117043ffe.webp",
           "imageMobile": "/media/public/c7dd3908-5c30-4838-a031-0c111a3c39bc.webp"
+        },
+        "tr": {
+          "name": "Grand Development Group",
+          "owner": "Grand Development Group · Özbekistan",
+          "text": "Taşkent merkezindeki konut projesinin reklamı: yazarın verilerine göre 517 talep ve 7 daire satışı.",
+          "image": "/media/public/5d463f18-30e0-433d-bd32-4e411b3f30b6.webp",
+          "imageMobile": "/media/public/e9387eb4-06c6-4747-8de3-3c1f69020a55.webp"
         }
       }
     ]

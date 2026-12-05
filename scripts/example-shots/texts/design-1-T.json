@@ -112,5 +112,43 @@
   "QR",
   "Cards",
   "Profile"
+ ],
+ "tr": [
+  "Aziz Rahimov",
+  "Kişisel hesap",
+  "Cüzdan bakiyesi",
+  {
+   "t": "Ana cüzdan",
+   "align": "left",
+   "bold": false
+  },
+  "Yükle",
+  "Havale",
+  "Hızlı havaleler",
+  "Tümü",
+  "Annem",
+  "Ağabeyim",
+  "Dilnoza",
+  "Jasur",
+  "Sardor",
+  "Ödemeler",
+  "Elektrik",
+  "Su",
+  "İnternet",
+  "Faturalar",
+  "Faturalar",
+  "Sağlayıcı",
+  "Mobil hat",
+  "TV",
+  "Sigorta",
+  "Bakiye",
+  "Abone",
+  "Poliçe",
+  "Kulaklık taksitle",
+  "3 aya bölerek ödeme",
+  "Havale",
+  "QR",
+  "Kartlar",
+  "Profil"
  ]
 }

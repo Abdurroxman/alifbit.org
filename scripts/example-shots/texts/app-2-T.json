@@ -97,5 +97,38 @@
   "Saved",
   "Cart",
   "Profile"
+ ],
+ "tr": [
+  "Ürün ara",
+  "Giyim",
+  "Elektronik",
+  "Ses",
+  "Telefon",
+  "Diğer",
+  {
+   "t": "Büyük indirimler",
+   "align": "left",
+   "color": "#ffffff"
+  },
+  {
+   "t": "Tüm bölümlerde %40’a varan",
+   "align": "left",
+   "bold": false,
+   "color": "#fff4ea"
+  },
+  "Gösterim",
+  "Kapüşonlu, bej",
+  "Kablosuz kulaklık",
+  "Pamuk, unisex",
+  "Sessiz",
+  "Akıllı saat",
+  "Polo tişört",
+  "Spor modu",
+  "Lacivert",
+  "Ana sayfa",
+  "Katalog",
+  "Favoriler",
+  "Sepet",
+  "Profil"
  ]
 }

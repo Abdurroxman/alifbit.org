@@ -76,5 +76,31 @@
   "it’s a single order",
   "Add all to cart",
   "Ask the assistant…"
+ ],
+ "tr": [
+  "AI asistanı",
+  "mağazada",
+  {
+   "t": "200 $’a kadar hediye lazım",
+   "align": "left"
+  },
+  "Size uygun 3 hediye buldum",
+  "Hepsi yarın teslim edilir",
+  "Önerilen hediyeler",
+  "Bütçenize uygun",
+  "Kulaklık",
+  "Elektrikli su ısıtıcı",
+  "Sırt çantası",
+  "Sessiz",
+  "1,7 litre",
+  "Dizüstü için",
+  "Al",
+  "Al",
+  "Al",
+  "Üç hediye de",
+  "sepete eklenirse",
+  "tek sipariş olur",
+  "Hepsini sepete ekle",
+  "Asistana sorun…"
  ]
 }

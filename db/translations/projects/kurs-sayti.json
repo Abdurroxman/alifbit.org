@@ -39,43 +39,68 @@
     "ownerView": ["An alert for every payment and new student", "List of students and plans", "Subscriptions about to expire", "Promo code results"],
     "fit": ["Online course creators", "Experts and bloggers", "Challenges", "Private clubs and communities", "Online groups of training centers"]
   },
+  "tr": {
+    "name": "Kurs kayıt ve ödeme sitesi",
+    "summary": "Öğrenci kurs programını ve fiyatını görüp ödeme yapar. Ödeme onaylanınca bot ona kapalı Telegram kanalına giriş bağlantısını gönderir.",
+    "description": "Çevrimiçi kurs veya maraton için hazır bir satış sistemi. Sayfada kurs programı, eğitmen ve tarifeler yer alır. Öğrenci ödeme yaptığında sistem ödemeyi kendisi onaylar ve Telegram botu aracılığıyla kapalı kanala veya gruba tek kullanımlık bağlantı verir. Abonelik süresi dolmadan önce hatırlatır, ödemeyenleri kanaldan çıkarır.",
+    "purpose": "Ödeme dekontlarını elle kontrol etmekten ve öğrencileri kanala tek tek eklemekten kurtulmak.",
+    "features": [
+      "Kurs sayfası: program, eğitmen, tarifeler, soru-cevap",
+      "Payme ve Click ile ödeme",
+      "Ödemeden sonra kapalı kanala veya gruba tek kullanımlık bağlantı",
+      "Bağlantı tek kişi için, bir kez çalışır",
+      "Aylık abonelikte süre hatırlatması ve otomatik çıkarma",
+      "Promosyon kodu ve erken kayıt fiyatı",
+      "Öğrenci listesi ve ödeme kayıtları"
+    ],
+    "platforms": ["Web sitesi", "Telegram botu"],
+    "problem": "Kurs duyurulduğunda özel mesajlar dolup taşar: kart numarası gönderilir, dekont fotoğrafı beklenir, sonra her öğrenci kanala elle eklenir. Biri bağlantıyı arkadaşına iletir, bir başkası aboneliği ödemeden kanalda kalır.",
+    "customerView": ["Kurs hakkında ayrıntılı sayfa", "Kartla birkaç tıklamada ödeme", "Ödemeden hemen sonra kanala giriş", "Abonelik süresi hakkında hatırlatma"],
+    "ownerView": ["Her ödeme ve yeni öğrenci hakkında bildirim", "Öğrenci ve tarife listesi", "Süresi dolmak üzere olan abonelikler", "Promosyon kodlarının sonucu"],
+    "fit": ["Çevrimiçi kurs eğitmenleri", "Uzmanlar ve blog yazarları", "Maratonlar", "Kapalı kulüpler ve topluluklar", "Eğitim merkezlerinin çevrimiçi grupları"]
+  },
   "steps": [
-    { "ru": { "title": "Страница", "text": "Делаем страницу сайта с программой курса, тарифами и информацией об авторе." }, "en": { "title": "Page", "text": "We build a web page with the curriculum, plans and information about the author." } },
-    { "ru": { "title": "Оплата", "text": "Ученик выбирает тариф и платит через Payme или Click." }, "en": { "title": "Payment", "text": "The student chooses a plan and pays via Payme or Click." } },
-    { "ru": { "title": "Подтверждение", "text": "Платёжная система автоматически подтверждает оплату." }, "en": { "title": "Confirmation", "text": "The payment provider confirms the payment automatically." } },
-    { "ru": { "title": "Доступ", "text": "Бот выдаёт ученику одноразовую ссылку и добавляет его в канал." }, "en": { "title": "Access", "text": "The bot gives the student a one-time link and adds them to the channel." } },
-    { "ru": { "title": "Срок", "text": "При месячной подписке — напоминание перед окончанием, без оплаты — удаление из канала." }, "en": { "title": "Renewal", "text": "For monthly subscriptions — a reminder before it ends, and removal from the channel if unpaid." } }
+    { "ru": { "title": "Страница", "text": "Делаем страницу сайта с программой курса, тарифами и информацией об авторе." }, "en": { "title": "Page", "text": "We build a web page with the curriculum, plans and information about the author." }, "tr": { "title": "Sayfa", "text": "Kurs programı, tarifeler ve eğitmen hakkında bir site sayfası hazırlarız." } },
+    { "ru": { "title": "Оплата", "text": "Ученик выбирает тариф и платит через Payme или Click." }, "en": { "title": "Payment", "text": "The student chooses a plan and pays via Payme or Click." }, "tr": { "title": "Ödeme", "text": "Öğrenci tarifeyi seçip Payme veya Click ile öder." } },
+    { "ru": { "title": "Подтверждение", "text": "Платёжная система автоматически подтверждает оплату." }, "en": { "title": "Confirmation", "text": "The payment provider confirms the payment automatically." }, "tr": { "title": "Onay", "text": "Ödeme sistemi ödemeyi otomatik olarak onaylar." } },
+    { "ru": { "title": "Доступ", "text": "Бот выдаёт ученику одноразовую ссылку и добавляет его в канал." }, "en": { "title": "Access", "text": "The bot gives the student a one-time link and adds them to the channel." }, "tr": { "title": "Giriş", "text": "Bot öğrenciye tek kullanımlık bağlantı verir ve onu kanala ekler." } },
+    { "ru": { "title": "Срок", "text": "При месячной подписке — напоминание перед окончанием, без оплаты — удаление из канала." }, "en": { "title": "Renewal", "text": "For monthly subscriptions — a reminder before it ends, and removal from the channel if unpaid." }, "tr": { "title": "Süre", "text": "Aylık abonelikte süre dolmadan önce hatırlatma, ödenmezse — kanaldan çıkarma." } }
   ],
   "beforeAfter": [
-    { "ru": { "before": "Оплата по номеру карты и фото чека", "after": "Payme или Click — оплата подтверждается сама" }, "en": { "before": "Payment by card number and receipt photo", "after": "Payme or Click — payments confirm themselves" } },
-    { "ru": { "before": "Каждого ученика добавляют в канал вручную", "after": "Бот добавляет сразу после оплаты" }, "en": { "before": "Every student is added to the channel by hand", "after": "The bot adds them right after payment" } },
-    { "ru": { "before": "Ссылка расходится по друзьям", "after": "Каждая ссылка — для одного человека и один раз" }, "en": { "before": "The link gets shared with friends", "after": "Each link works for one person, once" } },
-    { "ru": { "before": "Неоплатившие остаются в канале", "after": "По окончании срока бот удаляет автоматически" }, "en": { "before": "People who didn’t pay stay in the channel", "after": "The bot removes them automatically when time runs out" } }
+    { "ru": { "before": "Оплата по номеру карты и фото чека", "after": "Payme или Click — оплата подтверждается сама" }, "en": { "before": "Payment by card number and receipt photo", "after": "Payme or Click — payments confirm themselves" }, "tr": { "before": "Kart numarası ve dekont fotoğrafıyla ödeme", "after": "Payme veya Click — ödeme kendiliğinden onaylanır" } },
+    { "ru": { "before": "Каждого ученика добавляют в канал вручную", "after": "Бот добавляет сразу после оплаты" }, "en": { "before": "Every student is added to the channel by hand", "after": "The bot adds them right after payment" }, "tr": { "before": "Her öğrenci kanala elle eklenir", "after": "Bot ödemeden hemen sonra ekler" } },
+    { "ru": { "before": "Ссылка расходится по друзьям", "after": "Каждая ссылка — для одного человека и один раз" }, "en": { "before": "The link gets shared with friends", "after": "Each link works for one person, once" }, "tr": { "before": "Bağlantı arkadaşlara yayılır", "after": "Her bağlantı tek kişiye, tek sefer" } },
+    { "ru": { "before": "Неоплатившие остаются в канале", "after": "По окончании срока бот удаляет автоматически" }, "en": { "before": "People who didn’t pay stay in the channel", "after": "The bot removes them automatically when time runs out" }, "tr": { "before": "Ödemeyenler kanalda kalır", "after": "Süre dolunca bot otomatik olarak çıkarır" } }
   ],
   "faq": [
-    { "ru": { "q": "Курс проходит прямо на сайте?", "a": "Занятия, как обычно, проходят в закрытом Telegram-канале или группе. Сайт отвечает за продажи и оплату, а бот — за доступ и подписку." }, "en": { "q": "Does the course run on the website itself?", "a": "Lessons run as usual in a private Telegram channel or group. The website handles sales and payment, and the bot handles access and subscriptions." } },
-    { "ru": { "q": "Можно ли платить частями?", "a": "Да, можно сделать месячную подписку или оплату в несколько частей — бот следит за сроком каждой части." }, "en": { "q": "Can students pay in installments?", "a": "Yes, you can offer a monthly subscription or split payments — the bot tracks the due date of each installment." } },
-    { "ru": { "q": "Можно подключить мой существующий канал?", "a": "Да, добавим бота администратором в ваш канал, список учеников сохранится." }, "en": { "q": "Can it work with my existing channel?", "a": "Yes, we add the bot to your channel as an admin, and your student list is kept." } }
+    { "ru": { "q": "Курс проходит прямо на сайте?", "a": "Занятия, как обычно, проходят в закрытом Telegram-канале или группе. Сайт отвечает за продажи и оплату, а бот — за доступ и подписку." }, "en": { "q": "Does the course run on the website itself?", "a": "Lessons run as usual in a private Telegram channel or group. The website handles sales and payment, and the bot handles access and subscriptions." }, "tr": { "q": "Kurs sitenin kendisinde mi yapılır?", "a": "Dersler her zamanki gibi kapalı Telegram kanalında veya grubunda yapılır. Site satış ve ödeme içindir, bot ise giriş ve abonelikten sorumludur." } },
+    { "ru": { "q": "Можно ли платить частями?", "a": "Да, можно сделать месячную подписку или оплату в несколько частей — бот следит за сроком каждой части." }, "en": { "q": "Can students pay in installments?", "a": "Yes, you can offer a monthly subscription or split payments — the bot tracks the due date of each installment." }, "tr": { "q": "Taksitle ödenebilir mi?", "a": "Evet, aylık abonelik veya birkaç parçaya bölünmüş ödeme yapılabilir — bot her parçanın süresini takip eder." } },
+    { "ru": { "q": "Можно подключить мой существующий канал?", "a": "Да, добавим бота администратором в ваш канал, список учеников сохранится." }, "en": { "q": "Can it work with my existing channel?", "a": "Yes, we add the bot to your channel as an admin, and your student list is kept." }, "tr": { "q": "Mevcut kanalıma bağlanabilir mi?", "a": "Evet, botu mevcut kanalınıza yönetici olarak ekleriz, öğrenci listesi korunur." } }
   ],
   "demo": {
     "ru": { "bot": "Академия «Мохир»" },
     "en": { "bot": "Mohir Academy" },
+    "tr": { "bot": "Mohir akademiya" },
     "nodes": [
       {
         "ru": { "messages": ["Здравствуйте! Это бот курса «Мобильная фотография». Выберите тариф:"], "card": { "title": "Тарифы", "lines": ["Стандарт — 390 000 сум · 6 недель", "С ментором — 690 000 сум · 6 недель + разбор работ"] }, "buttons": ["Стандарт", "У меня есть промокод"] },
-        "en": { "messages": ["Hello! This is the bot for the “Mobile Photography” course. Choose a plan:"], "card": { "title": "Plans", "lines": ["Standard — 390,000 UZS · 6 weeks", "With a mentor — 690,000 UZS · 6 weeks + work reviews"] }, "buttons": ["Standard", "I have a promo code"] }
+        "en": { "messages": ["Hello! This is the bot for the “Mobile Photography” course. Choose a plan:"], "card": { "title": "Plans", "lines": ["Standard — 390,000 UZS · 6 weeks", "With a mentor — 690,000 UZS · 6 weeks + work reviews"] }, "buttons": ["Standard", "I have a promo code"] },
+        "tr": { "messages": ["Merhaba! Burası “Mobil fotoğrafçılık” kursunun botu. Tarifeyi seçin:"], "card": { "title": "Tarifeler", "lines": ["Standart — 390 000 UZS · 6 hafta", "Mentorlu — 690 000 UZS · 6 hafta + çalışma analizi"] }, "buttons": ["Standart", "Promosyon kodum var"] }
       },
       {
         "ru": { "messages": ["Промокод «KUZ10» принят: −10%. Тариф «Стандарт» — 351 000 сум."], "buttons": ["Перейти к оплате"] },
-        "en": { "messages": ["Promo code “KUZ10” applied: −10%. Standard plan — 351,000 UZS."], "buttons": ["Go to payment"] }
+        "en": { "messages": ["Promo code “KUZ10” applied: −10%. Standard plan — 351,000 UZS."], "buttons": ["Go to payment"] },
+        "tr": { "messages": ["“KUZ10” promosyon kodu kabul edildi: −%10. Standart tarife — 351 000 UZS."], "buttons": ["Ödemeye geç"] }
       },
       {
         "ru": { "messages": ["К оплате: 390 000 сум."], "buttons": ["Через Click", "Через Payme"] },
-        "en": { "messages": ["Amount due: 390,000 UZS."], "buttons": ["Via Click", "Via Payme"] }
+        "en": { "messages": ["Amount due: 390,000 UZS."], "buttons": ["Via Click", "Via Payme"] },
+        "tr": { "messages": ["Ödeme: 390 000 UZS."], "buttons": ["Click ile", "Payme ile"] }
       },
       {
         "ru": { "messages": ["К оплате: 351 000 сум."], "buttons": ["Через Click", "Через Payme"] },
-        "en": { "messages": ["Amount due: 351,000 UZS."], "buttons": ["Via Click", "Via Payme"] }
+        "en": { "messages": ["Amount due: 351,000 UZS."], "buttons": ["Via Click", "Via Payme"] },
+        "tr": { "messages": ["Ödeme: 351 000 UZS."], "buttons": ["Click ile", "Payme ile"] }
       },
       {
         "ru": {
@@ -89,6 +114,12 @@
           "card": { "title": "Channel access", "lines": ["“Mobile Photography” · cohort 5", "Lessons: Mondays and Thursdays, 20:00"] },
           "buttons": ["3 days before the course ends"],
           "owner": { "title": "New student", "lines": ["Mohira S. · Standard · 390,000 UZS", "Click · added to the channel", "Cohort 5 total: 47 students"] }
+        },
+        "tr": {
+          "messages": ["Ödeme onaylandı. Hoş geldiniz, Mohira!", "Kapalı kanala giriş bağlantınız — yalnızca sizin içindir ve bir kez çalışır."],
+          "card": { "title": "Kanala giriş", "lines": ["“Mobil fotoğrafçılık” · 5. dönem", "Dersler: pazartesi ve perşembe, 20:00"] },
+          "buttons": ["Kursun bitmesine 3 gün kala"],
+          "owner": { "title": "Yeni öğrenci", "lines": ["Mohira S. · Standart · 390 000 UZS", "Click · kanala eklendi", "5. dönemde toplam 47 öğrenci"] }
         }
       },
       {
@@ -103,19 +134,28 @@
           "card": { "title": "Channel access", "lines": ["“Mobile Photography” · cohort 5", "Lessons: Mondays and Thursdays, 20:00"] },
           "buttons": ["3 days before the course ends"],
           "owner": { "title": "New student", "lines": ["Mohira S. · Standard · 351,000 UZS", "Promo code: KUZ10 · added to the channel", "Cohort 5 total: 47 students"] }
+        },
+        "tr": {
+          "messages": ["Ödeme onaylandı. Hoş geldiniz, Mohira!", "Kapalı kanala giriş bağlantınız — yalnızca sizin içindir ve bir kez çalışır."],
+          "card": { "title": "Kanala giriş", "lines": ["“Mobil fotoğrafçılık” · 5. dönem", "Dersler: pazartesi ve perşembe, 20:00"] },
+          "buttons": ["Kursun bitmesine 3 gün kala"],
+          "owner": { "title": "Yeni öğrenci", "lines": ["Mohira S. · Standart · 351 000 UZS", "Promosyon kodu: KUZ10 · kanala eklendi", "5. dönemde toplam 47 öğrenci"] }
         }
       },
       {
         "ru": { "messages": ["Ваш курс заканчивается через 3 дня. Продолжение — «Мобильная фотография 2» — с 15 декабря. Для записавшихся заранее −15%."], "buttons": ["Запишусь", "Пока нет"] },
-        "en": { "messages": ["Your course ends in 3 days. The sequel, “Mobile Photography 2”, starts December 15. Early sign-ups get −15%."], "buttons": ["Sign me up", "Not for now"] }
+        "en": { "messages": ["Your course ends in 3 days. The sequel, “Mobile Photography 2”, starts December 15. Early sign-ups get −15%."], "buttons": ["Sign me up", "Not for now"] },
+        "tr": { "messages": ["Kursunuz 3 gün sonra bitiyor. Devamı — “Mobil fotoğrafçılık 2” — 15 Aralık’ta başlıyor. Önceden kaydolanlara −%15."], "buttons": ["Kaydolacağım", "Şimdilik hayır"] }
       },
       {
         "ru": { "messages": ["Отлично! Место во 2-м потоке забронировано за вами, ссылка на оплату придёт 1 декабря."], "owner": { "title": "Предзапись: 2-й поток", "lines": ["Мохира С. · −15%", "Всего во 2-м потоке: 12 человек"] } },
-        "en": { "messages": ["Great! A seat in cohort 2 is reserved for you; the payment link will arrive on December 1."], "owner": { "title": "Pre-registered: cohort 2", "lines": ["Mohira S. · −15%", "Cohort 2 total: 12 people"] } }
+        "en": { "messages": ["Great! A seat in cohort 2 is reserved for you; the payment link will arrive on December 1."], "owner": { "title": "Pre-registered: cohort 2", "lines": ["Mohira S. · −15%", "Cohort 2 total: 12 people"] } },
+        "tr": { "messages": ["Harika! 2. dönemde sizin için yer ayrıldı, ödeme bağlantısı 1 Aralık’ta gelecek."], "owner": { "title": "Ön kayıt: 2. dönem", "lines": ["Mohira S. · −%15", "2. döneme toplam 12 kişi"] } }
       },
       {
         "ru": { "messages": ["Понятно. Поздравляем с окончанием курса! Канал закроется через 3 дня — сохраните материалы."], "owner": { "title": "Подписка заканчивается", "lines": ["Мохира С. · через 3 дня будет удалена из канала"] } },
-        "en": { "messages": ["Understood. Congratulations on finishing the course! The channel closes in 3 days — save the materials."], "owner": { "title": "Subscription ending", "lines": ["Mohira S. · removed from the channel in 3 days"] } }
+        "en": { "messages": ["Understood. Congratulations on finishing the course! The channel closes in 3 days — save the materials."], "owner": { "title": "Subscription ending", "lines": ["Mohira S. · removed from the channel in 3 days"] } },
+        "tr": { "messages": ["Anlaşıldı. Kursu bitirdiğiniz için tebrikler! Kanal 3 gün sonra kapanacak — materyalleri kaydetmeyi unutmayın."], "owner": { "title": "Abonelik sona eriyor", "lines": ["Mohira S. · 3 gün sonra kanaldan çıkarılacak"] } }
       }
     ]
   }

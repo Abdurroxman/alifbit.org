@@ -530,7 +530,7 @@ async function handleApi(request: Request, env: Env, ctx: ExecutionContext) {
           throw new HttpError(400, "Tarjimalar formati noto‘g‘ri.");
         for (const [lang, labels] of Object.entries(data)) {
           if (!(TRANSLATED as readonly string[]).includes(lang))
-            throw new HttpError(400, "Faqat ruscha va inglizcha tarjima saqlanadi.");
+            throw new HttpError(400, "Bu tilga tarjima saqlanmaydi.");
           if (!labels || typeof labels !== "object" || Array.isArray(labels) || Object.keys(labels).length > 40)
             throw new HttpError(400, "Tarjimalar formati noto‘g‘ri.");
           const entries = Object.entries(labels as Record<string, unknown>)
@@ -793,7 +793,7 @@ async function handle(
     return Response.redirect(url.href, 308);
   }
   if (path.startsWith("/api/")) return handleApi(request, env, ctx);
-  // /ru/... va /en/... — sahifaning ruscha va inglizcha nusxasi; prefikssiz — o'zbekcha.
+  // /ru/..., /en/... va /tr/... — sahifaning ruscha, inglizcha va turkcha nusxasi; prefikssiz — o'zbekcha.
   const { lang, path: route } = splitLangPath(path);
   if (lang !== "uz" && (route === "/admin" || route.startsWith("/admin/")))
     return Response.redirect(`${url.origin}${route}`, 302);

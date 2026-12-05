@@ -55,5 +55,24 @@
   "Sergeli branch",
   "5 Yangi Sergeli Street",
   "Daily 08:00–22:00"
+ ],
+ "tr": [
+  "Lavash House",
+  "20 dakikada sıcak lavaş",
+  "Taze hazırlanmış lavaş ve burgerler",
+  "Taşkent genelinde hızlı teslimat",
+  {
+   "t": "Bizi arayın",
+   "align": "left"
+  },
+  "Chilonzor şubesi",
+  "Bunyodkor Caddesi, 12",
+  "Her gün 08:00–23:00",
+  "Yunusobod şubesi",
+  "Amir Temur Caddesi, 108",
+  "Her gün 09:00–23:00",
+  "Sergeli şubesi",
+  "Yangi Sergeli Sokağı, 5",
+  "Her gün 08:00–22:00"
  ]
 }

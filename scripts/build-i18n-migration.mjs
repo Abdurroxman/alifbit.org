@@ -1,6 +1,6 @@
 // Kontent tarjimalaridan migratsiya yasaydi.
 //
-//   node --experimental-strip-types scripts/build-i18n-migration.mjs <manba papka> [chiqish.sql]
+//   node --experimental-strip-types scripts/build-i18n-migration.mjs <manba papka> [chiqish.sql] [--lang tr,en]
 //
 // <manba papka> — jonli D1 dan olingan JSON (wrangler d1 execute ... --json --command "SELECT * FROM services" va h.k.):
 // services.json, projects.json, courses.json. Tarjimalar — db/translations/ (services.json, courses.json, categories.json,
@@ -9,6 +9,7 @@
 // Migratsiya faqat `i18n` kalitlarini yozadi — o'zbekcha matnga tegmaydi. Har tarjima maydoni yonida asl matn xeshi
 // (`$h`) saqlanadi: jonli bazada matn keyinroq o'zgargan bo'lsa, eski tarjima saytda ko'rsatilmaydi.
 // Ro'yxatlar uzunligi WHERE shartida tekshiriladi: tuzilma o'zgargan yozuv yangilanmaydi.
+// `--lang` berilsa, faqat shu tillarning tarjimasi yoziladi (`i18n.<til>`); bazadagi boshqa tillarga tegilmaydi.
 import { readFileSync, readdirSync, writeFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -35,7 +36,7 @@ function attach(src, shape, tr, path, out) {
   const i18n = {};
   const childTr = {};
   const listTr = {};
-  for (const lang of TRANSLATED) {
+  for (const lang of out.langs) {
     const overlay = tr[lang];
     if (!overlay) continue;
     const own = {};
@@ -74,14 +75,15 @@ function attach(src, shape, tr, path, out) {
     if (Object.keys(own).length) i18n[lang] = Object.keys(hashes).length ? { ...own, $h: hashes } : own;
   }
   // Tarjimasi tushib qolgan matn maydonlari — ogohlantirish.
-  for (const lang of TRANSLATED)
+  for (const lang of out.langs)
     for (const field of shape.fields) {
       const source = src[field];
       const empty = source === undefined || source === "" || (Array.isArray(source) && source.length === 0);
       if (!empty && (isStr(source) || Array.isArray(source)) && !(i18n[lang] && field in i18n[lang]) && !(field === "price" || field === "term"))
         out.warnings.push(`${path}.${lang}.${field}: tarjima yo'q`);
     }
-  if (Object.keys(i18n).length) out.sets.push([`${path}.i18n`, i18n]);
+  if (out.partial) for (const [lang, own] of Object.entries(i18n)) out.sets.push([`${path}.i18n.${lang}`, own]);
+  else if (Object.keys(i18n).length) out.sets.push([`${path}.i18n`, i18n]);
   for (const [key, child] of Object.entries(shape.children ?? {})) {
     const t = { ...(tr[key] ?? {}) };
     for (const [lang, v] of Object.entries(childTr[key] ?? {})) t[lang] = { ...(t[lang] ?? {}), ...v };
@@ -119,7 +121,9 @@ function statement(table, slug, out) {
   return `UPDATE ${table} SET data = json_set(data,\n  ${pairs})\nWHERE slug = ${q(slug)}${guards.length ? `\n  AND ${guards.join("\n  AND ")}` : ""};`;
 }
 
-export function build(sourceDir) {
+export function build(sourceDir, only) {
+  const langs = only ?? TRANSLATED;
+  const partial = Boolean(only);
   const report = { errors: [], warnings: [], statements: [] };
   const plan = [
     ["services", JSON.parse(readFileSync(join(TR, "services.json"), "utf8"))],
@@ -141,7 +145,7 @@ export function build(sourceDir) {
         report.errors.push(`${table}/${slug}: manbada topilmadi`);
         continue;
       }
-      const out = { sets: [], guards: [], errors: [], warnings: [] };
+      const out = { sets: [], guards: [], errors: [], warnings: [], langs, partial };
       attach(row.data, SHAPES[table], tr, "$", out);
       report.errors.push(...out.errors.map((e) => `${table}/${slug} ${e}`));
       report.warnings.push(...out.warnings.map((e) => `${table}/${slug} ${e}`));
@@ -150,24 +154,36 @@ export function build(sourceDir) {
     for (const row of source) if (!translations[row.slug]) report.warnings.push(`${table}/${row.slug}: tarjima fayli yo'q`);
   }
   const categories = JSON.parse(readFileSync(join(TR, "categories.json"), "utf8"));
-  report.statements.push(
-    `INSERT INTO settings(key, data) VALUES('categories_i18n', json(${q(JSON.stringify(categories))}))\n  ON CONFLICT(key) DO UPDATE SET data = excluded.data;`,
-  );
+  if (partial) {
+    const own = Object.fromEntries(langs.filter((l) => categories[l]).map((l) => [l, categories[l]]));
+    const merge = Object.entries(own)
+      .map(([l, labels]) => `${q(`$.${l}`)}, json(${q(JSON.stringify(labels))})`)
+      .join(", ");
+    report.statements.push(
+      `INSERT INTO settings(key, data) VALUES('categories_i18n', json(${q(JSON.stringify(own))}))\n  ON CONFLICT(key) DO UPDATE SET data = json_set(data, ${merge});`,
+    );
+  } else
+    report.statements.push(
+      `INSERT INTO settings(key, data) VALUES('categories_i18n', json(${q(JSON.stringify(categories))}))\n  ON CONFLICT(key) DO UPDATE SET data = excluded.data;`,
+    );
   return report;
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
-  const [sourceDir, output] = process.argv.slice(2);
-  if (!sourceDir) {
-    console.error("Ishlatish: node --experimental-strip-types scripts/build-i18n-migration.mjs <manba papka> [chiqish.sql]");
+  const args = process.argv.slice(2);
+  const at = args.indexOf("--lang");
+  const only = at < 0 ? undefined : (args.splice(at, 2)[1] ?? "").split(",").filter(Boolean);
+  const [sourceDir, output] = args;
+  if (!sourceDir || (only && (!only.length || only.some((l) => !TRANSLATED.includes(l))))) {
+    console.error("Ishlatish: node --experimental-strip-types scripts/build-i18n-migration.mjs <manba papka> [chiqish.sql] [--lang tr,en]");
     process.exit(2);
   }
-  const report = build(sourceDir);
+  const report = build(sourceDir, only);
   for (const w of report.warnings) console.log("ogohlantirish:", w);
   for (const e of report.errors) console.log("XATO:", e);
   if (report.errors.length) process.exit(1);
   const sql =
-    "-- Kontent tarjimalari (ru, en): faqat `i18n` kalitlari yoziladi, o'zbekcha matn o'zgarmaydi.\n" +
+    `-- Kontent tarjimalari (${(only ?? TRANSLATED).join(", ")}): faqat \`i18n\` kalitlari yoziladi, o'zbekcha matn o'zgarmaydi.\n` +
     "-- scripts/build-i18n-migration.mjs yasagan: manba — jonli D1, tarjimalar — db/translations/.\n\n" +
     report.statements.join("\n\n") +
     "\n";

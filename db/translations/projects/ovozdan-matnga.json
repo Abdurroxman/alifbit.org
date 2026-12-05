@@ -26,5 +26,19 @@
       "History is stored encrypted on your computer"
     ],
     "platforms": ["Windows 10 and 11", "macOS — coming soon"]
+  },
+  "tr": {
+    "name": "Sado",
+    "summary": "Sesle yazı yazma programı. Alt tuşuna basıp konuşun: tuşu bıraktığınızda Sado söylediklerinizi imlecin bulunduğu yere metin olarak yazar.",
+    "description": "Sado — herhangi bir Windows programında sesle yazmak için bir program. Alt tuşunu basılı tutarak konuşursunuz, bıraktığınızda metin imlecin bulunduğu yere yazılır: kelimesi kelimesine (Exact), temizlenmiş (Clean) veya AI asistanı için hazır görev (Prompt) biçiminde. Özbekçe, Rusça ve İngilizceyi, hatta karışık konuşmayı bile anlar.",
+    "purpose": "Düşünceyi klavyede yazmaktan daha hızlı yazıya dökmek ve AI asistanlarına net, düzenli görev vermeyi kolaylaştırmak.",
+    "features": [
+      "Herhangi bir programda Alt tuşuyla konuşarak yazma",
+      "Exact, Clean ve Prompt modları",
+      "Özbekçe, Rusça ve İngilizce",
+      "Ücretsiz tarife: ayda 30 dakika",
+      "Geçmiş, bilgisayarda şifreli olarak saklanır"
+    ],
+    "platforms": ["Windows 10 ve 11", "macOS — çok yakında"]
   }
 }

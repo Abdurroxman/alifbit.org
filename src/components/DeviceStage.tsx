@@ -6,12 +6,15 @@ import { lang } from "../lib/i18n";
 import { useTheme } from "../lib/theme";
 
 /**
- * 3D ekranlardagi yozuv canvas'ga chiziladi: ruscha sahifada kirill shrifti yuklanmasdan chizilsa, zaxira shrift chiqadi.
- * Shuning uchun sahna shriftlar tayyor bo'lgach yaratiladi (yuklanmasa ham ko'pi bilan 3 soniya kutiladi).
+ * 3D ekranlardagi yozuv canvas'ga chiziladi: ruscha sahifada kirill, turkcha sahifada «ğ ş İ» harflari shrifti
+ * yuklanmasdan chizilsa, zaxira shrift chiqadi. Shuning uchun sahna shriftlar tayyor bo'lgach yaratiladi
+ * (yuklanmasa ham ko'pi bilan 3 soniya kutiladi).
  */
+const FONT_SAMPLE: Partial<Record<typeof lang, string>> = { ru: "Жж", tr: "ğşİ" };
 function screenFonts() {
-  if (lang !== "ru" || !document.fonts?.load) return Promise.resolve();
-  const load = Promise.all(["600 40px Manrope", "700 40px Manrope", "500 20px Inter"].map((f) => document.fonts.load(f, "Жж")));
+  const sample = FONT_SAMPLE[lang];
+  if (!sample || !document.fonts?.load) return Promise.resolve();
+  const load = Promise.all(["600 40px Manrope", "700 40px Manrope", "500 20px Inter"].map((f) => document.fonts.load(f, sample)));
   return Promise.race([load, new Promise((r) => setTimeout(r, 3000))]).catch(() => undefined);
 }
 

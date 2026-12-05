@@ -79,5 +79,32 @@
   "Pickup",
   "Confirm order",
   "Message…"
+ ],
+ "tr": [
+  "Fast Food Bot",
+  {
+   "t": "bot",
+   "align": "left",
+   "bold": false
+  },
+  "Siparişinizi kontrol edin",
+  "Her şey doğru mu?",
+  "Evet, onaylıyorum",
+  "Teslimat mı, gel-al mı?",
+  "Aşağıdan seçin",
+  "Sepetiniz",
+  "Sipariş numarası",
+  "Tavuk kanadı, 12 adet",
+  "Acı sosla",
+  "Kola 0,5 L",
+  "Buzlu",
+  "Yemekler",
+  "İçecekler",
+  "Teslimat",
+  "Toplam",
+  "Teslimat",
+  "Gel-al",
+  "Siparişi onayla",
+  "Mesaj yazın…"
  ]
 }

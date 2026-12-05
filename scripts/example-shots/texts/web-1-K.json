@@ -49,6 +49,14 @@
     "t": "LAVASH HOUSE",
     "size": 24
    }
+  ],
+  "tr": [
+   {
+    "x": 134,
+    "y": 55,
+    "t": "LAVASH HOUSE",
+    "size": 24
+   }
   ]
  },
  "ru": [
@@ -102,5 +110,31 @@
   "77 Buyuk Ipak Yuli",
   "Yakkasaray branch",
   "41 Shota Rustaveli Street"
+ ],
+ "tr": [
+  "Menü",
+  "Kampanyalar",
+  "Şubeler",
+  "Hakkımızda",
+  "Sipariş ver",
+  "20 dakikada sıcak lavaş",
+  "Taze hazırlanmış lavaş, burger ve patates kızartması",
+  "Taşkent genelinde hızlı teslimat",
+  "Lavaş, büyük",
+  {
+   "t": "Bizi arayın",
+   "align": "left",
+   "scale": 0.95
+  },
+  "Chilonzor şubesi",
+  "Bunyodkor Caddesi, 12",
+  "Yunusobod şubesi",
+  "Amir Temur Caddesi, 108",
+  "Sergeli şubesi",
+  "Yangi Sergeli Sokağı, 5",
+  "Mirzo Ulugbek şubesi",
+  "Buyuk Ipak Yoli, 77",
+  "Yakkasaroy şubesi",
+  "Shota Rustaveli Sokağı, 41"
  ]
 }

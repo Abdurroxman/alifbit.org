@@ -41,56 +41,85 @@
     "ownerView": ["Every order in your accounting system", "Sales and debt by customer", "Customers who haven’t ordered in a while", "Orders broken down by agent"],
     "fit": ["Food distributors", "Wholesale building materials", "Beverage and water suppliers", "Household goods", "Office supplies", "Manufacturers"]
   },
+  "tr": {
+    "name": "Toptan sipariş sistemi",
+    "summary": "Sürekli müşterileriniz kendileri için belirlenen fiyatları, mevcut ürünleri ve borç durumunu görür. Siparişler muhasebe sisteminize iletilir.",
+    "description": "Mağaza ve restoran gibi sürekli müşterileriniz için Telegram hesabı. Müşteri telefon numarasıyla giriş yapar ve yalnızca kendisine ait fiyatları, depodaki stoğu ve borcunu görür. Önceki siparişini tek tıklamayla tekrarlar. Siparişler muhasebe sisteminizle (1C, МойСклад) bağlantılıdır.",
+    "purpose": "Plasiyerler ve telefon aracılığıyla alınan toptan siparişleri hızlı, daha az hatayla ve günün her saatinde almak.",
+    "features": [
+      "Telefon numarasıyla giriş — yabancı biri fiyatları göremez",
+      "Her müşteriye kendi fiyat türü ve indirimi",
+      "Depodaki stok gerçek zamanlı",
+      "Önceki siparişi tek tıklamayla tekrarlama",
+      "Borç ve ödeme vadesi",
+      "Kampanya ve yeni ürün bildirimi",
+      "1C veya МойСклад bağlantısı",
+      "Plasiyerler için sipariş paneli"
+    ],
+    "platforms": ["Telegram botu", "Telegram Mini App", "1C / МойСклад"],
+    "problem": "Toptan müşteriler her hafta aynı listeyi telefonda söyler, temsilci de yeniden yazar. Hangi ürünün kaldığı belli değil, fiyatlar müşteriye göre farklı — hata yapmak kolay. Borç ise ayrı bir defterde.",
+    "customerView": ["Yalnızca kendi fiyatları", "Ürün stoğu", "Borç ve ödeme vadesi", "Sipariş geçmişi ve tekrarlama"],
+    "ownerView": ["Her sipariş muhasebe sisteminde", "Müşterilere göre satış ve borç", "Uzun süredir sipariş vermeyen müşteriler", "Plasiyerlere göre siparişler"],
+    "fit": ["Gıda distribütörleri", "İnşaat malzemeleri toptancıları", "İçecek ve su dağıtıcıları", "Ev gereçleri", "Kırtasiye ürünleri", "Üretici işletmeler"]
+  },
   "steps": [
-    { "ru": { "title": "Подключение", "text": "Берём товары, типы цен и остатки из вашей учётной системы." }, "en": { "title": "Connect", "text": "We pull products, price tiers and stock from your accounting system." } },
-    { "ru": { "title": "Клиенты", "text": "Каждому клиенту по номеру телефона назначаются тип цены и кредитный лимит." }, "en": { "title": "Customers", "text": "Each customer is linked by phone number to a price tier and a credit limit." } },
-    { "ru": { "title": "Заказ", "text": "Клиент выбирает из каталога или повторяет прошлый заказ." }, "en": { "title": "Order", "text": "The customer picks from the catalog or repeats a past order." } },
-    { "ru": { "title": "Проверка", "text": "Бот проверяет остатки и кредитный лимит." }, "en": { "title": "Checks", "text": "The bot checks stock and the credit limit." } },
-    { "ru": { "title": "В учётную систему", "text": "Заказ передаётся в 1C или МойСклад и уходит на склад на сборку." }, "en": { "title": "To accounting", "text": "The order goes to 1C or MoySklad and on to the warehouse for picking." } },
-    { "ru": { "title": "Уведомление", "text": "Клиент получает сообщения о том, что заказ собирается и отправлен." }, "en": { "title": "Notification", "text": "The customer is notified when the order is being prepared and when it ships." } }
+    { "ru": { "title": "Подключение", "text": "Берём товары, типы цен и остатки из вашей учётной системы." }, "en": { "title": "Connect", "text": "We pull products, price tiers and stock from your accounting system." }, "tr": { "title": "Bağlama", "text": "Ürünleri, fiyat türlerini ve stokları muhasebe sisteminizden alırız." } },
+    { "ru": { "title": "Клиенты", "text": "Каждому клиенту по номеру телефона назначаются тип цены и кредитный лимит." }, "en": { "title": "Customers", "text": "Each customer is linked by phone number to a price tier and a credit limit." }, "tr": { "title": "Müşteriler", "text": "Her müşteri telefon numarasına göre kendi fiyat türü ve borç limitiyle eşleştirilir." } },
+    { "ru": { "title": "Заказ", "text": "Клиент выбирает из каталога или повторяет прошлый заказ." }, "en": { "title": "Order", "text": "The customer picks from the catalog or repeats a past order." }, "tr": { "title": "Sipariş", "text": "Müşteri katalogdan seçer veya önceki siparişini tekrarlar." } },
+    { "ru": { "title": "Проверка", "text": "Бот проверяет остатки и кредитный лимит." }, "en": { "title": "Checks", "text": "The bot checks stock and the credit limit." }, "tr": { "title": "Kontrol", "text": "Bot stoğu ve borç limitini kontrol eder." } },
+    { "ru": { "title": "В учётную систему", "text": "Заказ передаётся в 1C или МойСклад и уходит на склад на сборку." }, "en": { "title": "To accounting", "text": "The order goes to 1C or MoySklad and on to the warehouse for picking." }, "tr": { "title": "Muhasebe sistemine", "text": "Sipariş 1C veya МойСклад sistemine iletilir ve hazırlanmak üzere depoya gider." } },
+    { "ru": { "title": "Уведомление", "text": "Клиент получает сообщения о том, что заказ собирается и отправлен." }, "en": { "title": "Notification", "text": "The customer is notified when the order is being prepared and when it ships." }, "tr": { "title": "Bildirim", "text": "Müşteri siparişinin hazırlandığı ve gönderildiği hakkında bildirim alır." } }
   ],
   "beforeAfter": [
-    { "ru": { "before": "Заказ диктуют по телефону и переписывают", "after": "Клиент вводит его сам, и он автоматически попадает в учётную систему" }, "en": { "before": "Orders are dictated by phone and retyped", "after": "Customers enter them, and they land in accounting automatically" } },
-    { "ru": { "before": "Чтобы узнать остаток, звонят на склад", "after": "Остаток виден прямо в каталоге" }, "en": { "before": "Stock is checked by calling the warehouse", "after": "Stock is shown right in the catalog" } },
-    { "ru": { "before": "Цену каждого клиента приходится помнить", "after": "Тип цены привязан к номеру телефона" }, "en": { "before": "Everyone’s prices have to be remembered", "after": "The price tier is tied to the phone number" } },
-    { "ru": { "before": "Долги — в отдельной тетради", "after": "Долг и срок видны и клиенту, и вам" }, "en": { "before": "Debts live in a separate notebook", "after": "The balance and due date are visible to both you and the customer" } }
+    { "ru": { "before": "Заказ диктуют по телефону и переписывают", "after": "Клиент вводит его сам, и он автоматически попадает в учётную систему" }, "en": { "before": "Orders are dictated by phone and retyped", "after": "Customers enter them, and they land in accounting automatically" }, "tr": { "before": "Sipariş telefonda söylenir, yeniden yazılır", "after": "Müşteri kendisi girer, muhasebe sistemine otomatik düşer" } },
+    { "ru": { "before": "Чтобы узнать остаток, звонят на склад", "after": "Остаток виден прямо в каталоге" }, "en": { "before": "Stock is checked by calling the warehouse", "after": "Stock is shown right in the catalog" }, "tr": { "before": "Stok sormak için depo aranır", "after": "Stok kataloğun içinde" } },
+    { "ru": { "before": "Цену каждого клиента приходится помнить", "after": "Тип цены привязан к номеру телефона" }, "en": { "before": "Everyone’s prices have to be remembered", "after": "The price tier is tied to the phone number" }, "tr": { "before": "Her müşterinin fiyatı akılda tutulur", "after": "Fiyat türü telefon numarasına bağlı" } },
+    { "ru": { "before": "Долги — в отдельной тетради", "after": "Долг и срок видны и клиенту, и вам" }, "en": { "before": "Debts live in a separate notebook", "after": "The balance and due date are visible to both you and the customer" }, "tr": { "before": "Borç ayrı bir defterde", "after": "Borç ve vade hem müşteriye hem size görünür" } }
   ],
   "faq": [
-    { "ru": { "q": "Не увидит ли посторонний мои цены?", "a": "Нет. Кабинет открывается только для номеров, которые вы добавили, и каждый видит только свои цены." }, "en": { "q": "Could an outsider see my prices?", "a": "No. The account area opens only for phone numbers you’ve added, and each customer sees only their own prices." } },
-    { "ru": { "q": "Наша учётная система — 1C. Как она подключается?", "a": "Делаем интеграцию с 1C или МойСклад для обмена товарами, остатками и заказами. Сначала проверяем на тестовой базе." }, "en": { "q": "We use 1C for accounting. How does it connect?", "a": "We build an integration with 1C or MoySklad that exchanges products, stock and orders. We test it on a trial database first." } },
-    { "ru": { "q": "Смогут ли пользоваться наши агенты?", "a": "Да, агент оформляет заказы от имени своих клиентов, а вы видите отчёт в разрезе агентов." }, "en": { "q": "Can our sales agents use it too?", "a": "Yes, agents place orders on behalf of their customers, and you see reports broken down by agent." } }
+    { "ru": { "q": "Не увидит ли посторонний мои цены?", "a": "Нет. Кабинет открывается только для номеров, которые вы добавили, и каждый видит только свои цены." }, "en": { "q": "Could an outsider see my prices?", "a": "No. The account area opens only for phone numbers you’ve added, and each customer sees only their own prices." }, "tr": { "q": "Yabancı biri fiyatlarımı görmez mi?", "a": "Hayır. Hesap yalnızca sizin eşleştirdiğiniz telefon numaralarına açılır, her biri yalnızca kendi fiyatlarını görür." } },
+    { "ru": { "q": "Наша учётная система — 1C. Как она подключается?", "a": "Делаем интеграцию с 1C или МойСклад для обмена товарами, остатками и заказами. Сначала проверяем на тестовой базе." }, "en": { "q": "We use 1C for accounting. How does it connect?", "a": "We build an integration with 1C or MoySklad that exchanges products, stock and orders. We test it on a trial database first." }, "tr": { "q": "Muhasebe sistemimiz 1C, nasıl bağlanır?", "a": "1C veya МойСклад ile ürün, stok ve sipariş alışverişi yapan bir entegrasyon kurarız. Önce test veritabanında kontrol ederiz." } },
+    { "ru": { "q": "Смогут ли пользоваться наши агенты?", "a": "Да, агент оформляет заказы от имени своих клиентов, а вы видите отчёт в разрезе агентов." }, "en": { "q": "Can our sales agents use it too?", "a": "Yes, agents place orders on behalf of their customers, and you see reports broken down by agent." }, "tr": { "q": "Plasiyerlerimiz de kullanabilir mi?", "a": "Evet, plasiyer kendi müşterileri adına sipariş verir, siz de plasiyerlere göre raporu görürsünüz." } }
   ],
   "demo": {
     "ru": { "bot": "Барака Савдо" },
     "en": { "bot": "Baraka Savdo" },
+    "tr": { "bot": "Baraka savdo" },
     "nodes": [
       {
         "ru": { "messages": ["Здравствуйте! «Барака Савдо» — кабинет партнёров. Чтобы войти, отправьте номер телефона."], "buttons": ["Отправить номер"] },
-        "en": { "messages": ["Hello! Baraka Savdo — partner account. Send your phone number to sign in."], "buttons": ["Send my number"] }
+        "en": { "messages": ["Hello! Baraka Savdo — partner account. Send your phone number to sign in."], "buttons": ["Send my number"] },
+        "tr": { "messages": ["Merhaba! Baraka savdo — iş ortakları hesabı. Giriş için telefon numaranızı gönderin."], "buttons": ["Numarayı gönder"] }
       },
       {
         "ru": { "messages": ["Добро пожаловать, магазин «Оила»! Ваш тип цены: опт-2."], "card": { "title": "Ваш счёт", "lines": ["Задолженность: 1 200 000 сум", "Срок оплаты: 25 ноября", "Кредитный лимит: 10 000 000 сум"] }, "buttons": ["Повторить прошлый заказ", "Каталог и акции"] },
-        "en": { "messages": ["Welcome, Oila store! Your price tier: wholesale-2."], "card": { "title": "Your account", "lines": ["Outstanding balance: 1,200,000 UZS", "Payment due: November 25", "Credit limit: 10,000,000 UZS"] }, "buttons": ["Repeat last order", "Catalog and promotions"] }
+        "en": { "messages": ["Welcome, Oila store! Your price tier: wholesale-2."], "card": { "title": "Your account", "lines": ["Outstanding balance: 1,200,000 UZS", "Payment due: November 25", "Credit limit: 10,000,000 UZS"] }, "buttons": ["Repeat last order", "Catalog and promotions"] },
+        "tr": { "messages": ["Hoş geldiniz, “Oila” mağazası! Fiyat türünüz: toptan-2."], "card": { "title": "Hesabınız", "lines": ["Borç: 1 200 000 UZS", "Ödeme vadesi: 25 Kasım", "Borç limiti: 10 000 000 UZS"] }, "buttons": ["Önceki siparişi tekrarla", "Katalog ve kampanyalar"] }
       },
       {
         "ru": { "messages": ["Разделы: мука и крупы, масло, сахар, напитки. Акция дня:"], "card": { "title": "Подсолнечное масло, 5 л", "lines": ["Для вас: 92 000 сум (акция −5%)", "На складе: 340 шт."] }, "buttons": ["Повторить прошлый заказ"] },
-        "en": { "messages": ["Sections: flour and grains, oil, sugar, drinks. Today’s promotion:"], "card": { "title": "Sunflower oil, 5 L", "lines": ["Your price: 92,000 UZS (promo −5%)", "In stock: 340 pcs"] }, "buttons": ["Repeat last order"] }
+        "en": { "messages": ["Sections: flour and grains, oil, sugar, drinks. Today’s promotion:"], "card": { "title": "Sunflower oil, 5 L", "lines": ["Your price: 92,000 UZS (promo −5%)", "In stock: 340 pcs"] }, "buttons": ["Repeat last order"] },
+        "tr": { "messages": ["Bölümler: un ve bakliyat, yağ, şeker, içecekler. Bugünün kampanyası:"], "card": { "title": "Ayçiçek yağı, 5 l", "lines": ["Size: 92 000 UZS (kampanya −5%)", "Depoda: 340 adet"] }, "buttons": ["Önceki siparişi tekrarla"] }
       },
       {
         "ru": { "messages": ["Ваш заказ от 12 ноября:"], "card": { "title": "Повторный заказ", "lines": ["Мука, 50 кг — 10 мешков × 285 000", "Сахар, 50 кг — 4 мешка × 410 000", "Масло, 5 л — 20 шт. × 92 000", "Итого: 6 330 000 сум"] }, "buttons": ["Подтвердить"] },
-        "en": { "messages": ["Your order from November 12:"], "card": { "title": "Repeat order", "lines": ["Flour, 50 kg — 10 bags × 285,000", "Sugar, 50 kg — 4 bags × 410,000", "Oil, 5 L — 20 pcs × 92,000", "Total: 6,330,000 UZS"] }, "buttons": ["Confirm"] }
+        "en": { "messages": ["Your order from November 12:"], "card": { "title": "Repeat order", "lines": ["Flour, 50 kg — 10 bags × 285,000", "Sugar, 50 kg — 4 bags × 410,000", "Oil, 5 L — 20 pcs × 92,000", "Total: 6,330,000 UZS"] }, "buttons": ["Confirm"] },
+        "tr": { "messages": ["12 Kasım’daki siparişiniz:"], "card": { "title": "Tekrar sipariş", "lines": ["Un, 50 kg — 10 çuval × 285 000", "Şeker, 50 kg — 4 çuval × 410 000", "Yağ, 5 l — 20 adet × 92 000", "Toplam: 6 330 000 UZS"] }, "buttons": ["Onayla"] }
       },
       {
         "ru": { "messages": ["Сахара на складе осталось 3 мешка. Оформить с 3 мешками или отправить оставшийся 1 мешок завтра отдельно?"], "buttons": ["С 3 мешками", "Остаток — завтра"] },
-        "en": { "messages": ["Only 3 bags of sugar are left in stock. Shall I place the order with 3 bags, or send the remaining bag separately tomorrow?"], "buttons": ["With 3 bags", "The rest tomorrow"] }
+        "en": { "messages": ["Only 3 bags of sugar are left in stock. Shall I place the order with 3 bags, or send the remaining bag separately tomorrow?"], "buttons": ["With 3 bags", "The rest tomorrow"] },
+        "tr": { "messages": ["Depoda 3 çuval şeker kaldı. 3 çuvalla mı tamamlayayım, yoksa kalan 1 çuvalı yarın ayrıca mı göndereyim?"], "buttons": ["3 çuvalla", "Kalanı yarın"] }
       },
       {
         "ru": { "messages": ["Заказ №A-2291 принят. Итого: 5 920 000 сум. Доставка — завтра до 10:00."], "owner": { "title": "1C: новый заказ №A-2291", "lines": ["Магазин «Оила» · агент Сардор", "5 920 000 сум · сахар 3 мешка", "Кредитного лимита достаточно"] } },
-        "en": { "messages": ["Order #A-2291 accepted. Total: 5,920,000 UZS. Delivery tomorrow by 10:00."], "owner": { "title": "1C: new order #A-2291", "lines": ["Oila store · agent Sardor", "5,920,000 UZS · sugar 3 bags", "Within credit limit"] } }
+        "en": { "messages": ["Order #A-2291 accepted. Total: 5,920,000 UZS. Delivery tomorrow by 10:00."], "owner": { "title": "1C: new order #A-2291", "lines": ["Oila store · agent Sardor", "5,920,000 UZS · sugar 3 bags", "Within credit limit"] } },
+        "tr": { "messages": ["Sipariş №A-2291 alındı. Toplam: 5 920 000 UZS. Teslimat — yarın 10:00’a kadar."], "owner": { "title": "1C: yeni sipariş №A-2291", "lines": ["“Oila” mağazası · plasiyer Sardor", "5 920 000 UZS · şeker 3 çuval", "Borç limiti yeterli"] } }
       },
       {
         "ru": { "messages": ["Заказ №A-2291 принят: сегодня на 5 920 000 сум, 1 мешок сахара приедет завтра отдельно."], "owner": { "title": "1C: заказ №A-2291", "lines": ["Магазин «Оила» · 2 отправки", "Сахар 1 мешок — как поступит на склад", "Агент: Сардор"] } },
-        "en": { "messages": ["Order #A-2291 accepted: 5,920,000 UZS today, and 1 bag of sugar arrives separately tomorrow."], "owner": { "title": "1C: order #A-2291", "lines": ["Oila store · 2 shipments", "Sugar 1 bag — as soon as it’s in stock", "Agent: Sardor"] } }
+        "en": { "messages": ["Order #A-2291 accepted: 5,920,000 UZS today, and 1 bag of sugar arrives separately tomorrow."], "owner": { "title": "1C: order #A-2291", "lines": ["Oila store · 2 shipments", "Sugar 1 bag — as soon as it’s in stock", "Agent: Sardor"] } },
+        "tr": { "messages": ["Sipariş №A-2291 alındı: bugün 5 920 000 UZS’lik kısım, 1 çuval şeker yarın ayrıca gelecek."], "owner": { "title": "1C: sipariş №A-2291", "lines": ["“Oila” mağazası · 2 sevkiyat", "Şeker 1 çuval — depoya gelir gelmez", "Plasiyer: Sardor"] } }
       }
     ]
   }

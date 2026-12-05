@@ -73,5 +73,30 @@
   "What time suits you?",
   "Available times:",
   "Message…"
+ ],
+ "tr": [
+  "Masa ayırt",
+  {
+   "t": "bot",
+   "align": "left",
+   "bold": false
+  },
+  "Hangi gün için masa lazım?",
+  "Kişi sayısını da yazın",
+  "Bugün, 4 kişi",
+  "Boş masası olan restoranlar",
+  "Mesafeye göre sıralı",
+  "Bahçe restoranı",
+  "Yunusobod, 1,2 km",
+  "Seç",
+  "Tuğla Salon",
+  "Chilonzor, 2,8 km",
+  "Seç",
+  "Yeşil Teras",
+  "Mirobod, 3,1 km",
+  "Seç",
+  "Hangi saat uygun?",
+  "Boş saatler:",
+  "Mesaj yazın…"
  ]
 }

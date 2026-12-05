@@ -1,34 +1,36 @@
 // Sayt tillari, til prefiksli manzillar va kontent tarjimasini qo'llash.
-// O'zbekcha — asl matn: manzil prefikssiz (/services), ruscha va inglizcha — /ru/services, /en/services.
-// Kontent (xizmat, loyiha, kurs, qayd) tarjimasi o'sha yozuvning o'zida turadi: har obyektning `i18n.ru` / `i18n.en`
-// kalitida shu obyektning matn maydonlari. Ro'yxatdagi har element (paket, misol, demo qadami) o'z tarjimasini
-// o'zi olib yuradi — admin tartibni o'zgartirsa ham tarjima o'z elementidan ajralmaydi.
+// O'zbekcha — asl matn: manzil prefikssiz (/services), ruscha, inglizcha va turkcha — /ru/services, /en/services,
+// /tr/services. Kontent (xizmat, loyiha, kurs, qayd) tarjimasi o'sha yozuvning o'zida turadi: har obyektning
+// `i18n.ru` / `i18n.en` / `i18n.tr` kalitida shu obyektning matn maydonlari. Ro'yxatdagi har element (paket, misol,
+// demo qadami) o'z tarjimasini o'zi olib yuradi — admin tartibni o'zgartirsa ham tarjima o'z elementidan ajralmaydi.
 
 import ru from "./messages/ru.ts";
 import en from "./messages/en.ts";
+import turkish from "./messages/tr.ts";
 
-export const LANGS = ["uz", "ru", "en"] as const;
+export const LANGS = ["uz", "ru", "en", "tr"] as const;
 export type Lang = (typeof LANGS)[number];
 /** Tarjima qilinadigan tillar. */
-export const TRANSLATED = ["ru", "en"] as const;
+export const TRANSLATED = ["ru", "en", "tr"] as const;
 export type TranslatedLang = (typeof TRANSLATED)[number];
 export const DEFAULT_LANG: Lang = "uz";
 
 export const isLang = (value: unknown): value is Lang => (LANGS as readonly unknown[]).includes(value);
 export const langParam = (value: string | null | undefined): Lang => (isLang(value) ? value : DEFAULT_LANG);
 
-export const HTML_LANG: Record<Lang, string> = { uz: "uz", ru: "ru", en: "en" };
-export const OG_LOCALE: Record<Lang, string> = { uz: "uz_UZ", ru: "ru_RU", en: "en_US" };
-export const LANG_SHORT: Record<Lang, string> = { uz: "UZ", ru: "RU", en: "EN" };
-export const LANG_NAME: Record<Lang, string> = { uz: "O‘zbekcha", ru: "Русский", en: "English" };
+export const HTML_LANG: Record<Lang, string> = { uz: "uz", ru: "ru", en: "en", tr: "tr" };
+export const OG_LOCALE: Record<Lang, string> = { uz: "uz_UZ", ru: "ru_RU", en: "en_US", tr: "tr_TR" };
+export const LANG_SHORT: Record<Lang, string> = { uz: "UZ", ru: "RU", en: "EN", tr: "TR" };
+export const LANG_NAME: Record<Lang, string> = { uz: "O‘zbekcha", ru: "Русский", en: "English", tr: "Türkçe" };
 /** Admin panel va xabarnomalarda murojaat tili (o'zbekcha). */
-export const LANG_LABEL_UZ: Record<Lang, string> = { uz: "o‘zbek tili", ru: "rus tili", en: "ingliz tili" };
+export const LANG_LABEL_UZ: Record<Lang, string> = { uz: "o‘zbek tili", ru: "rus tili", en: "ingliz tili", tr: "turk tili" };
 /** Mehmon oxirgi ochgan sayt tili: virtual ofis shu kalitni o'qiydi. */
 export const LANG_KEY = "alifbit-lang";
 
 /** «/ru/services/seo» → { lang: "ru", path: "/services/seo" }. Prefikssiz manzil — o'zbekcha. */
+const LANG_PREFIX = new RegExp(`^/(${TRANSLATED.join("|")})(?=/|$)`);
 export function splitLangPath(pathname: string): { lang: Lang; path: string } {
-  const match = /^\/(ru|en)(?=\/|$)/.exec(pathname);
+  const match = LANG_PREFIX.exec(pathname);
   if (!match) return { lang: DEFAULT_LANG, path: pathname || "/" };
   return { lang: match[1] as Lang, path: pathname.slice(match[0].length) || "/" };
 }
@@ -42,7 +44,7 @@ export function localePath(lang: Lang, path: string) {
 
 /** Lug'at: kalit — o'zbekcha matnning o'zi, qiymat — tarjimasi. Ko'plik shakllari «|» bilan ajratiladi. */
 export type Dictionary = Readonly<Record<string, string>>;
-const dictionaries: Record<TranslatedLang, Dictionary> = { ru, en };
+const dictionaries: Record<TranslatedLang, Dictionary> = { ru, en, tr: turkish };
 
 type Params = Readonly<Record<string, string | number>>;
 const fill = (text: string, params?: Params) =>
@@ -54,7 +56,7 @@ export function translate(lang: Lang, text: string, params?: Params) {
   return fill(found ? found.split("|")[0] : text, params);
 }
 
-/** Songa qarab shakl: rus tilida 3 shakl (1, 2–4, 5+), ingliz tilida 2 (1, ko'p), o'zbekchada bitta. */
+/** Songa qarab shakl: rus tilida 3 shakl (1, 2–4, 5+), ingliz tilida 2 (1, ko'p), o'zbek va turk tillarida bitta. */
 export function translatePlural(lang: Lang, count: number, text: string, params?: Params) {
   const found = lang === "uz" ? undefined : dictionaries[lang][text];
   const forms = (found || text).split("|");
@@ -141,13 +143,14 @@ type Overlay = Record<string, unknown> & { $h?: Record<string, string> };
 const APOSTROPHE = "[‘'ʻ’`]";
 const MONEY = new RegExp(`^(\\d[\\d\\s ]*(?:[.,]\\d+)?)\\s*so${APOSTROPHE}m(\\/oy)?$`, "u");
 
-/** «1 200 000 so‘m» → «1 200 000 сум» / «1 200 000 UZS»; «… so‘m/oy» → «/мес» / «/month». Boshqa ko'rinish — null. */
+/** «1 200 000 so‘m» → «1 200 000 сум» / «1 200 000 UZS»; «… so‘m/oy» → «/мес» / «/month» / «/ay». Boshqa ko'rinish — null. */
 export function localizeMoney(value: string, lang: Lang): string | null {
   if (lang === DEFAULT_LANG || !value) return value;
   const match = MONEY.exec(value.trim());
   if (!match) return null;
   const amount = match[1].trim();
   if (lang === "ru") return `${amount} сум${match[2] ? "/мес" : ""}`;
+  if (lang === "tr") return `${amount} UZS${match[2] ? "/ay" : ""}`;
   return `${amount} UZS${match[2] ? "/month" : ""}`;
 }
 
@@ -174,8 +177,13 @@ const EN_UNIT: Record<Unit, [string, string]> = {
   workday: ["business day", "business days"],
   hour: ["hour", "hours"],
 };
+// Turk tilida sondan keyin ot birlikda qoladi: «en az 2 hafta», «en fazla 3 iş günü».
+const TR_UNIT: Record<Unit, string> = { week: "hafta", month: "ay", day: "gün", workday: "iş günü", hour: "saat" };
 
-/** «2 haftadan» → «от 2 недель» / «from 2 weeks», «3 ish kunigacha» → «до 3 рабочих дней» / «up to 3 business days». */
+/**
+ * «2 haftadan» → «от 2 недель» / «from 2 weeks» / «en az 2 hafta»,
+ * «3 ish kunigacha» → «до 3 рабочих дней» / «up to 3 business days» / «en fazla 3 iş günü».
+ */
 export function localizeTerm(value: string, lang: Lang): string | null {
   if (lang === DEFAULT_LANG || !value) return value;
   const match = /^(\d+(?:[.,]\d+)?)\s+(.+)$/u.exec(value.trim());
@@ -190,6 +198,7 @@ export function localizeTerm(value: string, lang: Lang): string | null {
     const singular = fractional || (n % 10 === 1 && n % 100 !== 11);
     return `${from ? "от" : "до"} ${number.replace(".", ",")} ${RU_UNIT[unit[1]][singular ? 0 : 1]}`;
   }
+  if (lang === "tr") return `${from ? "en az" : "en fazla"} ${number.replace(".", ",")} ${TR_UNIT[unit[1]]}`;
   const plural = fractional || n !== 1;
   return `${from ? "from" : "up to"} ${number.replace(",", ".")} ${EN_UNIT[unit[1]][plural ? 1 : 0]}`;
 }

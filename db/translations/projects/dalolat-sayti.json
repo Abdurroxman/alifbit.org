@@ -14,5 +14,13 @@
     "purpose": "To introduce the app beyond Telegram and bring users straight into it.",
     "features": ["5 languages: Uzbek, Russian, English, Turkish, Arabic", "Telegram sign-in in the browser", "Optimized for phone and desktop"],
     "platforms": ["Website"]
+  },
+  "tr": {
+    "name": "dalolat.app",
+    "summary": "DALOLAT uygulamasının beş dilli tanıtım sitesi.",
+    "description": "DALOLAT uygulaması için ayrı bir site: uygulamanın özellikleri, soru-cevap ve tarayıcıda Telegram ile giriş. Beş dilde çalışır.",
+    "purpose": "Uygulamayı Telegram dışında da tanıtmak ve kullanıcıyı doğrudan uygulamaya yönlendirmek.",
+    "features": ["5 dil: Özbekçe, Rusça, İngilizce, Türkçe, Arapça", "Tarayıcıda Telegram ile giriş", "Telefona ve bilgisayara uyumlu"],
+    "platforms": ["Web sitesi"]
   }
 }

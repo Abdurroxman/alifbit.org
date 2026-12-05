@@ -39,55 +39,83 @@
     "ownerView": ["Weekly group report", "Which criterion the group is weakest in", "Students who stopped practicing", "Each student’s work history"],
     "fit": ["Language centers", "IELTS and CEFR prep courses", "Schools", "Private tutors", "Online courses"]
   },
+  "tr": {
+    "name": "Yazılı ve sözlü yanıtları değerlendiren AI",
+    "summary": "Öğrencinin kompozisyonunu veya sesli yanıtını analiz edip hatalarını açıklar ve tahmini bir puan verir. Öğretmen öğrencilerin çalışmalarını takip eder.",
+    "description": "AI, öğrencinin gönderdiği kompozisyonu veya sesli yanıtı uluslararası sınav ölçütlerine yakın biçimde değerlendirir: her ölçüt için puan, hata listesi ve iyileştirilmiş sürüm. Öğretmen ise grupta kimin nerede zorlandığını görür. Puan yol göstericidir — son karar öğretmenindir.",
+    "purpose": "Öğrencinin evde daha çok pratik yapması, öğretmenin ise kontrole daha az zaman harcaması.",
+    "features": [
+      "Kompozisyon ve sesli yanıt kabulü",
+      "Ölçütlere göre puan: göreve yanıt, tutarlılık, kelime bilgisi, dil bilgisi",
+      "Hata listesi ve açıklama",
+      "İyileştirilmiş sürüm örneği",
+      "Günlük konu ve alıştırma",
+      "Öğretmene grup bazında haftalık rapor",
+      "Öğrencinin gelişim grafiği"
+    ],
+    "platforms": ["Telegram botu", "AI"],
+    "problem": "Dil merkezinde bir öğretmene onlarca kompozisyon gelir. Kontrol günlerce sürer, öğrenci ise yanıtı beklerken pratiği bırakır. Sözlü anlatımı tek başına çalışma imkânı ise neredeyse yoktur.",
+    "customerView": ["Günlük görev", "Birkaç dakikada puan ve yorum", "Hatalar ve iyileştirilmiş sürüm", "Kendi gelişim grafiği"],
+    "ownerView": ["Grup bazında haftalık rapor", "Grubun geride kaldığı ölçüt", "Pratik yapmayı bırakan öğrenciler", "Her öğrencinin çalışma geçmişi"],
+    "fit": ["Dil merkezleri", "IELTS ve CEFR hazırlık kursları", "Okullar", "Özel öğretmenler", "Çevrimiçi kurslar"]
+  },
   "steps": [
-    { "ru": { "title": "Задание", "text": "Бот каждый день даёт тему, или ученик выбирает свою." }, "en": { "title": "Assignment", "text": "The bot gives a topic every day, or the student picks their own." } },
-    { "ru": { "title": "Ответ", "text": "Ученик пишет эссе или отправляет голосовой ответ." }, "en": { "title": "Answer", "text": "The student writes an essay or sends a voice answer." } },
-    { "ru": { "title": "Оценка", "text": "AI ставит баллы по критериям и поясняет каждый." }, "en": { "title": "Grading", "text": "The AI scores each criterion and explains every score." } },
-    { "ru": { "title": "Ошибки", "text": "Даются список ошибок, правильный вариант и улучшенный пример." }, "en": { "title": "Mistakes", "text": "You get a list of mistakes, the correct version and an improved sample." } },
-    { "ru": { "title": "Отчёт", "text": "Преподаватель получает еженедельный отчёт по группе: кто по какому критерию отстаёт." }, "en": { "title": "Report", "text": "The teacher gets a weekly group report: who is behind on which criterion." } }
+    { "ru": { "title": "Задание", "text": "Бот каждый день даёт тему, или ученик выбирает свою." }, "en": { "title": "Assignment", "text": "The bot gives a topic every day, or the student picks their own." }, "tr": { "title": "Görev", "text": "Bot her gün bir konu verir veya öğrenci kendi konusunu seçer." } },
+    { "ru": { "title": "Ответ", "text": "Ученик пишет эссе или отправляет голосовой ответ." }, "en": { "title": "Answer", "text": "The student writes an essay or sends a voice answer." }, "tr": { "title": "Yanıt", "text": "Öğrenci kompozisyonu yazar veya sesli yanıt gönderir." } },
+    { "ru": { "title": "Оценка", "text": "AI ставит баллы по критериям и поясняет каждый." }, "en": { "title": "Grading", "text": "The AI scores each criterion and explains every score." }, "tr": { "title": "Değerlendirme", "text": "AI ölçütlere göre puan verir ve her birini açıklar." } },
+    { "ru": { "title": "Ошибки", "text": "Даются список ошибок, правильный вариант и улучшенный пример." }, "en": { "title": "Mistakes", "text": "You get a list of mistakes, the correct version and an improved sample." }, "tr": { "title": "Hatalar", "text": "Hata listesi, doğru biçim ve iyileştirilmiş örnek verilir." } },
+    { "ru": { "title": "Отчёт", "text": "Преподаватель получает еженедельный отчёт по группе: кто по какому критерию отстаёт." }, "en": { "title": "Report", "text": "The teacher gets a weekly group report: who is behind on which criterion." }, "tr": { "title": "Rapor", "text": "Öğretmen haftalık grup raporunu alır: kim hangi ölçütte geride." } }
   ],
   "beforeAfter": [
-    { "ru": { "before": "Проверку эссе ждут днями", "after": "Предварительная оценка и комментарий — за несколько минут" }, "en": { "before": "Essay grading takes days", "after": "A preliminary score and comments in minutes" } },
-    { "ru": { "before": "Устную речь тренируют только на уроке", "after": "Можно и дома отправить голосовой ответ и получить оценку" }, "en": { "before": "Speaking is practiced only in class", "after": "Students can send a voice answer from home and get a score" } },
-    { "ru": { "before": "Преподаватель проверяет каждое эссе с нуля", "after": "Преподаватель смотрит готовый разбор и ставит итоговую оценку" }, "en": { "before": "The teacher grades every essay from scratch", "after": "The teacher reviews a ready analysis and sets the final score" } },
-    { "ru": { "before": "Слабые места группы незаметны", "after": "Они чётко видны в еженедельном отчёте" }, "en": { "before": "The group’s weak spots go unnoticed", "after": "They show up clearly in the weekly report" } }
+    { "ru": { "before": "Проверку эссе ждут днями", "after": "Предварительная оценка и комментарий — за несколько минут" }, "en": { "before": "Essay grading takes days", "after": "A preliminary score and comments in minutes" }, "tr": { "before": "Kompozisyon kontrolü günlerce beklenir", "after": "İlk puan ve yorum birkaç dakikada" } },
+    { "ru": { "before": "Устную речь тренируют только на уроке", "after": "Можно и дома отправить голосовой ответ и получить оценку" }, "en": { "before": "Speaking is practiced only in class", "after": "Students can send a voice answer from home and get a score" }, "tr": { "before": "Sözlü anlatım yalnızca derste çalışılır", "after": "Evde de sesli yanıt gönderip puan alınır" } },
+    { "ru": { "before": "Преподаватель проверяет каждое эссе с нуля", "after": "Преподаватель смотрит готовый разбор и ставит итоговую оценку" }, "en": { "before": "The teacher grades every essay from scratch", "after": "The teacher reviews a ready analysis and sets the final score" }, "tr": { "before": "Öğretmen her kompozisyonu baştan kontrol eder", "after": "Öğretmen hazır analize bakıp son puanı verir" } },
+    { "ru": { "before": "Слабые места группы незаметны", "after": "Они чётко видны в еженедельном отчёте" }, "en": { "before": "The group’s weak spots go unnoticed", "after": "They show up clearly in the weekly report" }, "tr": { "before": "Grubun zayıf yönü fark edilmez", "after": "Haftalık raporda açıkça görünür" } }
   ],
   "faq": [
-    { "ru": { "q": "Оценка равна результату официального экзамена?", "a": "Нет. Оценка ориентировочная: разбор близок к официальным критериям, а итоговую оценку ставит преподаватель." }, "en": { "q": "Is the score equal to an official exam result?", "a": "No. The score is a guide: the analysis follows official criteria closely, and the teacher sets the final score." } },
-    { "ru": { "q": "Только для английского?", "a": "В основном для английского, но критерии и язык настраиваются — можно сделать и для русского или другого языка." }, "en": { "q": "Is it only for English?", "a": "Mainly for English, but the criteria and language are configurable — it can be set up for Russian or another language too." } },
-    { "ru": { "q": "Кто видит работы учеников?", "a": "Только центр и сам ученик; третьим лицам они не передаются." }, "en": { "q": "Who can see students’ work?", "a": "Only the center and the student; it’s never shared with third parties." } }
+    { "ru": { "q": "Оценка равна результату официального экзамена?", "a": "Нет. Оценка ориентировочная: разбор близок к официальным критериям, а итоговую оценку ставит преподаватель." }, "en": { "q": "Is the score equal to an official exam result?", "a": "No. The score is a guide: the analysis follows official criteria closely, and the teacher sets the final score." }, "tr": { "q": "Puan resmî sınav sonucuna eşit mi?", "a": "Hayır. Puan yol göstericidir: resmî ölçütlere yakın bir analiz sunar, son puanı ise öğretmen verir." } },
+    { "ru": { "q": "Только для английского?", "a": "В основном для английского, но критерии и язык настраиваются — можно сделать и для русского или другого языка." }, "en": { "q": "Is it only for English?", "a": "Mainly for English, but the criteria and language are configurable — it can be set up for Russian or another language too." }, "tr": { "q": "Yalnızca İngilizce için mi?", "a": "Ağırlıklı olarak İngilizce için, ancak ölçüt ve dil ayarlanabilir — Rusça veya başka bir dil için de yapılabilir." } },
+    { "ru": { "q": "Кто видит работы учеников?", "a": "Только центр и сам ученик; третьим лицам они не передаются." }, "en": { "q": "Who can see students’ work?", "a": "Only the center and the student; it’s never shared with third parties." }, "tr": { "q": "Öğrencilerin çalışmalarını kim görür?", "a": "Yalnızca merkez ve öğrencinin kendisi; üçüncü kişilere verilmez." } }
   ],
   "demo": {
     "ru": { "bot": "Lingva-тренер" },
     "en": { "bot": "Lingva Coach" },
+    "tr": { "bot": "Lingva murabbiy" },
     "nodes": [
       {
         "ru": { "messages": ["Привет, Азиза! Тема на сегодня:\n«Some people think cities should ban cars from their centres. Do you agree?»", "Напишите эссе или отправьте голосовой ответ."], "buttons": ["Отправить эссе · 264 слова", "Голосовой ответ · 1:40"] },
-        "en": { "messages": ["Hi, Aziza! Today’s topic:\n“Some people think cities should ban cars from their centres. Do you agree?”", "Write an essay or send a voice answer."], "buttons": ["Send essay · 264 words", "Voice answer · 1:40"] }
+        "en": { "messages": ["Hi, Aziza! Today’s topic:\n“Some people think cities should ban cars from their centres. Do you agree?”", "Write an essay or send a voice answer."], "buttons": ["Send essay · 264 words", "Voice answer · 1:40"] },
+        "tr": { "messages": ["Merhaba, Aziza! Bugünün konusu:\n“Some people think cities should ban cars from their centres. Do you agree?”", "Kompozisyonu yazın veya sesli yanıt gönderin."], "buttons": ["Kompozisyon gönder · 264 kelime", "Sesli yanıt · 1:40"] }
       },
       {
         "ru": { "messages": ["Ваше эссе проверено:"], "card": { "title": "Примерная оценка: 6.0", "lines": ["Соответствие заданию — 6.0", "Связность — 6.5", "Лексика — 5.5", "Грамматика — 6.0"] }, "buttons": ["Посмотреть ошибки", "Как расширить словарный запас?"], "owner": { "title": "Азиза Р. · эссе", "lines": ["Примерно 6.0 · слабая лексика", "4-я работа за неделю"] } },
-        "en": { "messages": ["Your essay has been checked:"], "card": { "title": "Estimated score: 6.0", "lines": ["Task response — 6.0", "Coherence — 6.5", "Vocabulary — 5.5", "Grammar — 6.0"] }, "buttons": ["See the mistakes", "How do I build my vocabulary?"], "owner": { "title": "Aziza R. · essay", "lines": ["Estimated 6.0 · weak vocabulary", "4th piece of work this week"] } }
+        "en": { "messages": ["Your essay has been checked:"], "card": { "title": "Estimated score: 6.0", "lines": ["Task response — 6.0", "Coherence — 6.5", "Vocabulary — 5.5", "Grammar — 6.0"] }, "buttons": ["See the mistakes", "How do I build my vocabulary?"], "owner": { "title": "Aziza R. · essay", "lines": ["Estimated 6.0 · weak vocabulary", "4th piece of work this week"] } },
+        "tr": { "messages": ["Kompozisyonunuz değerlendirildi:"], "card": { "title": "Tahmini puan: 6.0", "lines": ["Göreve yanıt — 6.0", "Tutarlılık — 6.5", "Kelime bilgisi — 5.5", "Dil bilgisi — 6.0"] }, "buttons": ["Hataları gör", "Kelime bilgimi nasıl geliştiririm?"], "owner": { "title": "Aziza R. · kompozisyon", "lines": ["Tahmini 6.0 · kelime bilgisi zayıf", "Bu haftaki 4. çalışma"] } }
       },
       {
         "ru": { "messages": ["Ваш голосовой ответ разобран:"], "card": { "title": "Примерная оценка: 6.5", "lines": ["Беглость — 6.5", "Лексика — 6.0", "Грамматика — 6.5", "Произношение — 7.0"] }, "buttons": ["Как расширить словарный запас?"], "owner": { "title": "Азиза Р. · speaking", "lines": ["Примерно 6.5 · слабая лексика", "4-я работа за неделю"] } },
-        "en": { "messages": ["Your voice answer has been analyzed:"], "card": { "title": "Estimated score: 6.5", "lines": ["Fluency — 6.5", "Vocabulary — 6.0", "Grammar — 6.5", "Pronunciation — 7.0"] }, "buttons": ["How do I build my vocabulary?"], "owner": { "title": "Aziza R. · speaking", "lines": ["Estimated 6.5 · weak vocabulary", "4th piece of work this week"] } }
+        "en": { "messages": ["Your voice answer has been analyzed:"], "card": { "title": "Estimated score: 6.5", "lines": ["Fluency — 6.5", "Vocabulary — 6.0", "Grammar — 6.5", "Pronunciation — 7.0"] }, "buttons": ["How do I build my vocabulary?"], "owner": { "title": "Aziza R. · speaking", "lines": ["Estimated 6.5 · weak vocabulary", "4th piece of work this week"] } },
+        "tr": { "messages": ["Sesli yanıtınız analiz edildi:"], "card": { "title": "Tahmini puan: 6.5", "lines": ["Akıcılık — 6.5", "Kelime bilgisi — 6.0", "Dil bilgisi — 6.5", "Telaffuz — 7.0"] }, "buttons": ["Kelime bilgimi nasıl geliştiririm?"], "owner": { "title": "Aziza R. · speaking", "lines": ["Tahmini 6.5 · kelime bilgisi zayıf", "Bu haftaki 4. çalışma"] } }
       },
       {
         "ru": { "messages": ["Основные ошибки:"], "card": { "title": "3 ошибки", "lines": ["«more better» → «much better»", "«people is» → «people are»", "«In conclusion, I think that I agree» — повтор; достаточно «Overall, I agree»"] }, "buttons": ["Улучшенный вариант"] },
-        "en": { "messages": ["Main mistakes:"], "card": { "title": "3 mistakes", "lines": ["“more better” → “much better”", "“people is” → “people are”", "“In conclusion, I think that I agree” is repetitive; “Overall, I agree” is enough"] }, "buttons": ["Improved version"] }
+        "en": { "messages": ["Main mistakes:"], "card": { "title": "3 mistakes", "lines": ["“more better” → “much better”", "“people is” → “people are”", "“In conclusion, I think that I agree” is repetitive; “Overall, I agree” is enough"] }, "buttons": ["Improved version"] },
+        "tr": { "messages": ["Başlıca hatalar:"], "card": { "title": "3 hata", "lines": ["“more better” → “much better”", "“people is” → “people are”", "“In conclusion, I think that I agree” — tekrar; “Overall, I agree” yeterli"] }, "buttons": ["İyileştirilmiş sürüm"] }
       },
       {
         "ru": { "messages": ["Слова «good», «bad» и «big» повторяются 9 раз. Вместо них: «beneficial», «harmful», «considerable». Попробуйте составить с ними два предложения."], "buttons": ["Улучшенный вариант"] },
-        "en": { "messages": ["The words “good”, “bad” and “big” appear 9 times. Try instead: “beneficial”, “harmful”, “considerable”. Write two sentences using them."], "buttons": ["Improved version"] }
+        "en": { "messages": ["The words “good”, “bad” and “big” appear 9 times. Try instead: “beneficial”, “harmful”, “considerable”. Write two sentences using them."], "buttons": ["Improved version"] },
+        "tr": { "messages": ["“good”, “bad” ve “big” kelimeleri 9 kez tekrarlanmış. Yerine: “beneficial”, “harmful”, “considerable”. Bu kelimelerle iki cümle kurmayı deneyin."], "buttons": ["İyileştirilmiş sürüm"] }
       },
       {
         "ru": { "messages": ["Улучшенный вариант вступления:\n«Banning private cars from city centres is a controversial idea, yet I believe its benefits for public health and traffic considerably outweigh the drawbacks.»"], "buttons": ["Завершить упражнение"] },
-        "en": { "messages": ["An improved introduction:\n“Banning private cars from city centres is a controversial idea, yet I believe its benefits for public health and traffic considerably outweigh the drawbacks.”"], "buttons": ["Finish the exercise"] }
+        "en": { "messages": ["An improved introduction:\n“Banning private cars from city centres is a controversial idea, yet I believe its benefits for public health and traffic considerably outweigh the drawbacks.”"], "buttons": ["Finish the exercise"] },
+        "tr": { "messages": ["Giriş bölümünün iyileştirilmiş sürümü:\n“Banning private cars from city centres is a controversial idea, yet I believe its benefits for public health and traffic considerably outweigh the drawbacks.”"], "buttons": ["Alıştırmayı bitir"] }
       },
       {
         "ru": { "messages": ["Молодец! На этой неделе вы сдали 4 работы. Завтра пришлю новую тему."], "owner": { "title": "Отчёт за неделю: группа B2", "lines": ["Активны 9 из 12 учеников", "Слабый критерий группы: лексика", "2 ученика не занимаются уже 5 дней"] } },
-        "en": { "messages": ["Well done! You’ve submitted 4 pieces of work this week. I’ll send a new topic tomorrow."], "owner": { "title": "Weekly report: B2 group", "lines": ["9 of 12 students active", "Group’s weakest criterion: vocabulary", "2 students haven’t practiced for 5 days"] } }
+        "en": { "messages": ["Well done! You’ve submitted 4 pieces of work this week. I’ll send a new topic tomorrow."], "owner": { "title": "Weekly report: B2 group", "lines": ["9 of 12 students active", "Group’s weakest criterion: vocabulary", "2 students haven’t practiced for 5 days"] } },
+        "tr": { "messages": ["Aferin! Bu hafta 4 çalışma teslim ettiniz. Yarın yeni bir konu göndereceğim."], "owner": { "title": "Haftalık rapor: B2 grubu", "lines": ["12 öğrenciden 9’u aktif", "Grubun zayıf ölçütü: kelime bilgisi", "2 öğrenci 5 gündür pratik yapmadı"] } }
       }
     ]
   }

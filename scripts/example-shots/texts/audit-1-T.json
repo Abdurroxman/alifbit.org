@@ -100,5 +100,39 @@
   "Not visible on screen",
   "Request form is too long",
   "12 fields"
+ ],
+ "tr": [
+  "UX denetimi",
+  "Boru fabrikası sitesi",
+  "Rapor hazır",
+  {
+   "t": "Aç",
+   "color": "#ffffff",
+   "align": "center"
+  },
+  "4 sorun bulundu",
+  "FABRİKA",
+  "Ana sayfa",
+  "Ürünler",
+  "Fiyat",
+  "Mobil",
+  "Talep",
+  "Çelik borular",
+  "Çap 57–530 mm,",
+  "GOST’a göre",
+  "Borular",
+  "Üretim",
+  "Depo",
+  "Katalog",
+  "Atölyede",
+  "Bitmiş ürün",
+  "Fiyat bulunamıyor",
+  "Yalnızca talep üzerine",
+  "Görsel yavaş yükleniyor",
+  "Telefonda 6 saniye",
+  "Telefon numarası altta",
+  "Ekranda görünmüyor",
+  "Talep formu uzun",
+  "12 alan"
  ]
 }

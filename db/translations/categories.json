@@ -18,5 +18,15 @@
     "AI": "AI",
     "Boshqa": "Other",
     "Saytlar": "Websites"
+  },
+  "tr": {
+    "Dasturlar": "Yazılımlar",
+    "Telegram": "Telegram",
+    "Ta’lim": "Eğitim",
+    "Kitoblar": "Kitaplar",
+    "Media": "Medya",
+    "AI": "AI",
+    "Boshqa": "Diğer",
+    "Saytlar": "Web siteleri"
   }
 }

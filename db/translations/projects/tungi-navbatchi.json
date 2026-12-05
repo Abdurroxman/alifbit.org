@@ -39,48 +39,74 @@
     "ownerView": ["Every new lead with name, needs, budget and timeline", "Questions the assistant couldn’t answer, listed separately", "History of all conversations", "A list of the most frequent questions"],
     "fit": ["Training centers", "Clinics", "Real estate agencies", "Renovation and construction", "Online stores", "Travel agencies"]
   },
+  "tr": {
+    "name": "Müşteriler için AI asistanı",
+    "summary": "Hizmetleriniz ve fiyatlarınız hakkındaki soruları yanıtlar. Talebi kaydeder, gerekirse çalışana iletir.",
+    "description": "Asistan; fiyatlarınıza, hizmetlerinize ve kurallarınıza dayanarak yanıt verir. Telegram’da veya sitenizdeki sohbet penceresinde çalışır. Müşteri neye ihtiyacı olduğunu, bütçesini ve süresini söylediğinde asistan başvuruyu düzenli bir kart hâlinde temsilciye aktarır. Yanıt vermek için bilgi yeterli değilse soru çalışana yönlendirilir.",
+    "purpose": "Müşterinin yanıt beklerken başka yere gitmemesi, temsilcinin de gün boyu aynı soruları yanıtlamak zorunda kalmaması.",
+    "features": [
+      "Fiyat, hizmet, adres ve çalışma saatleri hakkında yanıt — kendi bilgi bankanızdan",
+      "Özbekçe (Latin ve Kiril) ve Rusça",
+      "Müşterinin neye ihtiyacı olduğunu belirleme: ihtiyaç, bütçe, süre",
+      "Müşterinin adını, talebini ve iletişim bilgilerini çalışana iletme",
+      "Zor veya belirsiz soruyu çalışana aktarma",
+      "Yanıtları yönetim panelinden düzenleme",
+      "Sohbet geçmişi ve en sık sorulan sorular"
+    ],
+    "platforms": ["Telegram botu", "Sitedeki sohbet penceresi"],
+    "problem": "Müşteri gece saat 11’de fiyat sormak için yazar. Sabah temsilci yanıt verene kadar çoktan başka yerden sipariş vermiş olur. Gündüz ise temsilcinin zamanının büyük bölümü “fiyatı ne kadar?”, “adres nerede?” gibi aynı sorulara gider.",
+    "customerView": ["Sorusuna anında, net yanıt", "Fiyatlar ve hizmetler hakkında anlaşılır açıklama", "Gerekirse — gerçek bir çalışanla iletişim", "Başvurunun alındığına dair onay"],
+    "ownerView": ["Her yeni başvuru — ad, ihtiyaç, bütçe ve süreyle birlikte", "Asistanın yanıtlayamadığı sorular ayrı", "Tüm sohbetlerin geçmişi", "En sık sorulan soruların listesi"],
+    "fit": ["Eğitim merkezleri", "Klinikler", "Emlak ofisleri", "Tadilat ve inşaat", "Çevrimiçi mağazalar", "Tur şirketleri"]
+  },
   "steps": [
-    { "ru": { "title": "Собираем знания", "text": "Сводим ваши цены, услуги, вопросы-ответы и правила в одну базу." }, "en": { "title": "We gather knowledge", "text": "We put your prices, services, FAQs and policies into one knowledge base." } },
-    { "ru": { "title": "Настраиваем тон", "text": "Определяем, как ассистент обращается к клиенту, чего он не обещает и когда зовёт сотрудника." }, "en": { "title": "We set the tone", "text": "We decide how the assistant addresses customers, what it never promises and when it calls a staff member." } },
-    { "ru": { "title": "Клиент пишет", "text": "Задаёт вопрос в Telegram или на сайте, ассистент отвечает мгновенно." }, "en": { "title": "The customer writes", "text": "They ask a question on Telegram or the website, and the assistant replies instantly." } },
-    { "ru": { "title": "Уточняет", "text": "Спрашивает нужную услугу, бюджет и сроки и заполняет заявку." }, "en": { "title": "It qualifies", "text": "It asks about the service, budget and timeline and fills in the lead." } },
-    { "ru": { "title": "Передаёт", "text": "Готовая заявка или вопрос без ответа приходит менеджеру в Telegram." }, "en": { "title": "It hands off", "text": "The finished lead or an unanswered question reaches the manager on Telegram." } },
-    { "ru": { "title": "Донастраиваем", "text": "В первый месяц просматриваем диалоги и уточняем ответы." }, "en": { "title": "We fine-tune", "text": "During the first month we review conversations and refine the answers." } }
+    { "ru": { "title": "Собираем знания", "text": "Сводим ваши цены, услуги, вопросы-ответы и правила в одну базу." }, "en": { "title": "We gather knowledge", "text": "We put your prices, services, FAQs and policies into one knowledge base." }, "tr": { "title": "Bilgiyi toplarız", "text": "Fiyatlarınızı, hizmetlerinizi, soru-cevaplarınızı ve kurallarınızı tek bir bilgi bankasında toplarız." } },
+    { "ru": { "title": "Настраиваем тон", "text": "Определяем, как ассистент обращается к клиенту, чего он не обещает и когда зовёт сотрудника." }, "en": { "title": "We set the tone", "text": "We decide how the assistant addresses customers, what it never promises and when it calls a staff member." }, "tr": { "title": "Üslubu ayarlarız", "text": "Asistanın nasıl hitap edeceğini, neyi vaat etmeyeceğini ve ne zaman çalışanı çağıracağını belirleriz." } },
+    { "ru": { "title": "Клиент пишет", "text": "Задаёт вопрос в Telegram или на сайте, ассистент отвечает мгновенно." }, "en": { "title": "The customer writes", "text": "They ask a question on Telegram or the website, and the assistant replies instantly." }, "tr": { "title": "Müşteri yazar", "text": "Telegram’da veya sitede soru sorar, asistan anında yanıt verir." } },
+    { "ru": { "title": "Уточняет", "text": "Спрашивает нужную услугу, бюджет и сроки и заполняет заявку." }, "en": { "title": "It qualifies", "text": "It asks about the service, budget and timeline and fills in the lead." }, "tr": { "title": "Ayıklar", "text": "Gerekli hizmeti, bütçeyi ve süreyi sorarak başvuruyu doldurur." } },
+    { "ru": { "title": "Передаёт", "text": "Готовая заявка или вопрос без ответа приходит менеджеру в Telegram." }, "en": { "title": "It hands off", "text": "The finished lead or an unanswered question reaches the manager on Telegram." }, "tr": { "title": "Aktarır", "text": "Hazır başvuru veya yanıtsız kalan soru temsilciye Telegram üzerinden gelir." } },
+    { "ru": { "title": "Донастраиваем", "text": "В первый месяц просматриваем диалоги и уточняем ответы." }, "en": { "title": "We fine-tune", "text": "During the first month we review conversations and refine the answers." }, "tr": { "title": "Ayarlamayı sürdürürüz", "text": "İlk ay sohbetleri inceleyerek yanıtları netleştiririz." } }
   ],
   "beforeAfter": [
-    { "ru": { "before": "Клиент, написавший ночью, ждёт ответа до утра", "after": "Ответ за несколько секунд, даже ночью" }, "en": { "before": "A customer who writes at night waits until morning", "after": "An answer in seconds, even at night" } },
-    { "ru": { "before": "Менеджер снова и снова отвечает на одни и те же вопросы", "after": "Менеджеру приходят только готовые заявки и сложные вопросы" }, "en": { "before": "The manager answers the same questions over and over", "after": "The manager gets only finished leads and complex questions" } },
-    { "ru": { "before": "Заявки теряются между чатами", "after": "Каждая заявка — в одной аккуратной карточке" }, "en": { "before": "Leads get lost between chats", "after": "Every lead lives in one neat card" } },
-    { "ru": { "before": "Бюджет и сроки выясняются потом", "after": "Они уже указаны в самой заявке" }, "en": { "before": "Budget and timeline are figured out later", "after": "They’re already in the lead itself" } }
+    { "ru": { "before": "Клиент, написавший ночью, ждёт ответа до утра", "after": "Ответ за несколько секунд, даже ночью" }, "en": { "before": "A customer who writes at night waits until morning", "after": "An answer in seconds, even at night" }, "tr": { "before": "Gece yazan müşteri sabaha kadar yanıt bekler", "after": "Yanıt birkaç saniyede, gece bile" } },
+    { "ru": { "before": "Менеджер снова и снова отвечает на одни и те же вопросы", "after": "Менеджеру приходят только готовые заявки и сложные вопросы" }, "en": { "before": "The manager answers the same questions over and over", "after": "The manager gets only finished leads and complex questions" }, "tr": { "before": "Temsilci aynı sorulara tekrar tekrar yanıt verir", "after": "Temsilciye yalnızca hazır başvurular ve zor sorular gelir" } },
+    { "ru": { "before": "Заявки теряются между чатами", "after": "Каждая заявка — в одной аккуратной карточке" }, "en": { "before": "Leads get lost between chats", "after": "Every lead lives in one neat card" }, "tr": { "before": "Başvurular sohbetler arasında kaybolur", "after": "Her başvuru tek bir düzenli kartta" } },
+    { "ru": { "before": "Бюджет и сроки выясняются потом", "after": "Они уже указаны в самой заявке" }, "en": { "before": "Budget and timeline are figured out later", "after": "They’re already in the lead itself" }, "tr": { "before": "Bütçe ve süre sonradan netleşir", "after": "Bunlar başvurunun içinde yazılı olur" } }
   ],
   "faq": [
-    { "ru": { "q": "Не ответит ли ассистент неправильно?", "a": "Он отвечает только на основе данных, которые дали вы. Если информации для ответа не хватает, он сообщает клиенту, что с ним свяжется сотрудник, и передаёт вопрос вам." }, "en": { "q": "Won’t the assistant give wrong answers?", "a": "It answers only from the information you provide. If there isn’t enough to answer, it tells the customer a staff member will get in touch and forwards the question to you." } },
-    { "ru": { "q": "Нужно ли отдельно платить за AI-сервис?", "a": "Да, расход AI-сервиса (токены) оплачивается отдельно. Мы заранее рассчитаем ежемесячные затраты исходя из количества диалогов." }, "en": { "q": "Is there a separate fee for the AI service?", "a": "Yes, AI service usage (tokens) is billed separately. We estimate the monthly cost upfront based on the number of conversations." } },
-    { "ru": { "q": "Что если мои цены изменятся?", "a": "Вы сами обновляете их в админ-панели — ассистент сразу начинает отвечать с новыми данными." }, "en": { "q": "What if my prices change?", "a": "You update them yourself in the admin panel, and the assistant starts using the new information right away." } }
+    { "ru": { "q": "Не ответит ли ассистент неправильно?", "a": "Он отвечает только на основе данных, которые дали вы. Если информации для ответа не хватает, он сообщает клиенту, что с ним свяжется сотрудник, и передаёт вопрос вам." }, "en": { "q": "Won’t the assistant give wrong answers?", "a": "It answers only from the information you provide. If there isn’t enough to answer, it tells the customer a staff member will get in touch and forwards the question to you." }, "tr": { "q": "Asistan yanlış yanıt vermez mi?", "a": "Yalnızca sizin verdiğiniz bilgilere dayanarak yanıt verir. Yanıt vermek için bilgi yeterli değilse müşteriye bir çalışanın iletişime geçeceğini söyler ve soruyu size yönlendirir." } },
+    { "ru": { "q": "Нужно ли отдельно платить за AI-сервис?", "a": "Да, расход AI-сервиса (токены) оплачивается отдельно. Мы заранее рассчитаем ежемесячные затраты исходя из количества диалогов." }, "en": { "q": "Is there a separate fee for the AI service?", "a": "Yes, AI service usage (tokens) is billed separately. We estimate the monthly cost upfront based on the number of conversations." }, "tr": { "q": "AI hizmeti için ayrı ücret var mı?", "a": "Evet, AI hizmeti (token) tüketimi ayrıca ödenir. Sohbet sayısına göre aylık tüketimi önceden hesaplarız." } },
+    { "ru": { "q": "Что если мои цены изменятся?", "a": "Вы сами обновляете их в админ-панели — ассистент сразу начинает отвечать с новыми данными." }, "en": { "q": "What if my prices change?", "a": "You update them yourself in the admin panel, and the assistant starts using the new information right away." }, "tr": { "q": "Fiyatlarım değişirse ne olur?", "a": "Yönetim panelinden kendiniz güncellersiniz — asistan hemen yeni bilgilerle yanıt verir." } }
   ],
   "demo": {
     "ru": { "bot": "Центр «Билим»" },
     "en": { "bot": "Bilim Center" },
+    "tr": { "bot": "Bilim merkezi" },
     "nodes": [
       {
         "ru": { "messages": ["Здравствуйте! Я ассистент учебного центра «Билим». Какое направление вас интересует?"], "buttons": ["Английский язык", "IT-курсы", "Другой вопрос"] },
-        "en": { "messages": ["Hello! I’m the assistant of the Bilim training center. Which course are you interested in?"], "buttons": ["English", "IT courses", "Another question"] }
+        "en": { "messages": ["Hello! I’m the assistant of the Bilim training center. Which course are you interested in?"], "buttons": ["English", "IT courses", "Another question"] },
+        "tr": { "messages": ["Merhaba! Ben Bilim eğitim merkezinin asistanıyım. Hangi alan ilginizi çekiyor?"], "buttons": ["İngilizce", "IT kursları", "Başka bir soru"] }
       },
       {
         "ru": { "messages": ["Группы английского: от начального уровня до IELTS. Занятия 3 раза в неделю по 90 минут.", "Оплата — 450 000 сум в месяц. Первое занятие бесплатно."], "buttons": ["Записаться на бесплатное занятие", "Где вы находитесь?"] },
-        "en": { "messages": ["English groups: from beginner to IELTS. Classes 3 times a week, 90 minutes each.", "Monthly fee: 450,000 UZS. The first lesson is free."], "buttons": ["Book a free lesson", "Where are you located?"] }
+        "en": { "messages": ["English groups: from beginner to IELTS. Classes 3 times a week, 90 minutes each.", "Monthly fee: 450,000 UZS. The first lesson is free."], "buttons": ["Book a free lesson", "Where are you located?"] },
+        "tr": { "messages": ["İngilizce grupları: başlangıç seviyesinden IELTS’e kadar. Dersler haftada 3 kez, 90’ar dakika.", "Aylık ücret — 450 000 UZS. İlk ders ücretsiz."], "buttons": ["Ücretsiz derse kaydol", "Neredesiniz?"] }
       },
       {
         "ru": { "messages": ["Чиланзар, 9-й квартал, рядом с метро. Часы работы: 9:00–20:00, воскресенье — выходной."], "buttons": ["Записаться на бесплатное занятие"] },
-        "en": { "messages": ["Chilanzar, block 9, next to the metro. Open 9:00–20:00, closed on Sundays."], "buttons": ["Book a free lesson"] }
+        "en": { "messages": ["Chilanzar, block 9, next to the metro. Open 9:00–20:00, closed on Sundays."], "buttons": ["Book a free lesson"] },
+        "tr": { "messages": ["Chilonzor, 9. mahalle, metro yakınında. Çalışma saatleri: 9:00–20:00, pazar — tatil."], "buttons": ["Ücretsiz derse kaydol"] }
       },
       {
         "ru": { "messages": ["IT-направление: Python, веб-разработка и компьютерная грамотность. Длительность — 4–6 месяцев.", "Цена — 550 000–700 000 сум в месяц, в зависимости от направления."], "buttons": ["Записаться на бесплатное занятие"] },
-        "en": { "messages": ["IT track: Python, web development and computer literacy. Duration: 4–6 months.", "Price: 550,000–700,000 UZS a month, depending on the course."], "buttons": ["Book a free lesson"] }
+        "en": { "messages": ["IT track: Python, web development and computer literacy. Duration: 4–6 months.", "Price: 550,000–700,000 UZS a month, depending on the course."], "buttons": ["Book a free lesson"] },
+        "tr": { "messages": ["IT alanında: Python, web geliştirme ve bilgisayar okuryazarlığı. Süre 4–6 ay.", "Fiyat alana göre ayda 550 000–700 000 UZS."], "buttons": ["Ücretsiz derse kaydol"] }
       },
       {
         "ru": { "messages": ["Напишите ваш вопрос — если знаю ответ, отвечу сразу, если нет — передам менеджеру."], "buttons": ["«Можно платить частями?»"] },
-        "en": { "messages": ["Type your question — if I know the answer, I’ll reply right away; if not, I’ll pass it to our manager."], "buttons": ["“Can I pay in installments?”"] }
+        "en": { "messages": ["Type your question — if I know the answer, I’ll reply right away; if not, I’ll pass it to our manager."], "buttons": ["“Can I pay in installments?”"] },
+        "tr": { "messages": ["Sorunuzu yazın — biliyorsam hemen yanıtlarım, bilmiyorsam temsilcimize aktarırım."], "buttons": ["“Taksitle ödenebilir mi?”"] }
       },
       {
         "ru": {
@@ -92,19 +118,27 @@
           "messages": ["Our manager will give you an exact answer to this. I’ve passed your question on — they’ll reply within 15 minutes."],
           "buttons": ["Book a free lesson"],
           "owner": { "title": "Unanswered question → manager", "lines": ["“Can I pay in installments?”", "Customer: Telegram, 23:14", "No answer in the knowledge base — staff needed"] }
+        },
+        "tr": {
+          "messages": ["Bu soruya temsilcimiz net yanıt verecek. Sorunuzu ona ilettim — 15 dakika içinde yazacak."],
+          "buttons": ["Ücretsiz derse kaydol"],
+          "owner": { "title": "Yanıtsız soru → temsilciye", "lines": ["“Taksitle ödenebilir mi?”", "Müşteri: Telegram, 23:14", "Bilgi bankasında yanıt yok — çalışan gerekli"] }
         }
       },
       {
         "ru": { "messages": ["Какое время вам удобно?"], "buttons": ["Утром, 9:00–12:00", "Вечером, 17:00–20:00"] },
-        "en": { "messages": ["What time suits you?"], "buttons": ["Morning, 9:00–12:00", "Evening, 17:00–20:00"] }
+        "en": { "messages": ["What time suits you?"], "buttons": ["Morning, 9:00–12:00", "Evening, 17:00–20:00"] },
+        "tr": { "messages": ["Hangi saat uygun?"], "buttons": ["Sabah, 9:00–12:00", "Akşam, 17:00–20:00"] }
       },
       {
         "ru": { "messages": ["Отправьте номер телефона — менеджер позвонит, чтобы подтвердить время."], "buttons": ["Отправить номер"] },
-        "en": { "messages": ["Send your phone number — the manager will call to confirm the time."], "buttons": ["Send my number"] }
+        "en": { "messages": ["Send your phone number — the manager will call to confirm the time."], "buttons": ["Send my number"] },
+        "tr": { "messages": ["Telefon numaranızı gönderin — temsilci saati onaylamak için arayacak."], "buttons": ["Numarayı gönder"] }
       },
       {
         "ru": { "messages": ["Отправьте номер телефона — менеджер позвонит, чтобы подтвердить время."], "buttons": ["Отправить номер"] },
-        "en": { "messages": ["Send your phone number — the manager will call to confirm the time."], "buttons": ["Send my number"] }
+        "en": { "messages": ["Send your phone number — the manager will call to confirm the time."], "buttons": ["Send my number"] },
+        "tr": { "messages": ["Telefon numaranızı gönderin — temsilci saati onaylamak için arayacak."], "buttons": ["Numarayı gönder"] }
       },
       {
         "ru": {
@@ -116,6 +150,11 @@
           "messages": ["Thank you, Dilshod! You’re booked for a free lesson. The manager will call today to confirm the exact day."],
           "card": { "title": "Request #248", "lines": ["Free trial lesson", "Preferred time: morning", "Phone: +998 90 *** ** 12"] },
           "owner": { "title": "New request #248", "lines": ["Dilshod · +998 90 *** ** 12", "Free trial lesson · morning", "Source: Telegram, 23:16"] }
+        },
+        "tr": {
+          "messages": ["Teşekkürler, Dilshod! Ücretsiz derse kaydoldunuz. Temsilci bugün arayıp kesin günü onaylayacak."],
+          "card": { "title": "Başvuru №248", "lines": ["Ücretsiz deneme dersi", "Uygun saat: sabah", "Telefon: +998 90 *** ** 12"] },
+          "owner": { "title": "Yeni başvuru №248", "lines": ["Dilshod · +998 90 *** ** 12", "Ücretsiz deneme dersi · sabah", "Kaynak: Telegram, 23:16"] }
         }
       },
       {
@@ -128,6 +167,11 @@
           "messages": ["Thank you, Dilshod! You’re booked for a free lesson. The manager will call today to confirm the exact day."],
           "card": { "title": "Request #248", "lines": ["Free trial lesson", "Preferred time: evening", "Phone: +998 90 *** ** 12"] },
           "owner": { "title": "New request #248", "lines": ["Dilshod · +998 90 *** ** 12", "Free trial lesson · evening", "Source: Telegram, 23:16"] }
+        },
+        "tr": {
+          "messages": ["Teşekkürler, Dilshod! Ücretsiz derse kaydoldunuz. Temsilci bugün arayıp kesin günü onaylayacak."],
+          "card": { "title": "Başvuru №248", "lines": ["Ücretsiz deneme dersi", "Uygun saat: akşam", "Telefon: +998 90 *** ** 12"] },
+          "owner": { "title": "Yeni başvuru №248", "lines": ["Dilshod · +998 90 *** ** 12", "Ücretsiz deneme dersi · akşam", "Kaynak: Telegram, 23:16"] }
         }
       }
     ]

@@ -67,5 +67,28 @@
   "Report",
   "Inventory",
   "Settings"
+ ],
+ "tr": [
+  null,
+  null,
+  null,
+  "Bugünkü satış",
+  "Dünden %12 fazla",
+  "Mağazalar",
+  "Bugünkü gelir",
+  "Chilonzor",
+  "142 fiş",
+  "Yunusobod",
+  "128 fiş",
+  "Sergeli",
+  "97 fiş",
+  "Azalan ürün",
+  "Sipariş verme zamanı",
+  "Cevizli granola",
+  "Depoda kalan:",
+  "Sipariş",
+  "Rapor",
+  "Depo",
+  "Ayarlar"
  ]
 }

@@ -3,7 +3,8 @@
 // suzish hali boshlanmagan). Faqat canvas shaffof fonda suratga olinadi.
 //
 // Ishlatish: avval `npm run build` va `npm run preview` (8787), keyin
-//   node scripts/stage-posters.mjs [http://127.0.0.1:8787]
+//   node scripts/stage-posters.mjs [http://127.0.0.1:8787] [tr,ru]
+// Ikkinchi argument — faqat shu tillar (vergul bilan); berilmasa — hamma tillar.
 // Brauzer: BROWSER o'zgaruvchisi yoki Windows'dagi Edge.
 import { spawn } from "node:child_process";
 import { mkdtempSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
@@ -15,7 +16,8 @@ const BASE = (process.argv[2] || "http://127.0.0.1:8787").replace(/\/$/, "");
 const BROWSER = process.env.BROWSER || "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
 const PORT = 9473;
 const OUT = "public/images/stage";
-const LANGS = { uz: "/", ru: "/ru", en: "/en" };
+const LANGS = { uz: "/", ru: "/ru", en: "/en", tr: "/tr" };
+const ONLY = process.argv[3]?.split(",");
 const THEMES = ["light", "dark"];
 // Telefon: 412 px eni, blok bo'yi 78vw — barcha telefonlarda nisbat bir xil.
 const VIEW = { width: 412, height: 915, deviceScaleFactor: 2 };
@@ -90,6 +92,7 @@ try {
   mkdirSync(OUT, { recursive: true });
 
   for (const [lang, path] of Object.entries(LANGS)) {
+    if (ONLY && !ONLY.includes(lang)) continue;
     for (const theme of THEMES) {
       const init = await send("Page.addScriptToEvaluateOnNewDocument", {
         source: `try { localStorage.setItem("alifbit-theme", ${JSON.stringify(theme)}); } catch {}

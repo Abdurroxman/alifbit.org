@@ -106,5 +106,41 @@
   "0.5 L",
   "Vanilla",
   "View order"
+ ],
+ "tr": [
+  {
+   "t": "Fast Food",
+   "color": "#ffffff",
+   "align": "left"
+  },
+  {
+   "t": "mini uygulama",
+   "align": "left"
+  },
+  "Fast Food Mini App",
+  "Yemeği seçin, Telegram’da ödeyin",
+  "Pizza",
+  "Tatlı",
+  "Burger",
+  null,
+  "Burger",
+  "Patates kızartması",
+  "Sosisli",
+  "Dana eti",
+  "Büyük",
+  "Hardallı",
+  "Tako",
+  "Pizza",
+  "Donut",
+  "Acılı",
+  "Pepperoni",
+  "Çilekli",
+  "Çikolatalı pasta",
+  "Kola",
+  "Dondurma",
+  "1 dilim",
+  "0,5 L",
+  "Vanilyalı",
+  "Siparişi gör"
  ]
 }

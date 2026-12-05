@@ -95,8 +95,12 @@ type Overlay = Record<string, unknown> & { $h?: Record<string, string> };
 const overlayAt = (item: Item, s: TextSlot, lang: TranslatedLang) =>
   (objectAt(item, s.at)?.i18n as Record<string, Overlay> | undefined)?.[lang];
 
+/** Har tarjima tili uchun bittadan qiymat. */
+const perLang = <T,>(make: (lang: TranslatedLang) => T) =>
+  Object.fromEntries(TRANSLATED.map((l) => [l, make(l)])) as Record<TranslatedLang, T>;
+
 function initialDraft(item: Item, slots: TextSlot[]): Draft {
-  const draft: Draft = { ru: {}, en: {} };
+  const draft: Draft = perLang(() => ({}));
   for (const lang of TRANSLATED)
     for (const s of slots) {
       const v = overlayAt(item, s, lang)?.[s.field];
@@ -117,15 +121,15 @@ function slotState(item: Item, s: TextSlot, lang: TranslatedLang, value: Value |
   return "ok";
 }
 
-/** Loyiha toifalari nomlarining ruscha va inglizcha ko'rinishi (bazada qiymat o'zbekcha qoladi). */
+/** Loyiha toifalari nomlarining boshqa tillardagi ko'rinishi (bazada qiymat o'zbekcha qoladi). */
 export function CategoryTranslations({ categories }: { categories: string[] }) {
-  const [labels, setLabels] = useState<Record<TranslatedLang, Record<string, string>>>({ ru: {}, en: {} });
+  const [labels, setLabels] = useState<Record<TranslatedLang, Record<string, string>>>(() => perLang(() => ({})));
   const [busy, setBusy] = useState(false);
   const [note, setNote] = useState("");
   const [error, setError] = useState("");
   useEffect(() => {
     api<Partial<Record<TranslatedLang, Record<string, string>>>>("/api/admin/categories/i18n")
-      .then((r) => setLabels({ ru: r.ru || {}, en: r.en || {} }))
+      .then((r) => setLabels(perLang((l) => r[l] || {})))
       .catch((e) => setError((e as Error).message));
   }, []);
   async function save() {
@@ -138,7 +142,7 @@ export function CategoryTranslations({ categories }: { categories: string[] }) {
       await api("/api/admin/categories/i18n", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ ru: pick("ru"), en: pick("en") }),
+        body: JSON.stringify(perLang(pick)),
       });
       setNote("Tarjimalar saqlandi.");
     } catch (e) {

@@ -32,5 +32,22 @@
     "platforms": ["Telegram Mini App", "dalolat.app"],
     "seoTitle": "DALOLAT — The right spouse, a strong family",
     "seoDescription": "DALOLAT is a Telegram app: compatibility scores, verified profiles, private photos and the Nur AI assistant help you find the right spouse."
+  },
+  "tr": {
+    "name": "DALOLAT",
+    "summary": "Uygun eşi bulmaya yardımcı olan Telegram uygulaması.",
+    "description": "DALOLAT — Telegram içinde çalışan bir uygulama (Mini App). Dinî değerlere uygun şekilde uygun eşi bulmaya yardımcı olur: akış taleplerinize göre sıralanır, her profilde uyum yüzdesi görünür, adaya istek gönderirsiniz ve kabul ederse uygulama içinde sohbet edersiniz.",
+    "purpose": "Aile kurmak isteyen insanların uygun eşi saygı, güven ve gizlilik içinde bulmasına yardımcı olmak.",
+    "features": [
+      "Uyum yüzdesi, filtre ve ID ile arama",
+      "Mavi işaret — yüzü canlı doğrulanmış profiller",
+      "Fotoğraflar yalnızca izin verilenlere açılır",
+      "Nur AI asistanı ve Karakter testi (Big Five)",
+      "Şahitli sohbet ve kişisel aracılık",
+      "5 dil: Özbekçe, Rusça, İngilizce, Türkçe, Arapça"
+    ],
+    "platforms": ["Telegram Mini App", "dalolat.app"],
+    "seoTitle": "DALOLAT — Uygun eş, sağlam aile",
+    "seoDescription": "DALOLAT — Telegram içinde uygulama: uyum yüzdesi, doğrulanmış profiller, gizli fotoğraflar ve Nur AI asistanıyla uygun eşi bulmaya yardımcı olur."
   }
 }

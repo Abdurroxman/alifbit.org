@@ -58,5 +58,25 @@
   "A manager will contact you",
   "Average wait time:",
   "Message…"
+ ],
+ "tr": [
+  "Oto pazar botu",
+  "çevrimiçi",
+  "Oto pazar",
+  "Araç ilanları",
+  "Sedan, 2022",
+  "18 000 km’de",
+  null,
+  "Soru sor",
+  "Randevu al",
+  "Kredi hesapla",
+  "Garanti",
+  {
+   "t": "Aracı görmek istiyorum",
+   "align": "left"
+  },
+  "Temsilci sizinle iletişime geçecek",
+  "Ortalama bekleme süresi:",
+  "Mesaj yazın…"
  ]
 }

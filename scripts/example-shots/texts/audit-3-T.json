@@ -73,5 +73,30 @@
   "Convert to WebP",
   "Code",
   "Remove unused JS"
+ ],
+ "tr": [
+  {
+   "t": "Hız testi",
+   "color": "#ffffff",
+   "align": "center"
+  },
+  "ornek.uz",
+  "Mobil sürüm",
+  "İyi sonuç",
+  "100 üzerinden",
+  "İlk içerik",
+  "Bekleme süresi",
+  "En büyük görsel",
+  "Tam yüklenme",
+  "En büyük görsel",
+  "Ana sayfadaki görsel",
+  "1,2 MB — sıkıştırılmalı",
+  "Düzelt",
+  "Sunucu yanıtı",
+  "Önbelleği etkinleştirin",
+  "Görseller",
+  "WebP’ye dönüştürün",
+  "Kod",
+  "Gereksiz JS’yi kaldırın"
  ]
 }

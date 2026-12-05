@@ -511,7 +511,7 @@ export function renderHtml(
 }
 
 /**
- * sitemap.xml: statik sahifalar va nashr qilingan kontent har uch tilda, bor joyda oxirgi o'zgarish sanasi bilan.
+ * sitemap.xml: statik sahifalar va nashr qilingan kontent har tilda, bor joyda oxirgi o'zgarish sanasi bilan.
  * Tillar orasidagi bog'lanish (hreflang) har sahifaning <head> qismida.
  */
 export async function buildSitemap(source: ContentSource, origin: string) {

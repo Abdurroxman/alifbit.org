@@ -39,47 +39,73 @@
     "ownerView": ["A notification for every new booking", "Daily schedule by specialist", "Cancelled and rescheduled bookings", "A full list in Google Sheets"],
     "fit": ["Beauty salons", "Barbershops", "Dental offices and clinics", "Tutors", "Car service centers", "Psychologists and consultants"]
   },
+  "tr": {
+    "name": "Randevu botu",
+    "summary": "Müşteri hizmeti, uzmanı ve kendine uygun saati seçer. Bot randevu saatini hatırlatır, siz de randevu takvimini görürsünüz.",
+    "description": "Salon, klinik veya eğitim merkezi için randevu botu. Müşteri yalnızca boş saatleri görür, birkaç tıklamayla randevu alır, saatini erteler veya iptal eder. Bot ziyaretten önce hatırlatır. Siz ve uzmanlar günlük takvimi Telegram’da veya Google Sheets’te görürsünüz.",
+    "purpose": "Telefonla randevu almayı, aynı saate iki müşterinin yazılmasını ve gelmeyen müşterileri azaltmak.",
+    "features": [
+      "Hizmet, uzman ve boş saat seçimi",
+      "Yalnızca gerçekten boş saatler görünür",
+      "Saati erteleme veya iptal etme tek düğmeyle",
+      "Ziyaretten bir gün ve 2 saat önce hatırlatma",
+      "Her uzmana kendi günlük takvimi",
+      "Google Sheets bağlantısı",
+      "Ziyaretten sonra değerlendirme isteme"
+    ],
+    "platforms": ["Telegram botu", "Google Sheets"],
+    "problem": "Yönetici gün boyu telefonda: kim ne zaman gelecek, hangi usta boş. Bazen iki müşteri aynı saate yazılır, bazıları ise gelmez ve o saat boşa gider.",
+    "customerView": ["Boş saatlerin listesi", "Randevu onayı ve adres", "Ziyaret öncesi hatırlatma", "Saati erteleme ve iptal düğmeleri"],
+    "ownerView": ["Yeni bir müşteri randevu aldığında bildirim alırsınız", "Uzmanlara göre günlük takvim", "İptal edilen ve ertelenen saatler", "Google Sheets’teki tam liste"],
+    "fit": ["Güzellik salonları", "Berberler", "Diş hekimliği ve klinikler", "Özel öğretmenler", "Oto servisler", "Psikolog ve danışmanlar"]
+  },
   "steps": [
-    { "ru": { "title": "Расписание", "text": "Вносим услуги, их длительность, специалистов и часы работы." }, "en": { "title": "Schedule", "text": "We enter services, their duration, specialists and working hours." } },
-    { "ru": { "title": "Клиент выбирает", "text": "Бот показывает только свободное время, клиент выбирает удобное." }, "en": { "title": "The customer chooses", "text": "The bot shows only open slots, and the customer taps the one that suits them." } },
-    { "ru": { "title": "Подтверждение", "text": "Клиент получает подтверждение записи, специалист — новую запись." }, "en": { "title": "Confirmation", "text": "The customer gets a booking confirmation, and the specialist gets the new entry." } },
-    { "ru": { "title": "Напоминание", "text": "Бот напоминает за день и за 2 часа; если клиент не может прийти, время открывается для других." }, "en": { "title": "Reminder", "text": "The bot reminds a day and 2 hours ahead; if the customer can’t come, the slot opens up for others." } },
-    { "ru": { "title": "В начале дня", "text": "Каждый специалист получает своё расписание, руководитель — общее." }, "en": { "title": "At the start of the day", "text": "Each specialist gets their schedule, and the manager gets the full one." } }
+    { "ru": { "title": "Расписание", "text": "Вносим услуги, их длительность, специалистов и часы работы." }, "en": { "title": "Schedule", "text": "We enter services, their duration, specialists and working hours." }, "tr": { "title": "Takvim", "text": "Hizmetleri, sürelerini, uzmanları ve çalışma saatlerini gireriz." } },
+    { "ru": { "title": "Клиент выбирает", "text": "Бот показывает только свободное время, клиент выбирает удобное." }, "en": { "title": "The customer chooses", "text": "The bot shows only open slots, and the customer taps the one that suits them." }, "tr": { "title": "Müşteri seçer", "text": "Bot yalnızca boş saatleri gösterir, müşteri kendine uygun olana basar." } },
+    { "ru": { "title": "Подтверждение", "text": "Клиент получает подтверждение записи, специалист — новую запись." }, "en": { "title": "Confirmation", "text": "The customer gets a booking confirmation, and the specialist gets the new entry." }, "tr": { "title": "Onay", "text": "Müşteriye randevu onayı, uzmana ise yeni randevu bildirimi gelir." } },
+    { "ru": { "title": "Напоминание", "text": "Бот напоминает за день и за 2 часа; если клиент не может прийти, время открывается для других." }, "en": { "title": "Reminder", "text": "The bot reminds a day and 2 hours ahead; if the customer can’t come, the slot opens up for others." }, "tr": { "title": "Hatırlatma", "text": "Bir gün ve 2 saat önce bot hatırlatır; müşteri gelemeyecekse saat başkalarına açılır." } },
+    { "ru": { "title": "В начале дня", "text": "Каждый специалист получает своё расписание, руководитель — общее." }, "en": { "title": "At the start of the day", "text": "Each specialist gets their schedule, and the manager gets the full one." }, "tr": { "title": "Gün başında", "text": "Her uzman kendi takvimini, yönetici ise genel takvimi alır." } }
   ],
   "beforeAfter": [
-    { "ru": { "before": "Запись только по телефону", "after": "Клиент записывается сам в любое время" }, "en": { "before": "Bookings by phone only", "after": "Customers book themselves, any time" } },
-    { "ru": { "before": "Двое клиентов записываются на одно время", "after": "Занятое время другим не показывается" }, "en": { "before": "Two customers end up in the same slot", "after": "Booked slots are hidden from others" } },
-    { "ru": { "before": "Клиент забывает и не приходит", "after": "Бот заранее напоминает" }, "en": { "before": "Customers forget and don’t show up", "after": "The bot reminds them in advance" } },
-    { "ru": { "before": "Отменённое время пропадает", "after": "Освободившееся время сразу открывается другим" }, "en": { "before": "Cancelled slots go to waste", "after": "Freed-up slots open to others right away" } }
+    { "ru": { "before": "Запись только по телефону", "after": "Клиент записывается сам в любое время" }, "en": { "before": "Bookings by phone only", "after": "Customers book themselves, any time" }, "tr": { "before": "Randevu yalnızca telefonla alınır", "after": "Müşteri istediği zaman kendisi randevu alır" } },
+    { "ru": { "before": "Двое клиентов записываются на одно время", "after": "Занятое время другим не показывается" }, "en": { "before": "Two customers end up in the same slot", "after": "Booked slots are hidden from others" }, "tr": { "before": "Aynı saate iki müşteri yazılır", "after": "Dolu saat başkalarına görünmez" } },
+    { "ru": { "before": "Клиент забывает и не приходит", "after": "Бот заранее напоминает" }, "en": { "before": "Customers forget and don’t show up", "after": "The bot reminds them in advance" }, "tr": { "before": "Müşteri unutup gelmez", "after": "Bot önceden hatırlatır" } },
+    { "ru": { "before": "Отменённое время пропадает", "after": "Освободившееся время сразу открывается другим" }, "en": { "before": "Cancelled slots go to waste", "after": "Freed-up slots open to others right away" }, "tr": { "before": "İptal edilen saat boş kalır", "after": "Boşalan saat hemen başkalarına açılır" } }
   ],
   "faq": [
-    { "ru": { "q": "Что клиенту нужно сделать, чтобы записаться?", "a": "Просто открыть бота и нажимать кнопки. Устанавливать приложение или регистрироваться не нужно." }, "en": { "q": "What does a customer need to do to book?", "a": "Just open the bot and tap the buttons. No app to install and no sign-up." } },
-    { "ru": { "q": "Каждый мастер видит своё расписание?", "a": "Да, каждый специалист получает только свои записи, а руководитель видит все." }, "en": { "q": "Does each stylist see their own schedule?", "a": "Yes, each specialist gets only their own bookings, while the manager sees everything." } },
-    { "ru": { "q": "Можно ли вносить записи, сделанные по телефону?", "a": "Да, администратор добавляет их в бот или в таблицу — время становится занятым и не показывается в боте." }, "en": { "q": "Can phone bookings be added too?", "a": "Yes, the receptionist adds them to the bot or the sheet — the slot becomes booked and disappears from the bot." } }
+    { "ru": { "q": "Что клиенту нужно сделать, чтобы записаться?", "a": "Просто открыть бота и нажимать кнопки. Устанавливать приложение или регистрироваться не нужно." }, "en": { "q": "What does a customer need to do to book?", "a": "Just open the bot and tap the buttons. No app to install and no sign-up." }, "tr": { "q": "Müşteri randevu almak için ne yapmalı?", "a": "Yalnızca botu açıp düğmelere basar. Uygulama kurmak veya kayıt olmak gerekmez." } },
+    { "ru": { "q": "Каждый мастер видит своё расписание?", "a": "Да, каждый специалист получает только свои записи, а руководитель видит все." }, "en": { "q": "Does each stylist see their own schedule?", "a": "Yes, each specialist gets only their own bookings, while the manager sees everything." }, "tr": { "q": "Her usta kendi takvimini görür mü?", "a": "Evet, her uzman yalnızca kendi randevularını alır, yönetici ise hepsini görür." } },
+    { "ru": { "q": "Можно ли вносить записи, сделанные по телефону?", "a": "Да, администратор добавляет их в бот или в таблицу — время становится занятым и не показывается в боте." }, "en": { "q": "Can phone bookings be added too?", "a": "Yes, the receptionist adds them to the bot or the sheet — the slot becomes booked and disappears from the bot." }, "tr": { "q": "Telefonla randevu alanlar da eklenebilir mi?", "a": "Evet, yönetici onları bota veya tabloya ekler — saat dolu olur ve botta görünmez." } }
   ],
   "demo": {
     "ru": { "bot": "Салон «Лола»" },
     "en": { "bot": "Lola Salon" },
+    "tr": { "bot": "Lola salonu" },
     "nodes": [
       {
         "ru": { "messages": ["Здравствуйте! Добро пожаловать в салон красоты «Лола». На какую услугу хотите записаться?"], "buttons": ["Записаться на маникюр", "Посмотреть цены"] },
-        "en": { "messages": ["Hello! Welcome to Lola beauty salon. Which service would you like to book?"], "buttons": ["Book a manicure", "See prices"] }
+        "en": { "messages": ["Hello! Welcome to Lola beauty salon. Which service would you like to book?"], "buttons": ["Book a manicure", "See prices"] },
+        "tr": { "messages": ["Merhaba! Lola güzellik salonuna hoş geldiniz. Hangi hizmet için randevu almak istersiniz?"], "buttons": ["Manikür randevusu al", "Fiyatları gör"] }
       },
       {
         "ru": { "messages": ["Цены:"], "card": { "title": "Услуги", "lines": ["Маникюр — 120 000 сум · 60 мин", "Укладка — 180 000 сум · 90 мин", "Ресницы — 150 000 сум · 75 мин"] }, "buttons": ["Записаться на маникюр"] },
-        "en": { "messages": ["Prices:"], "card": { "title": "Services", "lines": ["Manicure — 120,000 UZS · 60 min", "Hair styling — 180,000 UZS · 90 min", "Lashes — 150,000 UZS · 75 min"] }, "buttons": ["Book a manicure"] }
+        "en": { "messages": ["Prices:"], "card": { "title": "Services", "lines": ["Manicure — 120,000 UZS · 60 min", "Hair styling — 180,000 UZS · 90 min", "Lashes — 150,000 UZS · 75 min"] }, "buttons": ["Book a manicure"] },
+        "tr": { "messages": ["Fiyatlar:"], "card": { "title": "Hizmetler", "lines": ["Manikür — 120 000 UZS · 60 dk", "Saç şekillendirme — 180 000 UZS · 90 dk", "Kirpik — 150 000 UZS · 75 dk"] }, "buttons": ["Manikür randevusu al"] }
       },
       {
         "ru": { "messages": ["Выберите мастера:"], "buttons": ["Мадина", "Любой мастер, ближайшее время"] },
-        "en": { "messages": ["Choose a stylist:"], "buttons": ["Madina", "Any stylist, earliest slot"] }
+        "en": { "messages": ["Choose a stylist:"], "buttons": ["Madina", "Any stylist, earliest slot"] },
+        "tr": { "messages": ["Ustayı seçin:"], "buttons": ["Madina", "Herhangi bir usta, en yakın boş saat"] }
       },
       {
         "ru": { "messages": ["Завтра у Мадины свободно в 11:00 и 15:30. Остальное время занято."], "buttons": ["Записаться на 15:30", "Другой день"] },
-        "en": { "messages": ["Tomorrow Madina is free at 11:00 and 15:30. Other slots are taken."], "buttons": ["Book 15:30", "Another day"] }
+        "en": { "messages": ["Tomorrow Madina is free at 11:00 and 15:30. Other slots are taken."], "buttons": ["Book 15:30", "Another day"] },
+        "tr": { "messages": ["Yarın Madina’nın boş saatleri: 11:00 ve 15:30. Diğer saatler dolu."], "buttons": ["15:30’a randevu al", "Başka bir gün"] }
       },
       {
         "ru": { "messages": ["22 ноября полностью занято. 23 ноября свободно только в 18:30. Забронировать завтра на 15:30?"], "buttons": ["Да, завтра в 15:30"] },
-        "en": { "messages": ["November 22 is fully booked. On November 23 only 18:30 is free. Shall I hold tomorrow at 15:30?"], "buttons": ["Yes, tomorrow at 15:30"] }
+        "en": { "messages": ["November 22 is fully booked. On November 23 only 18:30 is free. Shall I hold tomorrow at 15:30?"], "buttons": ["Yes, tomorrow at 15:30"] },
+        "tr": { "messages": ["22 Kasım tamamen dolu. 23 Kasım’da yalnızca 18:30 boş. Yarınki 15:30’u ayırayım mı?"], "buttons": ["Evet, yarın 15:30"] }
       },
       {
         "ru": {
@@ -93,27 +119,38 @@
           "card": { "title": "Booking", "lines": ["Manicure · stylist Madina", "Tomorrow, 15:30", "Price: 120,000 UZS"] },
           "buttons": ["How does the reminder work?"],
           "owner": { "title": "New booking", "lines": ["Tomorrow 15:30 · Madina", "Manicure · customer: Nilufar", "Updated in Google Sheets"] }
+        },
+        "tr": {
+          "messages": ["Randevunuz alındı! Yarın 15:30’da bekliyoruz. Adres: Mirobod, Afrosiyob caddesi 12."],
+          "card": { "title": "Randevu", "lines": ["Manikür · usta Madina", "Yarın, 15:30", "Fiyat: 120 000 UZS"] },
+          "buttons": ["Hatırlatma nasıl gelir?"],
+          "owner": { "title": "Yeni randevu", "lines": ["Yarın 15:30 · Madina", "Manikür · müşteri: Nilufar", "Google Sheets’te güncellendi"] }
         }
       },
       {
         "ru": { "messages": ["За 2 часа до визита приходит такое сообщение:", "Сегодня в 15:30 вы записаны на маникюр. Придёте?"], "buttons": ["Да, приду", "Перенести время"] },
-        "en": { "messages": ["Two hours before the visit, you get a message like this:", "You’re booked for a manicure today at 15:30. Are you coming?"], "buttons": ["Yes, I’m coming", "Reschedule"] }
+        "en": { "messages": ["Two hours before the visit, you get a message like this:", "You’re booked for a manicure today at 15:30. Are you coming?"], "buttons": ["Yes, I’m coming", "Reschedule"] },
+        "tr": { "messages": ["Ziyaretten 2 saat önce şöyle bir mesaj gelir:", "Bugün 15:30’da manikür randevunuz var. Gelecek misiniz?"], "buttons": ["Evet, geleceğim", "Saati ertele"] }
       },
       {
         "ru": { "messages": ["Ждём вас! Если опаздываете, напишите сюда."], "owner": { "title": "Визит подтверждён", "lines": ["Нилуфар · сегодня 15:30 · Мадина"] } },
-        "en": { "messages": ["See you soon! If you’re running late, just write here."], "owner": { "title": "Visit confirmed", "lines": ["Nilufar · today 15:30 · Madina"] } }
+        "en": { "messages": ["See you soon! If you’re running late, just write here."], "owner": { "title": "Visit confirmed", "lines": ["Nilufar · today 15:30 · Madina"] } },
+        "tr": { "messages": ["Bekliyoruz! Gecikecekseniz buraya yazın."], "owner": { "title": "Ziyaret onaylandı", "lines": ["Nilufar · bugün 15:30 · Madina"] } }
       },
       {
         "ru": { "messages": ["Сегодня у Мадины свободно в 17:00 и 18:30. Какое время удобнее?"], "buttons": ["17:00", "18:30"] },
-        "en": { "messages": ["Today Madina is free at 17:00 and 18:30. Which suits you better?"], "buttons": ["17:00", "18:30"] }
+        "en": { "messages": ["Today Madina is free at 17:00 and 18:30. Which suits you better?"], "buttons": ["17:00", "18:30"] },
+        "tr": { "messages": ["Bugün Madina’da 17:00 ve 18:30 boş. Hangisi uygun?"], "buttons": ["17:00", "18:30"] }
       },
       {
         "ru": { "messages": ["Ваша запись перенесена на 17:00. Ждём вас!"], "owner": { "title": "Запись перенесена", "lines": ["Нилуфар: 15:30 → 17:00", "15:30 открыто для других клиентов"] } },
-        "en": { "messages": ["Your booking has been moved to 17:00. See you!"], "owner": { "title": "Booking rescheduled", "lines": ["Nilufar: 15:30 → 17:00", "15:30 is now open to other customers"] } }
+        "en": { "messages": ["Your booking has been moved to 17:00. See you!"], "owner": { "title": "Booking rescheduled", "lines": ["Nilufar: 15:30 → 17:00", "15:30 is now open to other customers"] } },
+        "tr": { "messages": ["Randevunuz 17:00’ye alındı. Bekliyoruz!"], "owner": { "title": "Saat ertelendi", "lines": ["Nilufar: 15:30 → 17:00", "15:30 diğer müşterilere açıldı"] } }
       },
       {
         "ru": { "messages": ["Ваша запись перенесена на 18:30. Ждём вас!"], "owner": { "title": "Запись перенесена", "lines": ["Нилуфар: 15:30 → 18:30", "15:30 открыто для других клиентов"] } },
-        "en": { "messages": ["Your booking has been moved to 18:30. See you!"], "owner": { "title": "Booking rescheduled", "lines": ["Nilufar: 15:30 → 18:30", "15:30 is now open to other customers"] } }
+        "en": { "messages": ["Your booking has been moved to 18:30. See you!"], "owner": { "title": "Booking rescheduled", "lines": ["Nilufar: 15:30 → 18:30", "15:30 is now open to other customers"] } },
+        "tr": { "messages": ["Randevunuz 18:30’a alındı. Bekliyoruz!"], "owner": { "title": "Saat ertelendi", "lines": ["Nilufar: 15:30 → 18:30", "15:30 diğer müşterilere açıldı"] } }
       }
     ]
   }

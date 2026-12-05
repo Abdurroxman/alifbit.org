@@ -41,67 +41,99 @@
     "ownerView": ["Kitchen: contents of each new order", "Courier: address, phone and payment status", "End of day: number of orders, revenue, ratings", "Best-selling dishes"],
     "fit": ["Uzbek cuisine restaurants", "Fast food", "Cafes and restaurants", "Home kitchens", "Bakeries and pastry shops", "Office lunch delivery"]
   },
+  "tr": {
+    "name": "Yemek sipariş botu",
+    "summary": "Müşteri menüden yemek seçer, adresini gönderir ve ödeme yöntemini belirler. Sipariş mutfağa ve kuryeye iletilir.",
+    "description": "Botta müşteri Telegram’da menüye bakıp yemek seçer, adresini konum olarak gönderir ve öder. Sipariş mutfağa, hazır olunca kuryeye geçer. Müşteri her aşamada bildirim alır, teslimattan sonra ise değerlendirme bırakır.",
+    "purpose": "Telefon aramalarındaki ve elle yazılan siparişlerdeki hataları azaltmak, yemeği daha hızlı ulaştırmak.",
+    "features": [
+      "Görselli menü ve günün yemeği",
+      "Sepet ve ek malzemeler",
+      "Adresi konum olarak gönderme ve teslimat ücretini hesaplama",
+      "Payme, Click veya nakit ödeme",
+      "Mutfak ve kuryeler için ayrı sohbet",
+      "Durum: alındı, hazırlanıyor, yolda, teslim edildi",
+      "Teslimattan sonra puan ve yorum isteme",
+      "Önceki siparişi tek tıklamayla tekrarlama"
+    ],
+    "platforms": ["Telegram botu", "Telegram Mini App"],
+    "problem": "Öğle saatinde telefon susmaz: operatör siparişi yazar, adresi sorar, mutfağa kâğıtla iletir. Telaş içinde bir yemek unutulur veya adres karışır; müşteri de “ne zaman gelecek?” diye tekrar tekrar arar.",
+    "customerView": ["Görselli menü ve fiyatlar", "Teslimat ücreti ve tahmini süresi", "Siparişin hangi aşamada olduğu", "Önceki siparişi tekrarlama düğmesi"],
+    "ownerView": ["Mutfak: yeni siparişin içeriği", "Kurye: adres, telefon ve ödeme durumu", "Gün sonunda: sipariş sayısı, gelir, puanlar", "En çok satılan yemekler"],
+    "fit": ["Millî yemek mutfakları", "Fast food", "Kafe ve restoranlar", "Ev mutfakları", "Ekmek ve tatlı imalathaneleri", "Ofislere öğle yemeği ulaştıranlar"]
+  },
   "steps": [
-    { "ru": { "title": "Меню", "text": "Вносим блюда, цены, фото и зону доставки." }, "en": { "title": "Menu", "text": "We add dishes, prices, photos and the delivery area." } },
-    { "ru": { "title": "Заказ", "text": "Клиент выбирает блюда, отправляет геолокацию и оплачивает." }, "en": { "title": "Order", "text": "The customer picks dishes, shares their location and pays." } },
-    { "ru": { "title": "Кухня", "text": "Заказ попадает в чат кухни; повар нажимает «готово»." }, "en": { "title": "Kitchen", "text": "The order lands in the kitchen chat; the cook taps “ready”." } },
-    { "ru": { "title": "Курьер", "text": "Курьер забирает заказ, клиенту приходит сообщение «в пути»." }, "en": { "title": "Courier", "text": "The courier picks up the order, and the customer gets an “on the way” message." } },
-    { "ru": { "title": "Доставлено", "text": "Клиента просят оценить, а в конце дня вам приходит сводка." }, "en": { "title": "Delivered", "text": "The customer is asked for a rating, and you get a summary at the end of the day." } }
+    { "ru": { "title": "Меню", "text": "Вносим блюда, цены, фото и зону доставки." }, "en": { "title": "Menu", "text": "We add dishes, prices, photos and the delivery area." }, "tr": { "title": "Menü", "text": "Yemekleri, fiyatları, görselleri ve teslimat bölgesini gireriz." } },
+    { "ru": { "title": "Заказ", "text": "Клиент выбирает блюда, отправляет геолокацию и оплачивает." }, "en": { "title": "Order", "text": "The customer picks dishes, shares their location and pays." }, "tr": { "title": "Sipariş", "text": "Müşteri yemek seçer, adresini konum olarak gönderir ve öder." } },
+    { "ru": { "title": "Кухня", "text": "Заказ попадает в чат кухни; повар нажимает «готово»." }, "en": { "title": "Kitchen", "text": "The order lands in the kitchen chat; the cook taps “ready”." }, "tr": { "title": "Mutfak", "text": "Sipariş mutfak sohbetine düşer; aşçı “hazır” düğmesine basar." } },
+    { "ru": { "title": "Курьер", "text": "Курьер забирает заказ, клиенту приходит сообщение «в пути»." }, "en": { "title": "Courier", "text": "The courier picks up the order, and the customer gets an “on the way” message." }, "tr": { "title": "Kurye", "text": "Kurye siparişi alır, müşteriye “yolda” bildirimi gider." } },
+    { "ru": { "title": "Доставлено", "text": "Клиента просят оценить, а в конце дня вам приходит сводка." }, "en": { "title": "Delivered", "text": "The customer is asked for a rating, and you get a summary at the end of the day." }, "tr": { "title": "Teslim edildi", "text": "Müşteriden puan istenir, gün sonunda size özet gelir." } }
   ],
   "beforeAfter": [
-    { "ru": { "before": "Заказ записывают вручную по телефону", "after": "Клиент выбирает сам, состав приходит без ошибок" }, "en": { "before": "Orders are written down by hand over the phone", "after": "Customers choose themselves, and orders arrive error-free" } },
-    { "ru": { "before": "Адрес объясняют на словах", "after": "Курьер получает точку на карте" }, "en": { "before": "Addresses are explained verbally", "after": "The courier gets an exact pin on the map" } },
-    { "ru": { "before": "Клиент звонит: «когда привезёте?»", "after": "Он сам получает уведомления на каждом этапе" }, "en": { "before": "Customers call to ask “when will it arrive?”", "after": "They get updates at every stage" } },
-    { "ru": { "before": "Отзывы не собираются", "after": "После каждой доставки есть оценка" }, "en": { "before": "Feedback isn’t collected", "after": "Every delivery gets a rating" } }
+    { "ru": { "before": "Заказ записывают вручную по телефону", "after": "Клиент выбирает сам, состав приходит без ошибок" }, "en": { "before": "Orders are written down by hand over the phone", "after": "Customers choose themselves, and orders arrive error-free" }, "tr": { "before": "Sipariş telefonda elle yazılır", "after": "Müşteri kendisi seçer, içerik hatasız ulaşır" } },
+    { "ru": { "before": "Адрес объясняют на словах", "after": "Курьер получает точку на карте" }, "en": { "before": "Addresses are explained verbally", "after": "The courier gets an exact pin on the map" }, "tr": { "before": "Adres sözlü olarak tarif edilir", "after": "Kurye haritadaki tam noktayı alır" } },
+    { "ru": { "before": "Клиент звонит: «когда привезёте?»", "after": "Он сам получает уведомления на каждом этапе" }, "en": { "before": "Customers call to ask “when will it arrive?”", "after": "They get updates at every stage" }, "tr": { "before": "Müşteri “ne zaman gelecek?” diye arar", "after": "Her aşamada kendisi bildirim alır" } },
+    { "ru": { "before": "Отзывы не собираются", "after": "После каждой доставки есть оценка" }, "en": { "before": "Feedback isn’t collected", "after": "Every delivery gets a rating" }, "tr": { "before": "Geri bildirim toplanmaz", "after": "Her teslimattan sonra puan var" } }
   ],
   "faq": [
-    { "ru": { "q": "Как считается стоимость доставки?", "a": "По расстоянию или по зоне — как вы решите. Когда клиент отправит геолокацию, цена появится автоматически." }, "en": { "q": "How is the delivery fee calculated?", "a": "By distance or by zone — whichever you choose. Once the customer shares their location, the price appears automatically." } },
-    { "ru": { "q": "Работает ли с нашими курьерами?", "a": "Да, курьеры получают заказы в отдельном чате или боте и меняют статус одной кнопкой." }, "en": { "q": "Does it work with our own couriers?", "a": "Yes, couriers receive orders in a separate chat or bot and update the status with one tap." } },
-    { "ru": { "q": "Мы часто меняем меню — это сложно?", "a": "Блюдо, цену и отметку «закончилось» вы меняете в админ-панели за минуту." }, "en": { "q": "We change our menu often — is that hard?", "a": "You change a dish, its price or the “sold out” mark in the admin panel in a minute." } }
+    { "ru": { "q": "Как считается стоимость доставки?", "a": "По расстоянию или по зоне — как вы решите. Когда клиент отправит геолокацию, цена появится автоматически." }, "en": { "q": "How is the delivery fee calculated?", "a": "By distance or by zone — whichever you choose. Once the customer shares their location, the price appears automatically." }, "tr": { "q": "Teslimat ücreti nasıl hesaplanır?", "a": "Mesafeye veya bölgeye göre — siz nasıl belirlerseniz. Müşteri konumu gönderince ücret otomatik çıkar." } },
+    { "ru": { "q": "Работает ли с нашими курьерами?", "a": "Да, курьеры получают заказы в отдельном чате или боте и меняют статус одной кнопкой." }, "en": { "q": "Does it work with our own couriers?", "a": "Yes, couriers receive orders in a separate chat or bot and update the status with one tap." }, "tr": { "q": "Kendi kuryelerimizle çalışır mı?", "a": "Evet, kuryeler siparişi ayrı bir sohbette veya botta alır ve durumu tek düğmeyle değiştirir." } },
+    { "ru": { "q": "Мы часто меняем меню — это сложно?", "a": "Блюдо, цену и отметку «закончилось» вы меняете в админ-панели за минуту." }, "en": { "q": "We change our menu often — is that hard?", "a": "You change a dish, its price or the “sold out” mark in the admin panel in a minute." }, "tr": { "q": "Menüyü sık sık değiştiriyoruz, zor olmaz mı?", "a": "Yemeği, fiyatı ve “tükendi” işaretini yönetim panelinden bir dakikada değiştirirsiniz." } }
   ],
   "demo": {
     "ru": { "bot": "Чайхана «Навруз»" },
     "en": { "bot": "Navruz Teahouse" },
+    "tr": { "bot": "Navro‘z çayhanesi" },
     "nodes": [
       {
         "ru": { "messages": ["Добро пожаловать! Сегодня блюдо дня — свадебный плов. Что закажете?"], "buttons": ["Свадебный плов · 45 000", "Открыть меню"] },
-        "en": { "messages": ["Welcome! Today’s dish of the day is wedding plov. What would you like to order?"], "buttons": ["Wedding plov · 45,000", "Open the menu"] }
+        "en": { "messages": ["Welcome! Today’s dish of the day is wedding plov. What would you like to order?"], "buttons": ["Wedding plov · 45,000", "Open the menu"] },
+        "tr": { "messages": ["Hoş geldiniz! Bugün günün yemeği — düğün pilavı. Ne sipariş edersiniz?"], "buttons": ["Düğün pilavı · 45 000", "Menüyü aç"] }
       },
       {
         "ru": { "messages": ["Меню на сегодня:"], "card": { "title": "Меню", "lines": ["Свадебный плов — 45 000", "Лагман — 38 000", "Манты (5 шт.) — 35 000", "Самса — 12 000"] }, "buttons": ["Свадебный плов"] },
-        "en": { "messages": ["Today’s menu:"], "card": { "title": "Menu", "lines": ["Wedding plov — 45,000", "Lagman — 38,000", "Manti (5 pcs) — 35,000", "Samsa — 12,000"] }, "buttons": ["Wedding plov"] }
+        "en": { "messages": ["Today’s menu:"], "card": { "title": "Menu", "lines": ["Wedding plov — 45,000", "Lagman — 38,000", "Manti (5 pcs) — 35,000", "Samsa — 12,000"] }, "buttons": ["Wedding plov"] },
+        "tr": { "messages": ["Bugünün menüsü:"], "card": { "title": "Menü", "lines": ["Düğün pilavı — 45 000", "Lagman — 38 000", "Mantı (5 adet) — 35 000", "Somsa — 12 000"] }, "buttons": ["Düğün pilavı"] }
       },
       {
         "ru": { "messages": ["Свадебный плов в корзине. Отправьте ваш адрес:"], "buttons": ["Отправить геолокацию", "Прошлый адрес: Сергели"] },
-        "en": { "messages": ["Wedding plov is in your cart. Send your address:"], "buttons": ["Share my location", "Previous address: Sergeli"] }
+        "en": { "messages": ["Wedding plov is in your cart. Send your address:"], "buttons": ["Share my location", "Previous address: Sergeli"] },
+        "tr": { "messages": ["Düğün pilavı sepete eklendi. Adresinizi gönderin:"], "buttons": ["Konumu gönder", "Önceki adres: Sergeli"] }
       },
       {
         "ru": { "messages": ["Доставка: 2,4 км — 8 000 сум, примерно 35 минут.", "Итого: 53 000 сум. Способ оплаты?"], "buttons": ["Click", "Наличными курьеру"] },
-        "en": { "messages": ["Delivery: 2.4 km — 8,000 UZS, about 35 minutes.", "Total: 53,000 UZS. How would you like to pay?"], "buttons": ["Click", "Cash to the courier"] }
+        "en": { "messages": ["Delivery: 2.4 km — 8,000 UZS, about 35 minutes.", "Total: 53,000 UZS. How would you like to pay?"], "buttons": ["Click", "Cash to the courier"] },
+        "tr": { "messages": ["Teslimat: 2,4 km — 8 000 UZS, yaklaşık 35 dakika.", "Toplam: 53 000 UZS. Ödeme yöntemi?"], "buttons": ["Click", "Nakit, kuryeye"] }
       },
       {
         "ru": { "messages": ["Оплата получена. Ваш заказ отправлен на кухню."], "buttons": ["Что дальше?"], "owner": { "title": "Кухня: заказ №317", "lines": ["Свадебный плов × 1", "Оплачено · Click", "Должен быть готов: 12:40"] } },
-        "en": { "messages": ["Payment received. Your order has been sent to the kitchen."], "buttons": ["What happens next?"], "owner": { "title": "Kitchen: order #317", "lines": ["Wedding plov × 1", "Paid · Click", "Due ready: 12:40"] } }
+        "en": { "messages": ["Payment received. Your order has been sent to the kitchen."], "buttons": ["What happens next?"], "owner": { "title": "Kitchen: order #317", "lines": ["Wedding plov × 1", "Paid · Click", "Due ready: 12:40"] } },
+        "tr": { "messages": ["Ödeme alındı. Siparişiniz mutfağa iletildi."], "buttons": ["Sonra ne olacak?"], "owner": { "title": "Mutfak: sipariş №317", "lines": ["Düğün pilavı × 1", "Ödendi · Click", "Hazır olması gereken saat: 12:40"] } }
       },
       {
         "ru": { "messages": ["Хорошо, оплата наличными курьеру. Ваш заказ отправлен на кухню."], "buttons": ["Что дальше?"], "owner": { "title": "Кухня: заказ №317", "lines": ["Свадебный плов × 1", "Наличные — курьер получит 53 000 сум", "Должен быть готов: 12:40"] } },
-        "en": { "messages": ["Got it, cash to the courier. Your order has been sent to the kitchen."], "buttons": ["What happens next?"], "owner": { "title": "Kitchen: order #317", "lines": ["Wedding plov × 1", "Cash — courier collects 53,000 UZS", "Due ready: 12:40"] } }
+        "en": { "messages": ["Got it, cash to the courier. Your order has been sent to the kitchen."], "buttons": ["What happens next?"], "owner": { "title": "Kitchen: order #317", "lines": ["Wedding plov × 1", "Cash — courier collects 53,000 UZS", "Due ready: 12:40"] } },
+        "tr": { "messages": ["Tamam, ödeme kuryeye nakit. Siparişiniz mutfağa iletildi."], "buttons": ["Sonra ne olacak?"], "owner": { "title": "Mutfak: sipariş №317", "lines": ["Düğün pilavı × 1", "Nakit — kurye 53 000 UZS alacak", "Hazır olması gereken saat: 12:40"] } }
       },
       {
         "ru": { "messages": ["Ваш заказ готов, курьер Баходир выехал. Будет примерно через 20 минут."], "buttons": ["Заказ доставлен"], "owner": { "title": "Курьер Баходир", "lines": ["№317 · 2,4 км", "Статус: в пути"] } },
-        "en": { "messages": ["Your food is ready and courier Bakhodir is on his way. He’ll arrive in about 20 minutes."], "buttons": ["Order delivered"], "owner": { "title": "Courier Bakhodir", "lines": ["#317 · 2.4 km", "Status: on the way"] } }
+        "en": { "messages": ["Your food is ready and courier Bakhodir is on his way. He’ll arrive in about 20 minutes."], "buttons": ["Order delivered"], "owner": { "title": "Courier Bakhodir", "lines": ["#317 · 2.4 km", "Status: on the way"] } },
+        "tr": { "messages": ["Yemeğiniz hazır, kurye Bahodir yola çıktı. Yaklaşık 20 dakikada ulaşır."], "buttons": ["Sipariş teslim edildi"], "owner": { "title": "Kurye Bahodir", "lines": ["№317 · 2,4 km", "Durum: yolda"] } }
       },
       {
         "ru": { "messages": ["Приятного аппетита! Оцените блюдо и доставку:"], "buttons": ["5 — отлично", "3 — средне"] },
-        "en": { "messages": ["Enjoy your meal! Please rate the food and delivery:"], "buttons": ["5 — excellent", "3 — average"] }
+        "en": { "messages": ["Enjoy your meal! Please rate the food and delivery:"], "buttons": ["5 — excellent", "3 — average"] },
+        "tr": { "messages": ["Afiyet olsun! Yemeği ve teslimatı değerlendirin:"], "buttons": ["5 — mükemmel", "3 — orta"] }
       },
       {
         "ru": { "messages": ["Спасибо! В следующий раз прошлый заказ можно повторить одной кнопкой."], "owner": { "title": "Оценка: 5", "lines": ["№317 · клиент доволен"] } },
-        "en": { "messages": ["Thank you! Next time you can repeat your previous order with one tap."], "owner": { "title": "Rating: 5", "lines": ["#317 · happy customer"] } }
+        "en": { "messages": ["Thank you! Next time you can repeat your previous order with one tap."], "owner": { "title": "Rating: 5", "lines": ["#317 · happy customer"] } },
+        "tr": { "messages": ["Teşekkürler! Bir dahaki sefere önceki siparişinizi tek düğmeyle tekrarlayabilirsiniz."], "owner": { "title": "Puan: 5", "lines": ["№317 · müşteri memnun"] } }
       },
       {
         "ru": { "messages": ["Спасибо, ваш отзыв передан руководителю — он свяжется с вами."], "owner": { "title": "Внимание: оценка 3", "lines": ["№317 · руководитель уведомлён", "Нужно связаться с клиентом"] } },
-        "en": { "messages": ["Thank you, your feedback has been passed to the manager — they’ll get in touch with you."], "owner": { "title": "Attention: rating 3", "lines": ["#317 · manager notified", "Contact the customer"] } }
+        "en": { "messages": ["Thank you, your feedback has been passed to the manager — they’ll get in touch with you."], "owner": { "title": "Attention: rating 3", "lines": ["#317 · manager notified", "Contact the customer"] } },
+        "tr": { "messages": ["Teşekkürler, görüşünüz yöneticiye iletildi — sizinle iletişime geçecek."], "owner": { "title": "Dikkat: puan 3", "lines": ["№317 · yöneticiye bildirim gitti", "Müşteriyle iletişime geçilmeli"] } }
       }
     ]
   }

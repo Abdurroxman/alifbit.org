@@ -41,63 +41,94 @@
     "ownerView": ["All customers and orders in one place", "Staff tasks and deadlines", "Daily summary in Telegram", "Monthly revenue, debts and charts"],
     "fit": ["Production workshops", "Furniture and renovation", "Wholesale and retail", "Service companies", "Training centers", "Advertising agencies"]
   },
+  "tr": {
+    "name": "Müşteri ve sipariş sistemi",
+    "summary": "Müşterileri, siparişleri, borçları ve çalışanların görevlerini tek yerde yürütürsünüz. Her siparişin hangi aşamada olduğunu görürsünüz.",
+    "description": "Sistem; Excel’e, deftere ve sohbetlere dağılmış işi tek bir sistemde toplar. Her müşterinin geçmişi, siparişleri ve borcu tek sayfada. Çalışanlar kendi görevlerini, yönetici ise günlük ve aylık raporu görür. Telegram asistanı sayesinde sipariş eklemek, durumu değiştirmek ve hatırlatma almak telefondan birkaç tıklamayla yapılır.",
+    "purpose": "Bilginin kaybolmaması, müşteriye zamanında dönüş yapılması ve işletmenin durumunu rakamlarla görmek.",
+    "features": [
+      "Müşteri veritabanı: iletişim, geçmiş, siparişler, borç",
+      "Siparişler aşamalara göre: yeni, süreçte, hazır, teslim edildi",
+      "Çalışanlara görev ve süre",
+      "Roller: yönetici, temsilci, çalışan — her biri kendi yetkileriyle",
+      "Telegram asistanı: sipariş ekleme, durum, hatırlatma",
+      "Müşteriye durum hakkında otomatik bildirim",
+      "Günlük ve aylık rapor, grafikler",
+      "Excel’deki eski verilerin aktarılması ve düzenli yedekleme"
+    ],
+    "platforms": ["Web uygulaması", "Telegram botu"],
+    "problem": "Müşteri listesi bir çalışanın telefonunda, siparişler Excel’de, borçlar defterde. Çalışan işten ayrılırsa bilgi de gider. Yönetici ayın nasıl geçtiğini öğrenmek için akşamları tabloları bir araya getirmekle uğraşır.",
+    "customerView": ["Sipariş durumu hakkında zamanında bildirim", "Müşteriyi yeniden arama hatırlatmaları", "Geçmişini bilen bir çalışan"],
+    "ownerView": ["Tüm müşteriler ve siparişler tek yerde", "Çalışanların görevleri ve süreleri", "Günlük özet Telegram’da", "Aylık gelir, borçlar ve grafikler"],
+    "fit": ["Üretim atölyeleri", "Mobilya ve tadilat", "Toptan ve perakende ticaret", "Hizmet şirketleri", "Eğitim merkezleri", "Reklam ajansları"]
+  },
   "steps": [
-    { "ru": { "title": "Изучение", "text": "Смотрим на ваш рабочий процесс и определяем нужные этапы и поля." }, "en": { "title": "Discovery", "text": "We look at your workflow and define the stages and fields you need." } },
-    { "ru": { "title": "Перенос", "text": "Переносим клиентов и заказы из Excel и тетрадей в систему." }, "en": { "title": "Migration", "text": "We move customers and orders from Excel and notebooks into the system." } },
-    { "ru": { "title": "Роли", "text": "У каждого сотрудника свои права: кто что видит и меняет." }, "en": { "title": "Roles", "text": "Each staff member gets their own permissions: who sees and changes what." } },
-    { "ru": { "title": "Повседневная работа", "text": "Заказы и задачи ведутся в системе или через Telegram-помощника." }, "en": { "title": "Daily work", "text": "Orders and tasks are managed in the system or via the Telegram helper." } },
-    { "ru": { "title": "Отчёт", "text": "Руководитель получает сводку за день и отчёт за месяц." }, "en": { "title": "Reports", "text": "The owner gets a daily summary and a monthly report." } }
+    { "ru": { "title": "Изучение", "text": "Смотрим на ваш рабочий процесс и определяем нужные этапы и поля." }, "en": { "title": "Discovery", "text": "We look at your workflow and define the stages and fields you need." }, "tr": { "title": "İnceleme", "text": "İş sürecinizi inceleyip hangi aşama ve alanların gerektiğini belirleriz." } },
+    { "ru": { "title": "Перенос", "text": "Переносим клиентов и заказы из Excel и тетрадей в систему." }, "en": { "title": "Migration", "text": "We move customers and orders from Excel and notebooks into the system." }, "tr": { "title": "Aktarma", "text": "Excel’deki ve defterdeki müşteri ve siparişleri sisteme aktarırız." } },
+    { "ru": { "title": "Роли", "text": "У каждого сотрудника свои права: кто что видит и меняет." }, "en": { "title": "Roles", "text": "Each staff member gets their own permissions: who sees and changes what." }, "tr": { "title": "Roller", "text": "Her çalışana kendi yetkisi: kim neyi görür ve değiştirir." } },
+    { "ru": { "title": "Повседневная работа", "text": "Заказы и задачи ведутся в системе или через Telegram-помощника." }, "en": { "title": "Daily work", "text": "Orders and tasks are managed in the system or via the Telegram helper." }, "tr": { "title": "Günlük iş", "text": "Siparişler ve görevler sistemde veya Telegram asistanı aracılığıyla yürütülür." } },
+    { "ru": { "title": "Отчёт", "text": "Руководитель получает сводку за день и отчёт за месяц." }, "en": { "title": "Reports", "text": "The owner gets a daily summary and a monthly report." }, "tr": { "title": "Rapor", "text": "Yönetici günlük özeti ve aylık raporu alır." } }
   ],
   "beforeAfter": [
-    { "ru": { "before": "Клиенты — в телефоне сотрудника", "after": "Все данные — в системе компании" }, "en": { "before": "Customers live on an employee’s phone", "after": "All data lives in the company system" } },
-    { "ru": { "before": "Клиент звонит узнать статус", "after": "Клиенту приходит сообщение, как только статус меняется" }, "en": { "before": "Customers call to ask about status", "after": "Customers get a message as soon as the status changes" } },
-    { "ru": { "before": "Таблицы для отчёта собирают вручную", "after": "Отчёт готов каждый день" }, "en": { "before": "Report spreadsheets are compiled by hand", "after": "The report is ready every day" } },
-    { "ru": { "before": "Долги в тетради забываются", "after": "О просроченном долге приходит напоминание" }, "en": { "before": "Debts in a notebook get forgotten", "after": "Overdue balances trigger a reminder" } }
+    { "ru": { "before": "Клиенты — в телефоне сотрудника", "after": "Все данные — в системе компании" }, "en": { "before": "Customers live on an employee’s phone", "after": "All data lives in the company system" }, "tr": { "before": "Müşteriler çalışanın telefonunda", "after": "Tüm bilgiler şirketin sisteminde" } },
+    { "ru": { "before": "Клиент звонит узнать статус", "after": "Клиенту приходит сообщение, как только статус меняется" }, "en": { "before": "Customers call to ask about status", "after": "Customers get a message as soon as the status changes" }, "tr": { "before": "Müşteri durumu sormak için arar", "after": "Durum değişir değişmez müşteriye bildirim gider" } },
+    { "ru": { "before": "Таблицы для отчёта собирают вручную", "after": "Отчёт готов каждый день" }, "en": { "before": "Report spreadsheets are compiled by hand", "after": "The report is ready every day" }, "tr": { "before": "Rapor için tablolar elle bir araya getirilir", "after": "Rapor her gün hazır" } },
+    { "ru": { "before": "Долги в тетради забываются", "after": "О просроченном долге приходит напоминание" }, "en": { "before": "Debts in a notebook get forgotten", "after": "Overdue balances trigger a reminder" }, "tr": { "before": "Borçlar defterde unutulur", "after": "Vadesi geçen borç için hatırlatma gelir" } }
   ],
   "faq": [
-    { "ru": { "q": "Чем это отличается от готовой CRM (amoCRM, Bitrix24)?", "a": "У готовых CRM много возможностей, но они сложные и с ежемесячной подпиской. Эта система делается только с нужными вам полями и этапами, а код и данные принадлежат вам." }, "en": { "q": "How is this different from an off-the-shelf CRM (amoCRM, Bitrix24)?", "a": "Off-the-shelf CRMs have lots of features, but they’re complex and need a monthly subscription. This system is built with only the fields and stages you need, and the code and data are yours." } },
-    { "ru": { "q": "Можно ли работать с телефона?", "a": "Да, система адаптирована под телефон, а самые частые действия есть и в Telegram-помощнике." }, "en": { "q": "Can I use it from my phone?", "a": "Yes, the system is mobile-friendly, and the most common actions are also in the Telegram helper." } },
-    { "ru": { "q": "Не потеряются ли наши данные?", "a": "Регулярно делаются резервные копии, а вход защищён паролем и ролями." }, "en": { "q": "Could we lose our data?", "a": "Regular backups are made, and access is protected by passwords and roles." } }
+    { "ru": { "q": "Чем это отличается от готовой CRM (amoCRM, Bitrix24)?", "a": "У готовых CRM много возможностей, но они сложные и с ежемесячной подпиской. Эта система делается только с нужными вам полями и этапами, а код и данные принадлежат вам." }, "en": { "q": "How is this different from an off-the-shelf CRM (amoCRM, Bitrix24)?", "a": "Off-the-shelf CRMs have lots of features, but they’re complex and need a monthly subscription. This system is built with only the fields and stages you need, and the code and data are yours." }, "tr": { "q": "Hazır CRM’lerden (amoCRM, Bitrix24) farkı nedir?", "a": "Hazır CRM’lerde özellik çoktur, ancak karmaşıktırlar ve aylık aboneliklidirler. Bu sistem yalnızca size gereken alan ve aşamalarla geliştirilir; kod ve veriler sizin olur." } },
+    { "ru": { "q": "Можно ли работать с телефона?", "a": "Да, система адаптирована под телефон, а самые частые действия есть и в Telegram-помощнике." }, "en": { "q": "Can I use it from my phone?", "a": "Yes, the system is mobile-friendly, and the most common actions are also in the Telegram helper." }, "tr": { "q": "Telefondan kullanılabilir mi?", "a": "Evet, sistem telefona uyumludur; en çok kullanılan işlemler ise Telegram asistanında da vardır." } },
+    { "ru": { "q": "Не потеряются ли наши данные?", "a": "Регулярно делаются резервные копии, а вход защищён паролем и ролями." }, "en": { "q": "Could we lose our data?", "a": "Regular backups are made, and access is protected by passwords and roles." }, "tr": { "q": "Verilerimiz kaybolmaz mı?", "a": "Düzenli olarak yedek alınır, giriş parola ve rollerle korunur." } }
   ],
   "demo": {
     "ru": { "bot": "Уста Мебель · CRM" },
     "en": { "bot": "Usta Furniture · CRM" },
+    "tr": { "bot": "Usta mebel · CRM" },
     "nodes": [
       {
         "ru": { "messages": ["Доброе утро, Жавлон! Дела на сегодня:"], "card": { "title": "Сегодня", "lines": ["Сдаём 3 заказа", "Запланировано 2 звонка", "1 платёж просрочен"] }, "buttons": ["Добавить заказ", "Просроченный платёж"] },
-        "en": { "messages": ["Good morning, Javlon! Today’s agenda:"], "card": { "title": "Today", "lines": ["3 orders to deliver", "2 calls planned", "1 overdue payment"] }, "buttons": ["Add an order", "Overdue payment"] }
+        "en": { "messages": ["Good morning, Javlon! Today’s agenda:"], "card": { "title": "Today", "lines": ["3 orders to deliver", "2 calls planned", "1 overdue payment"] }, "buttons": ["Add an order", "Overdue payment"] },
+        "tr": { "messages": ["Günaydın, Javlon! Bugünün işleri:"], "card": { "title": "Bugün", "lines": ["3 sipariş teslim edilecek", "2 arama planlandı", "1 ödemenin vadesi geçti"] }, "buttons": ["Yeni sipariş ekle", "Vadesi geçen ödeme"] }
       },
       {
         "ru": { "messages": ["Имя или телефон клиента?"], "buttons": ["Дильфуза Каримова"] },
-        "en": { "messages": ["Customer’s name or phone?"], "buttons": ["Dilfuza Karimova"] }
+        "en": { "messages": ["Customer’s name or phone?"], "buttons": ["Dilfuza Karimova"] },
+        "tr": { "messages": ["Müşterinin adı veya telefonu?"], "buttons": ["Dilfuza Karimova"] }
       },
       {
         "ru": { "messages": ["Дильфуза Каримова — 2 прошлых заказа, последний: кухонная мебель, в мае.", "Тип заказа?"], "buttons": ["Шкаф-купе"] },
-        "en": { "messages": ["Dilfuza Karimova — 2 previous orders, the latest: kitchen furniture in May.", "Order type?"], "buttons": ["Sliding wardrobe"] }
+        "en": { "messages": ["Dilfuza Karimova — 2 previous orders, the latest: kitchen furniture in May.", "Order type?"], "buttons": ["Sliding wardrobe"] },
+        "tr": { "messages": ["Dilfuza Karimova — 2 önceki sipariş, sonuncusu: mutfak mobilyası, mayıs ayında.", "Sipariş türü?"], "buttons": ["Sürgülü dolap"] }
       },
       {
         "ru": { "messages": ["Заказ №214 создан. Мастеру Рустаму поставлена задача на замер — завтра в 11:00."], "buttons": ["Изменить статус"], "owner": { "title": "CRM: новый заказ №214", "lines": ["Дильфуза Каримова · шкаф-купе", "Этап: замер · мастер Рустам", "Задача: завтра 11:00"] } },
-        "en": { "messages": ["Order #214 created. Measuring task assigned to craftsman Rustam — tomorrow at 11:00."], "buttons": ["Change status"], "owner": { "title": "CRM: new order #214", "lines": ["Dilfuza Karimova · sliding wardrobe", "Stage: measuring · Rustam", "Task: tomorrow 11:00"] } }
+        "en": { "messages": ["Order #214 created. Measuring task assigned to craftsman Rustam — tomorrow at 11:00."], "buttons": ["Change status"], "owner": { "title": "CRM: new order #214", "lines": ["Dilfuza Karimova · sliding wardrobe", "Stage: measuring · Rustam", "Task: tomorrow 11:00"] } },
+        "tr": { "messages": ["Sipariş №214 oluşturuldu. Ölçü için usta Rustam’a görev verildi — yarın 11:00."], "buttons": ["Durumu değiştir"], "owner": { "title": "CRM: yeni sipariş №214", "lines": ["Dilfuza Karimova · sürgülü dolap", "Aşama: ölçü · usta Rustam", "Görev: yarın 11:00"] } }
       },
       {
         "ru": { "messages": ["На какой этап перешёл №214?"], "buttons": ["В производстве"] },
-        "en": { "messages": ["Which stage has #214 moved to?"], "buttons": ["In production"] }
+        "en": { "messages": ["Which stage has #214 moved to?"], "buttons": ["In production"] },
+        "tr": { "messages": ["№214 hangi aşamaya geçti?"], "buttons": ["Üretimde"] }
       },
       {
         "ru": { "messages": ["Статус обновлён. Клиенту отправлено сообщение: «Ваш шкаф в производстве, до готовности примерно 10 дней.»"], "owner": { "title": "№214 → в производстве", "lines": ["Клиенту ушло автоматическое сообщение", "Обновлено в отчёте руководителя"] } },
-        "en": { "messages": ["Status updated. The customer was sent a message: “Your wardrobe is in production, about 10 days until it’s ready.”"], "owner": { "title": "#214 → in production", "lines": ["Automatic message sent to the customer", "Updated in the owner’s report"] } }
+        "en": { "messages": ["Status updated. The customer was sent a message: “Your wardrobe is in production, about 10 days until it’s ready.”"], "owner": { "title": "#214 → in production", "lines": ["Automatic message sent to the customer", "Updated in the owner’s report"] } },
+        "tr": { "messages": ["Durum güncellendi. Müşteriye bildirim gönderildi: “Dolabınız üretimde, hazır olmasına yaklaşık 10 gün kaldı.”"], "owner": { "title": "№214 → üretimde", "lines": ["Müşteriye otomatik bildirim gitti", "Yönetici raporunda güncellendi"] } }
       },
       {
         "ru": { "messages": ["Просроченный платёж:"], "card": { "title": "№198 · Акмал Тошев", "lines": ["Остаток: 2 400 000 сум", "Срок: 15 ноября (прошло 3 дня)"] }, "buttons": ["Отправить напоминание клиенту", "Поставить задачу менеджеру"] },
-        "en": { "messages": ["Overdue payment:"], "card": { "title": "#198 · Akmal Toshev", "lines": ["Balance due: 2,400,000 UZS", "Due date: November 15 (3 days overdue)"] }, "buttons": ["Send the customer a reminder", "Assign a task to a manager"] }
+        "en": { "messages": ["Overdue payment:"], "card": { "title": "#198 · Akmal Toshev", "lines": ["Balance due: 2,400,000 UZS", "Due date: November 15 (3 days overdue)"] }, "buttons": ["Send the customer a reminder", "Assign a task to a manager"] },
+        "tr": { "messages": ["Vadesi geçen ödeme:"], "card": { "title": "№198 · Akmal Toshev", "lines": ["Kalan: 2 400 000 UZS", "Vade: 15 Kasım (3 gün geçti)"] }, "buttons": ["Müşteriye hatırlatma gönder", "Temsilciye görev ver"] }
       },
       {
         "ru": { "messages": ["Акмалу Тошеву отправлено вежливое напоминание. Если он ответит, я передам вам."], "buttons": ["Добавить заказ"], "owner": { "title": "Напоминание о долге отправлено", "lines": ["№198 · 2 400 000 сум", "Ждём ответа клиента"] } },
-        "en": { "messages": ["A polite reminder was sent to Akmal Toshev. If he replies, I’ll pass it on to you."], "buttons": ["Add an order"], "owner": { "title": "Payment reminder sent", "lines": ["#198 · 2,400,000 UZS", "Awaiting customer reply"] } }
+        "en": { "messages": ["A polite reminder was sent to Akmal Toshev. If he replies, I’ll pass it on to you."], "buttons": ["Add an order"], "owner": { "title": "Payment reminder sent", "lines": ["#198 · 2,400,000 UZS", "Awaiting customer reply"] } },
+        "tr": { "messages": ["Akmal Toshev’e nazik bir hatırlatma gönderildi. Yanıt gelirse size iletirim."], "buttons": ["Yeni sipariş ekle"], "owner": { "title": "Borç hatırlatması gönderildi", "lines": ["№198 · 2 400 000 UZS", "Müşterinin yanıtı bekleniyor"] } }
       },
       {
         "ru": { "messages": ["Менеджеру Севаре поставлена задача: позвонить Акмалу Тошеву сегодня до 16:00."], "buttons": ["Добавить заказ"], "owner": { "title": "Задача: Севара", "lines": ["Звонок: Акмал Тошев, №198", "Срок: сегодня 16:00"] } },
-        "en": { "messages": ["Manager Sevara has been assigned a task: call Akmal Toshev today by 16:00."], "buttons": ["Add an order"], "owner": { "title": "Task: Sevara", "lines": ["Call: Akmal Toshev, #198", "Due: today 16:00"] } }
+        "en": { "messages": ["Manager Sevara has been assigned a task: call Akmal Toshev today by 16:00."], "buttons": ["Add an order"], "owner": { "title": "Task: Sevara", "lines": ["Call: Akmal Toshev, #198", "Due: today 16:00"] } },
+        "tr": { "messages": ["Temsilci Sevara’ya görev verildi: bugün 16:00’ya kadar Akmal Toshev’i aramak."], "buttons": ["Yeni sipariş ekle"], "owner": { "title": "Görev: Sevara", "lines": ["Arama: Akmal Toshev, №198", "Süre: bugün 16:00"] } }
       }
     ]
   }

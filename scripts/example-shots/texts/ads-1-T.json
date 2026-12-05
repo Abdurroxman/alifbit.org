@@ -39,6 +39,14 @@
     "t": "Ads",
     "size": 24
    }
+  ],
+  "tr": [
+   {
+    "x": 191,
+    "y": 1285,
+    "t": "Reklam",
+    "size": 24
+   }
   ]
  },
  "ru": [
@@ -72,5 +80,21 @@
   "30 hours of battery",
   "Buy now",
   "Add a comment…"
+ ],
+ "tr": [
+  "Doğa ve seyahat",
+  "48 600 abone",
+  null,
+  "Dağ gölü",
+  "Hafta sonu için en güzel",
+  "yerlerin listesi",
+  "Bahar salatası",
+  "Avokado, peynir ve domates —",
+  "10 dakikada hazır",
+  "Kablosuz kulaklık",
+  "Gürültüyü engeller,",
+  "30 saat çalışır",
+  "Satın al",
+  "Yorum yazın…"
  ]
 }
