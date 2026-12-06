@@ -204,9 +204,9 @@ const tr: Record<string, string> = {
   "Virtual ofisimizda sizni kutib olamiz — xizmatlarni ko‘ring va buyurtma bering.": "Sanal ofisimizde sizi karşılıyoruz — hizmetlere göz atın ve sipariş verin.",
   "Ofisga kirish": "Ofise gir",
   "Telegram ichida qo‘ng‘iroqlar": "Telegram içinde aramalar",
-  "AlifCall — bir kishi bilan yoki 100 kishigacha jamoaviy ovozli va video qo‘ng‘iroq. Ilova o‘rnatish shart emas, bepul.":
-    "AlifCall — bire bir veya 100 kişiye kadar grup hâlinde sesli ve görüntülü arama. Uygulama kurmak gerekmez, ücretsiz.",
-  "AlifCall’ni ochish": "AlifCall’u aç",
+  "Alif Call — bir kishi bilan yoki 100 kishigacha jamoaviy ovozli va video qo‘ng‘iroq. Ilova o‘rnatish shart emas, bepul.":
+    "Alif Call — bire bir veya 100 kişiye kadar grup hâlinde sesli ve görüntülü arama. Uygulama kurmak gerekmez, ücretsiz.",
+  "Alif Call’ni ochish": "Alif Call’u aç",
 
   // Qaydlar, 404
   "Qaydlarni yuklab bo‘lmadi. Keyinroq urinib ko‘ring.": "Notlar yüklenemedi. Lütfen daha sonra tekrar deneyin.",

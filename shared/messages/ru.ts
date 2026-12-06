@@ -207,8 +207,8 @@ const ru: Record<string, string> = {
   "Virtual ofisimizda sizni kutib olamiz — xizmatlarni ko‘ring va buyurtma bering.": "Встретим вас в нашем виртуальном офисе — посмотрите услуги и оставьте заказ.",
   "Ofisga kirish": "Войти в офис",
   "Telegram ichida qo‘ng‘iroqlar": "Звонки прямо в Telegram",
-  "AlifCall — bir kishi bilan yoki 100 kishigacha jamoaviy ovozli va video qo‘ng‘iroq. Ilova o‘rnatish shart emas, bepul.": "AlifCall — голосовые и видеозвонки один на один или в группе до 100 человек. Ничего не нужно устанавливать, бесплатно.",
-  "AlifCall’ni ochish": "Открыть AlifCall",
+  "Alif Call — bir kishi bilan yoki 100 kishigacha jamoaviy ovozli va video qo‘ng‘iroq. Ilova o‘rnatish shart emas, bepul.": "Alif Call — голосовые и видеозвонки один на один или в группе до 100 человек. Ничего не нужно устанавливать, бесплатно.",
+  "Alif Call’ni ochish": "Открыть Alif Call",
 
   // Qaydlar, 404
   "Qaydlarni yuklab bo‘lmadi. Keyinroq urinib ko‘ring.": "Не удалось загрузить заметки. Попробуйте позже.",

@@ -149,7 +149,7 @@ function OfficeInvite() {
   );
 }
 
-/** AlifCall (call.alifbit.org) - Telegram ichidagi qo'ng'iroqlar mahsulotimiz. */
+/** Alif Call (call.alifbit.org) - Telegram ichidagi qo'ng'iroqlar mahsulotimiz. */
 const ALIFCALL_URL = "https://call.alifbit.org/";
 
 function AlifCallInvite() {
@@ -158,9 +158,9 @@ function AlifCallInvite() {
       <div className="section-head">
         <Lines>{[tr("Telegram ichida qo‘ng‘iroqlar")]}</Lines>
         <div className="section-aside" data-reveal>
-          <p>{tr("AlifCall — bir kishi bilan yoki 100 kishigacha jamoaviy ovozli va video qo‘ng‘iroq. Ilova o‘rnatish shart emas, bepul.")}</p>
+          <p>{tr("Alif Call — bir kishi bilan yoki 100 kishigacha jamoaviy ovozli va video qo‘ng‘iroq. Ilova o‘rnatish shart emas, bepul.")}</p>
           <ButtonLink to={lang === "uz" ? ALIFCALL_URL : `${ALIFCALL_URL}?lang=${lang}`} external>
-            {tr("AlifCall’ni ochish")}
+            {tr("Alif Call’ni ochish")}
           </ButtonLink>
         </div>
       </div>
